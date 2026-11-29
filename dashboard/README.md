@@ -11,7 +11,7 @@ pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
 
-Se abre en el navegador en `http://localhost:8501`. No necesita los datos crudos: lee `data/processed/predicciones_250m.parquet`, `data/processed/celdas_<ciudad>_250m.parquet`, `resultados/modelo/` y la sección `decision` de `config.yaml`. El mapa base (calles) se descarga de Carto, así que necesita internet; sin conexión, las celdas se siguen viendo, pero sin calles. Requiere Streamlit 1.67 o superior. La apariencia (tipografías IBM Plex Sans y Source Serif 4, colores y barra de herramientas mínima) está en `.streamlit/config.toml`.
+Se abre en el navegador en `http://localhost:8501`. No necesita los datos crudos: lee `data/processed/predicciones_250m.parquet`, `data/processed/celdas_<ciudad>_250m.parquet`, `resultados/modelo/` y la sección `decision` de `config.yaml`. El mapa base (calles) se descarga de Carto, así que necesita internet; sin conexión, las celdas se siguen viendo, pero sin calles. Requiere Streamlit 1.65 o superior, que funciona con Python 3.10; si la versión instalada es más antigua, el dashboard lo avisa al abrirse. La apariencia (tipografías IBM Plex Sans y Source Serif 4, colores y barra de herramientas mínima) está en `.streamlit/config.toml`.
 
 ## Qué muestra cada pestaña
 
@@ -34,4 +34,5 @@ Se abre en el navegador en `http://localhost:8501`. No necesita los datos crudos
 | Revisión en Google Maps solo cuando existe el archivo | Una columna con "Sin revisar" en todas las zonas no aporta información. La revisión de las 30 zonas por defecto está en `resultados/modelo/revision_candidatas.csv`; si se cambian los criterios, las zonas nuevas aparecen como "Sin revisar" |
 | Imagen satelital armada en Python (`dashboard/satelital.py`) con las teselas de Esri World Imagery | pydeck no dibuja teselas de imagen sin JavaScript propio. La imagen se descarga una vez por zona y queda en caché; necesita internet y, sin conexión, la ficha muestra el mapa de faltantes. Esri pide citar la fuente, que aparece bajo la imagen |
 | Selector de color en su propia fila y enlace a Google Maps junto a la comuna | Con pantallas de 1280 px de ancho el selector se cortaba y el enlace quedaba fuera de la tabla visible |
+| Pestañas con `key` | La pestaña elegida queda guardada en la sesión, así que al cambiar la zona, la vista, la ciudad o un filtro la página sigue en la misma pestaña |
 | Métricas de confiabilidad leídas de los CSV | Si se reentrena el modelo, la pestaña se actualiza sola |

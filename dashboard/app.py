@@ -54,6 +54,14 @@ LINEA = "#e3e1db"
 
 st.set_page_config(page_title="Localización de supermercados", layout="wide")
 
+# Streamlit 1.65 es la última versión para Python 3.10; las anteriores a 1.52 no aceptan width="stretch" en los gráficos
+VERSION_MINIMA = (1, 65)
+if tuple(int(x) for x in st.__version__.split(".")[:2]) < VERSION_MINIMA:
+    st.error(f"Este dashboard necesita Streamlit {VERSION_MINIMA[0]}.{VERSION_MINIMA[1]} o superior y está instalada "
+             f"la {st.__version__}. Actualízala con:\n\n"
+             '`python -m pip install --upgrade "streamlit>=1.65"`')
+    st.stop()
+
 st.markdown(f"""
 <style>
   .block-container {{padding-top: 2.2rem; padding-bottom: 2rem; max-width: 1400px;}}
@@ -403,9 +411,11 @@ tarjetas([
 ])
 st.write("")
 
+# Con key, la pestaña elegida queda guardada en la sesión: al cambiar un control (zona, vista, filtros o ciudad)
+# la página se vuelve a ejecutar y sigue en la misma pestaña en vez de volver a la primera
 tab_mapa, tab_rank, tab_ficha, tab_conf, tab_leer = st.tabs(
     ["Mapa de oportunidades", "Ranking de zonas", "Ficha de zona", "Confiabilidad del modelo",
-     "Metodología y limitaciones"])
+     "Metodología y limitaciones"], key="pestana")
 
 # ---------------------------------------------------------------------------
 # Pestaña 1: mapa
