@@ -5,10 +5,10 @@ aparecen después del Censo deberían caer más en las celdas que, antes del Cen
 
 Pasos:
 
-1. `extraer`: lee dos extractos de OpenStreetMap de Geofabrik y guarda todos los comercios (shop=*) de las
-   dos ciudades en un CSV chico. Geofabrik guarda un extracto de Chile cada 1 de enero; el último antes del
-   Censo (levantado entre marzo y julio de 2024) es el del 1 de enero de 2024, y el reciente es el del
-   1 de octubre de 2026, el mismo momento que usa el ETL.
+1. `descargar`: pide a Overpass (historial de OpenStreetMap) los supermercados de las dos ciudades al
+   cierre del Censo (31-07-2024) y al 02-10-2026, la fecha del extracto que usa el ETL, más lo que había
+   en 2024 en el lugar de cada supermercado nuevo. Son pocos kB. Alternativa sin Overpass: `extraer` lee
+   dos extractos completos de Geofabrik (1 de enero de 2024 y 1 de octubre de 2026, unos 300 MB cada uno).
 2. `comparar`: marca cada supermercado como `se_mantiene`, `nuevo` o `eliminado`. Un `nuevo` es
    `recategorizado` si en 2024 ya estaba en OSM como otro comercio (por ejemplo, un minimarket que pasó a
    supermercado) y `creado` si no.
@@ -24,29 +24,38 @@ Pasos:
 Ojo: la fecha de OSM es cuando alguien mapeó el supermercado, no cuando abrió. Un "nuevo" puede ser un
 local antiguo que nadie había mapeado. Por eso el resultado es exploratorio.
 
-Uso desde la raíz del repositorio, con los dos extractos en data/raw/:
+Uso desde la raíz del repositorio:
 
-    python -m src.temporal extraer     # lee los .osm.pbf (unos minutos) y guarda los CSV de comercios
+    python -m src.temporal descargar   # consulta Overpass (un par de minutos) y guarda los CSV de comercios
     python -m src.temporal             # compara, entrena el modelo de 2024 y hace la prueba
+
+    # alternativa, con chile-240101.osm.pbf y chile-261001.osm.pbf en data/raw/:
+    python -m src.temporal extraer
 """
 from __future__ import annotations
 
 import json
 import math
 import sys
+import time
 from pathlib import Path
 
 import geopandas as gpd
 import numpy as np
 import pandas as pd
 import pyogrio
+import requests
 
 from src import features
 from src import modelo as mod
 from src.etl import _log, cargar_config
 
-EXTRACTOS = {"antes": ("2024-01-01", "data/raw/chile-240101.osm.pbf"),
-             "despues": ("2026-10-01", "data/raw/chile-261001.osm.pbf")}
+# Fechas de cada fuente: con Overpass se puede usar el cierre exacto del Censo; Geofabrik solo guarda el 1 de enero.
+FUENTES = {"overpass": {"antes": "2024-07-31", "despues": "2026-10-02"},
+           "geofabrik": {"antes": "2024-01-01", "despues": "2026-10-01"}}
+EXTRACTOS = {"antes": "data/raw/chile-240101.osm.pbf", "despues": "data/raw/chile-261001.osm.pbf"}
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter"]
 SALIDA = Path("resultados/temporal")
 PCTS = [5, 10, 20]
 
@@ -64,6 +73,63 @@ def cajas(cfg: dict) -> dict[str, tuple[float, float, float, float]]:
                              crs=ciudad["crs_utm"]).to_crs(4326)
         salida[c] = (caja.x.min(), caja.y.min(), caja.x.max(), caja.y.max())
     return salida
+
+
+def _overpass(consulta: str) -> list[dict]:
+    """Ejecuta una consulta en Overpass, probando otros servidores si uno falla."""
+    cabecera = {"User-Agent": "supermarket-location-analytics/2.0 (proyecto academico UdeC)"}
+    for url in OVERPASS:
+        for intento in range(3):
+            try:
+                r = requests.post(url, data={"data": consulta}, headers=cabecera, timeout=300)
+                if r.ok:
+                    return r.json()["elements"]
+                _log(f"{url} respondió {r.status_code}")
+            except requests.RequestException as e:
+                _log(f"{url}: {e.__class__.__name__}")
+            time.sleep(10 * (intento + 1))
+    raise RuntimeError("Ningún servidor de Overpass respondió; intenta más tarde o usa `extraer` con Geofabrik.")
+
+
+def _a_filas(elementos: list[dict], ciudad: str) -> pd.DataFrame:
+    filas = []
+    for e in elementos:
+        punto = e if "lat" in e else e.get("center", {})
+        t = e.get("tags", {})
+        filas.append({"osm_id": f"{e['type']}/{e['id']}", "nombre": t.get("name", ""), "tipo": t.get("shop", ""),
+                      "marca": t.get("brand", ""), "lon": punto.get("lon"), "lat": punto.get("lat"), "ciudad": ciudad})
+    return pd.DataFrame(filas, columns=["osm_id", "nombre", "tipo", "marca", "lon", "lat", "ciudad"])
+
+
+def descargar(cfg: dict) -> None:
+    """Supermercados al cierre del Censo y al 02-10-2026 desde Overpass, más lo que había antes donde hoy hay uno nuevo."""
+    SALIDA.mkdir(parents=True, exist_ok=True)
+    fechas = FUENTES["overpass"]
+    fotos = {k: [] for k in fechas}
+    for c, (x0, y0, x1, y1) in cajas(cfg).items():
+        for k, fecha in fechas.items():
+            _log(f"{c}: supermercados en OSM al {fecha}")
+            q = (f'[out:json][timeout:240][date:"{fecha}T23:59:59Z"];'
+                 f'nwr["shop"="supermarket"]({y0},{x0},{y1},{x1});out center tags;')
+            fotos[k].append(_a_filas(_overpass(q), c))
+            time.sleep(5)
+    antes, despues = pd.concat(fotos["antes"]), pd.concat(fotos["despues"])
+    # ¿Qué había en OSM, al cierre del Censo, en los objetos que después pasaron a ser supermercado?
+    nuevos = despues[~despues.osm_id.isin(antes.osm_id)]
+    if len(nuevos):
+        partes = []
+        for tipo in ["node", "way", "relation"]:
+            ids = nuevos.loc[nuevos.osm_id.str.startswith(tipo + "/"), "osm_id"].str.split("/").str[1]
+            if len(ids):
+                partes.append(f'{tipo}(id:{",".join(ids)});')
+        q = f'[out:json][timeout:240][date:"{fechas["antes"]}T23:59:59Z"];({"".join(partes)});out center tags;'
+        previos = _a_filas(_overpass(q), "")
+        previos = previos.drop(columns="ciudad").merge(nuevos[["osm_id", "ciudad"]], on="osm_id")
+        previos["tipo"] = previos["tipo"].replace("", "otro")  # existía en OSM, pero no como comercio
+        antes = pd.concat([antes, previos])
+    for k, tabla in {"antes": antes, "despues": despues}.items():
+        tabla.to_csv(SALIDA / f"comercios_osm_{fechas[k]}.csv", index=False)
+        _log(f"{fechas[k]}: {(tabla.tipo == 'supermarket').sum()} supermercados")
 
 
 def _etiqueta(otras: pd.Series, clave: str) -> pd.Series:
@@ -96,15 +162,25 @@ def extraer_comercios(ruta_osm: str | Path, cfg: dict) -> pd.DataFrame:
 def extraer(cfg: dict) -> None:
     """Lee los dos extractos de data/raw/ y guarda los comercios de cada fecha en resultados/temporal/."""
     SALIDA.mkdir(parents=True, exist_ok=True)
-    for fecha, ruta in EXTRACTOS.values():
+    for k, ruta in EXTRACTOS.items():
+        fecha = FUENTES["geofabrik"][k]
         comercios = extraer_comercios(ruta, cfg)
         comercios.to_csv(SALIDA / f"comercios_osm_{fecha}.csv", index=False)
         _log(f"{fecha}: {len(comercios):,} comercios, {(comercios.tipo == 'supermarket').sum()} supermercados")
 
 
+def fuente_disponible() -> tuple[str, dict]:
+    """Fuente cuyos dos CSV de comercios ya están en resultados/temporal/ (Overpass primero)."""
+    for fuente, fechas in FUENTES.items():
+        if all((SALIDA / f"comercios_osm_{f}.csv").exists() for f in fechas.values()):
+            return fuente, fechas
+    raise FileNotFoundError("Faltan los CSV de comercios: corre `python -m src.temporal descargar` (o `extraer`).")
+
+
 def comparar() -> pd.DataFrame:
     """Supermercados de las dos fechas con su estado (se mantiene, nuevo o eliminado)."""
-    (f_antes, _), (f_despues, _) = EXTRACTOS["antes"], EXTRACTOS["despues"]
+    _, fechas = fuente_disponible()
+    f_antes, f_despues = fechas["antes"], fechas["despues"]
     antes = pd.read_csv(SALIDA / f"comercios_osm_{f_antes}.csv", keep_default_na=False)
     despues = pd.read_csv(SALIDA / f"comercios_osm_{f_despues}.csv", keep_default_na=False)
     s_antes = antes[antes.tipo == "supermarket"].assign(foto="antes", fecha=f_antes)
@@ -250,7 +326,8 @@ def ejecutar(cfg: dict) -> dict:
           f"esperado_{radio}m", f"n_super_{radio}m", f"brecha_{radio}m", "pob_1000m"]] \
         .to_parquet(SALIDA / "brecha_2024_250m.parquet", index=False)
     with open(SALIDA / "parametros.json", "w", encoding="utf-8") as f:
-        json.dump({"extractos": {k: v[0] for k, v in EXTRACTOS.items()}, "params_gbm": params_elegidos()},
+        fuente, fechas = fuente_disponible()
+        json.dump({"fuente": fuente, "fechas": fechas, "params_gbm": params_elegidos()},
                   f, ensure_ascii=False, indent=2)
     return {"fotos": fotos, "resumen": resumen, "tabla": tabla, "pred": pred, "prueba": resultado,
             "prueba_creados": resultado_creados}
@@ -258,7 +335,9 @@ def ejecutar(cfg: dict) -> dict:
 
 if __name__ == "__main__":
     cfg = cargar_config()
-    if len(sys.argv) > 1 and sys.argv[1] == "extraer":
+    if len(sys.argv) > 1 and sys.argv[1] == "descargar":
+        descargar(cfg)
+    elif len(sys.argv) > 1 and sys.argv[1] == "extraer":
         extraer(cfg)
     else:
         r = ejecutar(cfg)
