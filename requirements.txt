@@ -24,3 +24,6 @@ jupyter
 # Dashboard
 streamlit>=1.67   # probado con 1.67; versiones antiguas no aceptan width="stretch"
 pydeck>=0.9
+altair>=5         # gráficos de la pestaña de confiabilidad (también se instala con streamlit)
+requests          # imagen satelital de la ficha (también se instala con streamlit)
+pillow            # ídem

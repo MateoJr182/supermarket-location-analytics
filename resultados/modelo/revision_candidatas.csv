@@ -1,0 +1,31 @@
+id_celda,ciudad,ranking,comuna,revision,cadena_mas_cercana,dist_cadena_m,nota
+stgo_250_153_385,stgo,1,LAS CONDES,plausible,Lider Express,681,"Sin cadena a 500 m: la más cercana es Lider Express (680 m). Hay tiendas de conveniencia (OXXO, OK Market, Spid). Barrio denso de oficinas y departamentos."
+stgo_250_155_368,stgo,2,ÑUÑOA,plausible,Unimarc,746,Unimarc a 750 m. Barrio residencial.
+stgo_250_99_377,stgo,3,PUDAHUEL,plausible,,,"Sin cadenas a menos de 1,2 km en Google Maps. Barrio residencial denso."
+stgo_250_159_387,stgo,4,LAS CONDES,ya_tiene,Express de Líder,431,"Express de Líder a 430 m, que no está en OSM; Unimarc a 620 m y Jumbo a 640 m."
+stgo_250_168_395,stgo,5,LAS CONDES,plausible,Jumbo,905,Jumbo a 900 m; hay un supermercado independiente (Mass) a 410 m. Residencial.
+stgo_250_131_363,stgo,6,SANTIAGO,plausible,Super 10,1114,"Super 10 a 1,1 km. La mitad poniente del radio es el Parque O'Higgins; la población está al oriente de la Autopista Central."
+stgo_250_116_366,stgo,7,ESTACIÓN CENTRAL,plausible,Supermercado Líder,746,Supermercado Líder a 750 m. Torres de departamentos con 92 mil habitantes en 1 km.
+stgo_250_133_347,stgo,8,SAN MIGUEL,ya_tiene,Unimarc,449,"Unimarc a 450 m, que no está en OSM, y un supermercado independiente (Mass) a 470 m."
+stgo_250_124_319,stgo,9,EL BOSQUE,plausible,,,"Sin cadenas a menos de 1,2 km en Google Maps; solo minimercados. Residencial, al oriente de la base aérea El Bosque."
+stgo_250_149_365,stgo,10,ÑUÑOA,plausible,Lider Express,805,Lider Express a 800 m. La mitad sur del radio de 500 m es el Estadio Nacional.
+stgo_250_126_371,stgo,11,SANTIAGO,plausible,Express de Líder,598,Express de Líder a 600 m y Santa Isabel a 670 m. Barrio céntrico denso.
+stgo_250_160_375,stgo,12,ÑUÑOA,plausible,Jumbo,982,Jumbo a 980 m; hay un supermercado independiente (La Verbena) a 350 m. Residencial.
+stgo_250_122_400,stgo,13,CONCHALÍ,plausible,Alvi,953,Alvi a 950 m. Residencial.
+stgo_250_143_351,stgo,14,SAN JOAQUÍN,plausible,Supermercado Líder,989,Supermercado Líder a 990 m. Al norte hay zona industrial; la población está al sur.
+stgo_250_145_343,stgo,15,SAN JOAQUÍN,plausible,Jumbo,1000,Jumbo a 1 km. Residencial.
+ccp_250_184_165,ccp,1,CONCEPCIÓN,plausible,Santa Isabel,561,Santa Isabel a 560 m y Jumbo a 670 m. La mitad sur del radio es el cerro Caracol.
+ccp_250_176_169,ccp,2,CONCEPCIÓN,plausible,Tottus,780,"Tottus a 780 m y Líder a 830 m. Centro de Concepción, junto a la costanera."
+ccp_250_157_217,ccp,3,TALCAHUANO,plausible,Santa Isabel,565,Santa Isabel a 570 m; hay un supermercado regional (La Fama) a 430 m. Cerros con viviendas.
+ccp_250_146_74,ccp,4,CORONEL,plausible,Unimarc,1107,"Unimarc a 1,1 km. La mitad poniente del radio es mar y puerto; la población está al oriente."
+ccp_250_169_189,ccp,5,TALCAHUANO,plausible,Alvi,1148,"Alvi a 1,1 km. Barrio residencial."
+ccp_250_188_176,ccp,6,CONCEPCIÓN,plausible,,,"Sin cadenas a menos de 1,2 km en Google Maps. Residencial, cruzado por una autopista."
+ccp_250_143_96,ccp,7,CORONEL,plausible,Supermercado Líder,1153,"Líder a 1,2 km; hay un supermercado independiente (Super Pepe) a 400 m. Residencial, con terrenos sin construir al oriente."
+ccp_250_140_54,ccp,8,LOTA,plausible,Unimarc,998,Unimarc a 1 km. Residencial en cerros.
+ccp_250_164_158,ccp,9,SAN PEDRO DE LA PAZ,plausible,Santa Isabel,669,"Santa Isabel a 670 m y Unimarc a 720 m. Residencial, junto a la laguna."
+ccp_250_176_163,ccp,10,CONCEPCIÓN,no_apta,Tottus,729,"El centro de la zona cae en el borde del río Biobío; la parte poblada del radio es el centro de Concepción, con Tottus, Unimarc y Líder a 730-810 m."
+ccp_250_198_202,ccp,11,PENCO,plausible,,,"Sin cadenas a menos de 1,2 km en Google Maps. Población nueva rodeada de bosque."
+ccp_250_218_262,ccp,12,TOMÉ,plausible,Unimarc,1048,Unimarc y aCuenta a 1 km. Residencial en cerros.
+ccp_250_167_205,ccp,13,TALCAHUANO,plausible,SuperBodega aCuenta,554,SuperBodega aCuenta a 550 m y dos supermercados independientes a 320 y 420 m. Residencial.
+ccp_250_182_188,ccp,14,CONCEPCIÓN,plausible,Unimarc,1057,"Unimarc a 1,1 km. Conjuntos de viviendas nuevos."
+ccp_250_157_182,ccp,15,HUALPÉN,plausible,SuperBodega aCuenta,999,SuperBodega aCuenta a 1 km. El centro de la zona está sobre la autopista; al poniente hay praderas y la población está al oriente.

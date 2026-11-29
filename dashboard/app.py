@@ -31,6 +31,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 if str(RAIZ) not in sys.path:  # para importar src/ desde dashboard/
     sys.path.insert(0, str(RAIZ))
 
+from dashboard.satelital import ATRIBUCION, imagen_zona  # noqa: E402
 from src.modelo import elegir_candidatas  # noqa: E402
 
 PROC = RAIZ / "data" / "processed"
@@ -105,6 +106,23 @@ def num(v: float, dec: int = 0) -> str:
         return "—"
     s = f"{v:,.{dec}f}"
     return s.replace(",", "§").replace(".", ",").replace("§", ".")
+
+
+def dist_aprox(v: float, unidad: str = " m") -> str:
+    """Distancia entre centros de celda, redondeada a 50 m: 559 -> '≈ 550 m'."""
+    if pd.isna(v):
+        return "—"
+    return f"≈ {num(round(v / 50) * 50)}{unidad}"
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre"]
+
+
+def fecha_larga(iso: str) -> str:
+    """'2026-10-02' -> '2 de octubre de 2026'."""
+    a, m, d = (int(x) for x in str(iso).split("-"))
+    return f"{d} de {MESES[m - 1]} de {a}"
 
 
 MINUSCULAS = {"de", "del", "la", "las", "los", "el", "y"}
@@ -184,7 +202,7 @@ def cargar_predicciones() -> pd.DataFrame:
     t["esp_t"] = t["esperado_1000m"].map(lambda v: num(v, 1))
     t["obs_t"] = t["n_super_1000m"].map(lambda v: num(v))
     t["pob_t"] = t["pob_1000m"].map(lambda v: num(v))
-    t["dist_t"] = t["dist_super_m"].map(lambda v: f"≈ {num(v)} m")
+    t["dist_t"] = t["dist_super_m"].map(dist_aprox)
     t["punt_t"] = t["puntaje_idoneidad"].map(lambda v: num(v))
     t["etiqueta"] = ""
     return t
@@ -217,6 +235,12 @@ def cargar_revision(version: float) -> pd.DataFrame | None:
     r["revision_t"] = r["revision"].astype(str).str.strip().str.lower().map(textos).fillna(r["revision"].astype(str))
     r["nota"] = r.get("nota", pd.Series("", index=r.index)).fillna("")
     return r[["id_celda", "revision_t", "nota"]]
+
+
+@st.cache_data(show_spinner="Descargando la imagen satelital…", max_entries=200)
+def satelital(lat: float, lon: float, numero: str, supermercados: tuple[tuple[float, float], ...]) -> bytes | None:
+    """Imagen satelital de la zona con radios de 500 m y 1 km (None si no hay internet)."""
+    return imagen_zona(lat, lon, list(supermercados), numero=numero)
 
 
 @st.cache_data(show_spinner="Recalculando zonas…")
@@ -366,6 +390,7 @@ with st.sidebar:
     st.button("Restablecer criterios", on_click=volver_al_readme, disabled=es_readme, width="stretch")
 
 cand = calcular_candidatas(ciudad, dist, pct, sep, n, tuple(comunas), version_revision())
+hay_revision = version_revision() > 0  # la revisión en Google Maps se muestra solo si existe el archivo
 
 dentro = int(t["n_supermercados"].sum())
 fuera = int(tot.loc[ciudad, "supermercados"]) - dentro
@@ -388,13 +413,13 @@ tab_mapa, tab_rank, tab_ficha, tab_conf, tab_leer = st.tabs(
 
 with tab_mapa:
     seccion(f"Oportunidades de apertura · {nombre_ciudad}")
-    c1, c2, c3 = st.columns([2.2, 1, 1])
-    variable = c1.segmented_control(
+    variable = st.segmented_control(
         "Colorear por", ["faltan", "puntaje", "poblacion"], default="faltan", key="color_mapa",
         format_func={"faltan": "Supermercados faltantes (1 km)", "puntaje": "Puntaje de idoneidad",
                      "poblacion": "Habitantes en 1 km"}.get) or "faltan"
-    ver_super = c2.toggle("Supermercados existentes", value=True)
-    ver_cand = c3.toggle("Zonas candidatas", value=True)
+    interruptores = st.container(horizontal=True, gap="large")
+    ver_super = interruptores.toggle("Supermercados existentes", value=True)
+    ver_cand = interruptores.toggle("Zonas candidatas", value=True)
 
     if variable == "faltan":
         t["color"] = colores_faltantes(t["brecha_1000m"]).tolist()
@@ -435,17 +460,19 @@ with tab_rank:
         tabla = pd.DataFrame({
             "#": r["ranking"],
             "Comuna": r["comuna_t"],
+            "Ubicación": r["mapa"],
+            "Revisión": r["revision_t"],
             "Faltantes (1 km)": r["brecha_1000m"].map(lambda v: num(v, 1)),
             "Esperados (1 km)": r["esperado_1000m"].map(lambda v: num(v, 1)),
             "Existentes (1 km)": r["n_super_1000m"].map(num),
             "Habitantes (1 km)": r["pob_1000m"].map(num),
-            "Más cercano (m)": r["dist_super_m"].map(lambda v: f"≈ {num(v)}"),
+            "Más cercano (m)": r["dist_super_m"].map(lambda v: dist_aprox(v, "")),
             "Paraderos (500 m)": r["paraderos_500m"].map(num),
             "Comercios (500 m)": r["comercio_500m"].map(num),
-            "Ubicación": r["mapa"],
-            "Revisión": r["revision_t"],
             "Nota": r["nota"],
         })
+        if not hay_revision:
+            tabla = tabla.drop(columns="Revisión")
         if not (r["nota"] != "").any():
             tabla = tabla.drop(columns="Nota")
         st.dataframe(
@@ -460,8 +487,13 @@ with tab_rank:
                                                              "supermercado (OSM no lo registra) o no apta."),
             },
         )
-        revisadas = (cand["revision_t"] != "Sin revisar").sum()
-        nota(f"Zonas revisadas en Google Maps: {revisadas} de {len(cand)}.")
+        notas = []
+        if comunas:
+            notas.append("El número es la posición de la zona en el ranking de toda la ciudad.")
+        if hay_revision:
+            notas.append(f"Zonas revisadas en Google Maps: {(cand['revision_t'] != 'Sin revisar').sum()} de {len(cand)}.")
+        if notas:
+            nota(" ".join(notas))
 
         descarga = pd.DataFrame({
             "ciudad": nombre_ciudad, "ranking": r["ranking"], "comuna": r["comuna_t"],
@@ -472,6 +504,8 @@ with tab_rank:
             "puntaje_idoneidad": r["puntaje_idoneidad"], "revision": r["revision_t"], "nota": r["nota"],
             "latitud": r["lat"], "longitud": r["lon"], "google_maps": r["mapa"], "id_celda": r["id_celda"],
         })
+        if not hay_revision:
+            descarga = descarga.drop(columns=["revision", "nota"])
         st.write("")
         st.download_button("Descargar CSV",
                            descarga.to_csv(index=False, sep=";", decimal=",").encode("utf-8-sig"),
@@ -502,7 +536,7 @@ with tab_ficha:
             f'{"n" if plural else ""} {num(z["n_super_1000m"])} supermercado{plural}. Según su población, vías y '
             f'comercio, el modelo esperaría {num(z["esperado_1000m"], 1)}, por lo que faltarían '
             f'<b>{num(z["brecha_1000m"], 1)}</b>. El supermercado más cercano está a unos '
-            f'{num(z["dist_super_m"])} m.</div>', unsafe_allow_html=True)
+            f'{dist_aprox(z["dist_super_m"]).removeprefix("≈ ")}.</div>', unsafe_allow_html=True)
 
         tarjetas([
             ("Faltantes (1 km)", num(z["brecha_1000m"], 1), "esperados menos existentes"),
@@ -512,25 +546,46 @@ with tab_ficha:
         ])
         st.write("")
 
-        izq, der = st.columns([1.1, 1])
+        izq, der = st.columns([1.25, 1])
         with izq:
-            filas = [("Habitantes en 1 km", "pob_1000m", 0), ("Paraderos en 500 m", "paraderos_500m", 0),
-                     ("Comercios en 500 m", "comercio_500m", 0), ("Vías principales en 500 m (km)", "vias_km_500m", 1)]
+            filas = [("Habitantes en 1 km", "pob_1000m", 0, ""), ("Paraderos en 500 m", "paraderos_500m", 0, ""),
+                     ("Comercios en 500 m", "comercio_500m", 0, ""), ("Vías principales en 500 m", "vias_km_500m", 1, " km")]
             comp = pd.DataFrame([{
-                "Entorno": nombre, "Esta zona": num(z[col], d), "Mediana de la ciudad": num(med[col], d),
-                "Comparación": (f"{num(z[col] / med[col], 1)}×" if med[col] > 0 else "sobre la mediana" if z[col] > 0 else "—"),
-            } for nombre, col, d in filas])
+                "Entorno": nombre, "Zona": num(z[col], d) + u, "Mediana": num(med[col], d) + u,
+                "Veces la mediana": f"{num(z[col] / med[col], 1)}×" if med[col] > 0 else "—",
+            } for nombre, col, d, u in filas])
             st.dataframe(comp, hide_index=True, width="stretch")
-            st.markdown(f"**Revisión en Google Maps:** {z['revision_t']}" + (f". {z['nota']}" if z["nota"] else ""))
-            st.link_button("Ver en Google Maps", z["mapa"])
+            nota("Mediana de las celdas analizadas de la ciudad; «—» cuando la mediana es 0.")
+            if hay_revision:
+                st.markdown(f"**Revisión en Google Maps:** {z['revision_t']}" + (f". {z['nota']}" if z["nota"] else ""))
+            b1, b2 = st.columns(2)
+            b1.link_button("Ver en Google Maps", z["mapa"], width="stretch")
+            b2.link_button("Buscar supermercados cerca", width="stretch",
+                           url=f"https://www.google.com/maps/search/supermercado/@{z['lat']},{z['lon']},16z")
             nota("Cada zona es un sector a evaluar, no un terreno específico. El análisis no considera precios de "
                  "suelo, terrenos disponibles ni ingresos.")
         with der:
+            vista = st.segmented_control("Vista", ["satelital", "faltantes"], default="satelital",
+                                         key="vista_ficha", label_visibility="collapsed",
+                                         format_func={"satelital": "Imagen satelital",
+                                                      "faltantes": "Supermercados faltantes"}.get) or "satelital"
             cerca = t[(t.x - z["x"]).abs().le(2500) & (t.y - z["y"]).abs().le(2500)].copy()
-            cerca["color"] = colores_faltantes(cerca["brecha_1000m"]).tolist()
-            mapa(capas(cerca, cand[cand.id_celda == z["id_celda"]], radio_zona=True), z["lat"], z["lon"], 12.9,
-                 alto=430, clave=f"mapa_ficha_{ciudad}")
-            nota("Radios de 500 m y 1 km alrededor de la zona. Color según supermercados faltantes en 1 km.")
+            img = None
+            if vista == "satelital":
+                sup = cerca[cerca.n_supermercados > 0]
+                img = satelital(round(float(z["lat"]), 6), round(float(z["lon"]), 6), str(z["ranking"]),
+                                tuple(zip(sup.lat.round(6), sup.lon.round(6))))
+                if img is None:
+                    st.info("No se pudo descargar la imagen satelital (se necesita internet). Se muestra el mapa.")
+            if img is not None:
+                st.image(img, width="stretch")
+                nota("Círculos de 500 m y 1 km alrededor de la zona. Puntos amarillos: supermercados de "
+                     f"OpenStreetMap, en el centro de su celda. {ATRIBUCION}.")
+            else:
+                cerca["color"] = colores_faltantes(cerca["brecha_1000m"]).tolist()
+                mapa(capas(cerca, cand[cand.id_celda == z["id_celda"]], radio_zona=True), z["lat"], z["lon"], 12.9,
+                     alto=430, clave=f"mapa_ficha_{ciudad}")
+                nota("Radios de 500 m y 1 km alrededor de la zona. Color según supermercados faltantes en 1 km.")
 
 # ---------------------------------------------------------------------------
 # Pestaña 4: confiabilidad
@@ -659,4 +714,5 @@ menos {num(VALORES_README['f_sep'])} m. Los criterios pueden ajustarse en el pan
 
 st.write("")
 st.markdown(f'<div class="nota" style="border-top:1px solid {LINEA}; padding-top:0.8rem; margin-top:1.5rem">'
-            'Fuentes: Censo de Población y Vivienda 2024 (INE); OpenStreetMap.</div>', unsafe_allow_html=True)
+            f'Fuentes: Censo de Población y Vivienda 2024 (INE); OpenStreetMap, extracto del '
+            f'{fecha_larga(cfg["osm_fecha_descarga"])}.</div>', unsafe_allow_html=True)

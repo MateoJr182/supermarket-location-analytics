@@ -2,7 +2,7 @@
 
 Proyecto del curso *Data Analysis and Machine Learning* (Trabajo BI-ML 2026, Ingeniería Industrial, Universidad de Concepción). Usa solo datos abiertos, Censo 2024 y OpenStreetMap, para encontrar zonas del Gran Santiago y del Gran Concepción que hoy tienen menos supermercados de los que su demanda y accesibilidad harían esperar.
 
-> **Estado:** v2.0 en desarrollo. El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo y la brecha por zona están listos y corridos con los datos reales; el dashboard para la demo viene en la próxima iteración (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
+> **Estado:** v2.0 terminada (tag [`v2.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0)). El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo, la brecha por zona y el dashboard para la demo están listos y corridos con los datos reales (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
 
 ## Contenido
 
@@ -43,6 +43,8 @@ Abrir un supermercado es una inversión alta y difícil de revertir. Hoy la bús
 | [OpenStreetMap Chile (Geofabrik)](https://download.geofabrik.de/south-america/chile.html) | `chile.gpkg` | Vías, paraderos, uso de suelo residencial y 11 categorías de puntos de interés (puntos y polígonos) | Extracto del 2026-10-02 |
 | [Censo 2024, manzanas (INE)](https://censo2024.ine.gob.cl/resultados/) | `Cartografia_censo2024_Pais_Manzanas.parquet` | Personas por manzana (`n_per`) | Censo 2024 |
 | [Censo 2024, comunas (INE)](https://censo2024.ine.gob.cl/resultados/) | `Cartografia_censo2024_Pais_Comunal.parquet` | Límites comunales para armar cada ciudad | Censo 2024 |
+| [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9) | — (se consulta en línea) | Imagen satelital de las zonas candidatas, en la revisión y en el dashboard | Consultada en 2026-11 |
+| Google Maps | — (revisión manual) | Supermercados cercanos a cada zona candidata, para revisar lo que falta en OSM | 2026-11-29 |
 
 **Áreas de estudio** (definidas en `config.yaml`)
 
@@ -91,7 +93,7 @@ Abrir un supermercado es una inversión alta y difícil de revertir. Hoy la bús
 | `vias_km_<radio>`, `residencial_<radio>` | Kilómetros de vías y fracción residencial promedio en el radio |
 | `n_super_500m`, `n_super_1000m`, `dist_super_m` | Supermercados en el radio y distancia al más cercano. **Solo para la capa de decisión, no son predictores** |
 
-**Predicciones:** `data/processed/predicciones_250m.parquet`, una fila por celda habitable de 250 m, es la entrada del dashboard ([5.7](#57-modelo) a [5.9](#59-brecha-y-zonas-candidatas)).
+**Predicciones:** `data/processed/predicciones_250m.parquet`, una fila por celda habitable de 250 m, es la entrada del dashboard ([5.7](#57-modelo) a [5.10](#510-dashboard-para-la-demo)).
 
 | Columna | Descripción |
 | --- | --- |
@@ -123,11 +125,11 @@ flowchart TD
 | Filtro de habitabilidad y variables de entorno | Listo (v2) | `src/features.py`, `03_filtro_y_entorno.ipynb` |
 | Diagnóstico espacial (Moran, correlograma, LISA) | Listo (v2) | `02_diagnostico_espacial.ipynb` |
 | Modelo y brecha | Listo (v2) | `src/modelo.py`, `04_modelo.ipynb` |
-| Dashboard | Pendiente | |
+| Dashboard para la demo | Listo (v2) | `dashboard/app.py` ([cómo abrirlo](dashboard/README.md)) |
 
 ## 4. Decisiones metodológicas
 
-Cada decisión responde a un punto del feedback de la presentación de avance o a un problema detectado en la v1. Los issues de GitHub registran la discusión de cada una.
+Cada decisión responde a un punto del feedback de la presentación de avance o a un problema detectado en la v1.
 
 | Decisión | Motivo | Versión |
 | --- | --- | --- |
@@ -158,6 +160,8 @@ Cada decisión responde a un punto del feedback de la presentación de avance o 
 | No se optimiza la precisión; se reporta precisión y recall en el k% de celdas mejor puntuadas | Cambia lo propuesto en el avance. Con la pregunta nueva, las celdas puntuadas alto sin supermercado ("falsos positivos") son las oportunidades: optimizar la precisión dejaría solo lugares que ya tienen supermercado. El modelo se entrena con la devianza de Poisson | v2.0 |
 | Brecha con predicciones fuera de muestra y calibradas por ciudad | Si la celda se predice con un modelo que la vio, el modelo "memoriza" los supermercados y la brecha sale cerca de 0; la calibración evita faltantes artificiales en Concepción, donde el modelo subestima el total | v2.0 |
 | Zonas candidatas con reglas simples en `config.yaml` | Sin supermercado a 500 m, población en 1 km sobre la mediana, brecha positiva y 1,5 km entre zonas: reglas que un equipo de expansión puede discutir y cambiar | v2.0 |
+| Revisar las 30 zonas candidatas en Google Maps y en imagen satelital | OSM puede omitir supermercados o etiquetarlos con otra categoría; antes de presentar una zona como oportunidad se comprueba que no tenga un supermercado de cadena a 500 m y que el sector sea apto | v2.0 |
+| Dashboard en Streamlit que recalcula las zonas con la misma función del modelo (`elegir_candidatas`) | Corre en Python con los archivos ya versionados; con las reglas por defecto muestra las mismas zonas que este README, y un equipo de expansión puede probar sus propios criterios | v2.0 |
 
 ## 5. Resultados
 
@@ -353,12 +357,47 @@ La **brecha** de cada celda es la suma de supermercados esperados en 1 km a la r
 | 4 | Coronel | 3,4 | 4,4 | 1 | 5.742 | [ver](https://www.google.com/maps?q=-37.037327,-73.143346) |
 | 5 | Talcahuano | 2,8 | 2,8 | 0 | 18.269 | [ver](https://www.google.com/maps?q=-36.777274,-73.085212) |
 
-- Las zonas con mayor brecha combinan muchas vías y comercio con pocos supermercados en OSM. Tres de las cinco primeras de Santiago están en Las Condes, una comuna con mucho comercio: conviene revisarlas en Google Maps antes de leerlas como oportunidad, porque OSM puede tener supermercados sin mapear o etiquetados con otra categoría.
+- Las zonas con mayor brecha combinan muchas vías y comercio con pocos supermercados en OSM. Tres de las cinco primeras de Santiago están en Las Condes, una comuna con mucho comercio, y OSM puede tener supermercados sin mapear o etiquetados con otra categoría. Por eso todas las zonas se revisaron en Google Maps (abajo).
 - En Concepción las dos primeras zonas están en el centro, donde el modelo espera más supermercados de los que hay en 1 km (12,8 y 9,5 esperados contra 5 y 4 observados).
+
+**Revisión de las zonas en Google Maps**
+
+Las 30 zonas se revisaron el 2026-11-29 con dos fuentes: una búsqueda de "supermercado" en Google Maps alrededor de cada zona, midiendo la distancia a los supermercados de cadena (Líder, Unimarc, Santa Isabel, Jumbo, Tottus, aCuenta, Alvi, Super 10 y otras), y la imagen satelital de la zona, la misma que muestra la ficha del dashboard. Cada zona quedó en una de tres categorías:
+
+- **Ya tiene supermercado:** hay un supermercado de cadena a 500 m o menos que OSM no registra.
+- **No apta:** el sector no sirve para abrir un supermercado; por ejemplo, la zona cae en un río.
+- **Plausible:** ninguna de las anteriores. La nota de cada zona dice cuál es la cadena más cercana y si hay supermercados independientes cerca.
+
+| | Plausible | Ya tiene supermercado | No apta |
+| --- | ---: | ---: | ---: |
+| Gran Santiago | 13 | 2 | 0 |
+| Gran Concepción | 14 | 0 | 1 |
+
+- **27 de las 30 zonas siguen siendo plausibles.**
+- **Ya tienen supermercado** la zona 4 de Las Condes (Express de Líder a 430 m) y la zona 8 de San Miguel (Unimarc a 450 m). Ninguno de los dos está en OSM.
+- **No apta** la zona 10 de Concepción: su centro cae en el borde del río Biobío, y la parte poblada del radio es el centro de la ciudad, con Tottus, Unimarc y Líder a 730–810 m.
+- En tres zonas del oriente de Santiago (Las Condes 1, Ñuñoa 2 y Ñuñoa 10), Google Maps muestra 2 o 3 supermercados de cadena a 1 km, contra 1 en OSM. No hay ninguno a 500 m, pero la brecha de esas zonas está sobreestimada.
+- La búsqueda de Google Maps carga unos 25 resultados por zona, así que puede omitir algún local. Los supermercados independientes se anotan, pero no cuentan como "ya tiene"; cinco zonas plausibles tienen uno a menos de 500 m.
+
+Detalle de cada zona: [`resultados/modelo/revision_candidatas.csv`](resultados/modelo/revision_candidatas.csv), con la categoría, la cadena más cercana, su distancia y una nota.
+
+### 5.10 Dashboard para la demo
+
+`dashboard/app.py` (Streamlit y pydeck) convierte la brecha en una herramienta para un equipo de expansión. Lee `predicciones_250m.parquet`, los resultados de `resultados/modelo/` y la sección `decision` de `config.yaml`, y tiene cinco pestañas:
+
+- **Mapa de oportunidades:** las celdas habitables de cada ciudad coloreadas por supermercados faltantes en 1 km (la brecha), puntaje de idoneidad o habitantes en 1 km, con los supermercados actuales y las zonas candidatas.
+- **Ranking de zonas:** las candidatas con su enlace a Google Maps y su revisión. Los criterios de la barra lateral (distancia al supermercado más cercano, percentil de población, separación, número de zonas y comuna) recalculan las zonas con `elegir_candidatas`, la misma función del modelo; con los valores por defecto coinciden con las tablas de [5.9](#59-brecha-y-zonas-candidatas).
+- **Ficha de zona:** resumen de una candidata, su entorno comparado con la mediana de la ciudad, su revisión y una imagen satelital con radios de 500 m y 1 km y los supermercados de OSM (`dashboard/satelital.py`), además de un botón que busca supermercados cercanos en Google Maps.
+- **Confiabilidad del modelo:** métricas de la prueba final ([5.7](#57-modelo)) e importancia de variables, leídas de los CSV de `resultados/modelo/`.
+- **Metodología y limitaciones.**
+
+En el dashboard la brecha se llama "supermercados faltantes (1 km)", porque así se entiende sin explicación. El detalle de cada pestaña y las decisiones de diseño están en [`dashboard/README.md`](dashboard/README.md).
+
+![Mapa de oportunidades del dashboard en Gran Santiago](resultados/dashboard/1_mapa_santiago.png)
 
 ## 6. Riesgos de datos y limitaciones
 
-- **Cobertura desigual de OSM:** las comunas de mayores ingresos suelen estar mejor mapeadas, lo que sesga los conteos.
+- **Cobertura desigual de OSM:** las comunas de mayores ingresos suelen estar mejor mapeadas, lo que sesga los conteos. Aun así, la revisión de [5.9](#59-brecha-y-zonas-candidatas) encontró dos supermercados de cadena que OSM no registra, a menos de 500 m de zonas candidatas de Las Condes y San Miguel.
 - **Etiqueta `supermarket`:** mezcla cadenas con locales chicos; se puede revisar la columna `name` para marcar cadenas.
 - **Desfase temporal:** el Censo es de 2024 y el extracto de OSM de 2026; se registra la fecha de descarga en `config.yaml`.
 - **Sesgo heredado:** el modelo aprende de las decisiones pasadas de las cadenas, incluido el sesgo socioeconómico, y no hay variable de ingreso.
@@ -407,7 +446,15 @@ La **brecha** de cada celda es la suma de supermercados esperados en 1 km a la r
 
    Lee `data/processed/modelo_*.parquet`, genera `data/processed/predicciones_250m.parquet` y `resultados/modelo/`, y toma unos 3 minutos. Usa el archivo comunal de `data/raw/` solo para poner el nombre de la comuna; si no está, esa columna queda vacía.
 
-Las tablas de `data/processed/` sí se versionan, así que los notebooks de análisis se pueden correr sin descargar los datos crudos. La versión de la presentación de avance se puede revisar en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0) o con `git checkout v1.0`.
+7. Abrir el dashboard desde la raíz del repositorio:
+
+   ```bash
+   streamlit run dashboard/app.py
+   ```
+
+   Se abre en `http://localhost:8501`. Solo lee archivos versionados (`data/processed/`, `resultados/modelo/` y `config.yaml`), así que funciona sin los datos crudos y sin volver a entrenar; el mapa base necesita internet. Más detalle en [`dashboard/README.md`](dashboard/README.md).
+
+Las tablas de `data/processed/` sí se versionan, así que los notebooks de análisis y el dashboard se pueden correr sin descargar los datos crudos. La versión de la presentación de avance se puede revisar en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0) o con `git checkout v1.0`.
 
 ## 8. Estructura del repositorio
 
@@ -422,6 +469,11 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 ├── 02_diagnostico_espacial.ipynb      # Moran global, correlograma, LISA y población de la celda vs. entorno
 ├── 03_filtro_y_entorno.ipynb          # elige X, aplica el filtro y revisa las variables de entorno
 ├── 04_modelo.ipynb                    # compara modelos, valida por bloques, sensibilidad y brecha
+├── dashboard/
+│   ├── app.py                         # dashboard de la demo (Streamlit)
+│   ├── satelital.py                   # imagen satelital de una zona (Esri World Imagery) con radios de 500 m y 1 km
+│   └── README.md                      # cómo abrirlo, qué muestra cada pestaña y decisiones de diseño
+├── .streamlit/config.toml             # apariencia del dashboard
 ├── archivo/                           # v1 de la presentación de avance (tag v1.0)
 │   ├── 01_etl_v1.ipynb
 │   └── dataset_entrenamiento_<ciudad>.csv
@@ -433,7 +485,8 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 │   ├── etl_v2/                        # resumen de tamaños y mapa de control
 │   ├── features/                      # curva y mapa del filtro X, correlaciones de entorno
 │   ├── diagnostico_espacial/          # Moran, correlograma, LISA, Spearman y bloques de validación
-│   └── modelo/                        # partición, métricas de desarrollo y prueba final, precisión/recall, sensibilidad y zonas candidatas
+│   ├── modelo/                        # partición, métricas de desarrollo y prueba final, precisión/recall, sensibilidad, zonas candidatas y su revisión
+│   └── dashboard/                     # capturas del dashboard
 ├── requirements.txt
 └── README.md
 ```
@@ -442,11 +495,11 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 
 ## Historial de versiones
 
-### v2.0 — en desarrollo (desde 2026-10-18)
+### [v2.0](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0) — versión de la presentación final (2026-11-29)
 
-Responde al feedback de la presentación de avance. Ramas `ETL-V2`, `variables-entorno`, `diagnostico-espacial` y `modelo`.
+Desarrollada desde el 2026-10-18. Responde al feedback de la presentación de avance. Ramas `ETL-V2`, `variables-entorno`, `diagnostico-espacial` y `dashboard`; el modelo se trabajó directo en `main`.
 
-**Listo**
+**Cambios**
 
 - ETL reescrito como módulo (`src/etl.py`) con parámetros en `config.yaml` y un notebook que lo ejecuta (`01_etl_v2.ipynb`).
 - Grilla de celdas completas alineadas a múltiplos del tamaño; columna `frac_dentro` para las celdas de borde.
@@ -468,10 +521,9 @@ Responde al feedback de la presentación de avance. Ramas `ETL-V2`, `variables-e
 - Modelo (`src/modelo.py`, `04_modelo.ipynb`): un solo modelo con ambas ciudades. Prueba final con el 20% de los bloques de 3 km apartado antes de cualquier decisión; elección de la configuración y comparación de modelos solo con el 80% de desarrollo (validación cruzada por bloques). Gradient boosting Poisson contra GLM de Poisson y un modelo nulo: D² 0,34 en desarrollo y 0,40 en la prueba final, con intervalos bootstrap y precisión/recall en el k% mejor puntuado. También: validación aleatoria contra bloques de 1, 2, 3 y 5 km, I de Moran de los residuos, importancia de variables, coeficientes del GLM y prueba de sobredispersión.
 - Sensibilidad del modelo al tamaño de celda (125, 250, 500 y 1000 m y grilla desplazada), con métricas de desarrollo: 250 m se mantiene como tamaño principal.
 - Brecha por zona (esperados − observados en 1 km) con predicciones fuera de muestra y calibradas por ciudad, y 15 zonas candidatas por ciudad con comuna y enlace a Google Maps (`data/processed/predicciones_250m.parquet`, `resultados/modelo/zonas_candidatas.csv`).
-
-**Pendiente en esta versión**
-
-- Dashboard para la demo, a partir de `data/processed/predicciones_250m.parquet`.
+- Revisión de las 30 zonas candidatas en Google Maps y en imagen satelital (`resultados/modelo/revision_candidatas.csv`): 27 plausibles, 2 ya tienen un supermercado que OSM no registra y 1 no es apta (ver [5.9](#59-brecha-y-zonas-candidatas)).
+- Dashboard para la demo (`dashboard/app.py`, Streamlit y pydeck): mapa de supermercados faltantes en 1 km, ranking de zonas con criterios ajustables que reutiliza `elegir_candidatas`, ficha de zona con imagen satelital y revisión, confiabilidad del modelo y limitaciones (ver [5.10](#510-dashboard-para-la-demo)).
+- Próximos pasos documentados en la sección 6, entre ellos agregar una tercera ciudad.
 
 ### [v1.0](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0) — base de la presentación de avance (2026-10-07)
 
