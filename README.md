@@ -2,7 +2,7 @@
 
 Proyecto del curso *Data Analysis and Machine Learning* (Trabajo BI-ML 2026, Ingeniería Industrial, Universidad de Concepción). Usa solo datos abiertos, Censo 2024 y OpenStreetMap, para encontrar zonas del Gran Santiago y del Gran Concepción que hoy tienen menos supermercados de los que su demanda y accesibilidad harían esperar.
 
-> **Estado:** v2.0 terminada (tag [`v2.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0)). El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo, la brecha por zona y el dashboard para la demo están listos y corridos con los datos reales (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
+> **Estado:** v2.0 terminada (tag [`v2.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0), con la corrección [`v2.0.1`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0.1) para instalar el dashboard con Python 3.10). El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo, la brecha por zona y el dashboard para la demo están listos y corridos con los datos reales (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
 
 ## Contenido
 
@@ -494,6 +494,12 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 ---
 
 ## Historial de versiones
+
+### [v2.0.1](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0.1) — corrección del dashboard (2026-11-29)
+
+- `requirements.txt` pedía Streamlit 1.67, que necesita Python 3.11, aunque este README indica Python 3.10 o superior. Con Python 3.10 quedaba instalada una versión antigua de Streamlit y el dashboard fallaba en la pestaña de confiabilidad (`altair_chart()` no aceptaba el argumento `width`). Ahora se pide Streamlit 1.65, la última versión compatible con Python 3.10, y el dashboard se probó con 1.65 y 1.67.
+- Al abrirse, el dashboard revisa la versión de Streamlit y, si es antigua, explica cómo actualizarla en vez de fallar a mitad de la página.
+- Las pestañas del dashboard guardan la pestaña elegida: al cambiar la zona, la vista de la ficha, la ciudad o un filtro, la página ya no vuelve a la primera pestaña.
 
 ### [v2.0](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0) — versión de la presentación final (2026-11-29)
 

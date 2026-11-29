@@ -22,7 +22,7 @@ esda>=2.5
 jupyter
 
 # Dashboard
-streamlit>=1.67   # probado con 1.67; versiones antiguas no aceptan width="stretch"
+streamlit>=1.65   # probado con 1.65 (última versión para Python 3.10) y 1.67
 pydeck>=0.9
 altair>=5         # gráficos de la pestaña de confiabilidad (también se instala con streamlit)
 requests          # imagen satelital de la ficha (también se instala con streamlit)
