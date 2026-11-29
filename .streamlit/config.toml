@@ -1,0 +1,22 @@
+# Apariencia del dashboard (streamlit run dashboard/app.py desde la raíz del repositorio)
+[theme]
+base = "light"
+primaryColor = "#162d4f"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f5f1"
+textColor = "#1c1c1a"
+linkColor = "#162d4f"
+borderColor = "#e3e1db"
+baseRadius = "4px"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+headingFont = "Source Serif 4:https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap, serif"
+headingFontWeights = 600
+
+[theme.sidebar]
+backgroundColor = "#f6f5f1"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

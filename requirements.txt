@@ -20,3 +20,7 @@ esda>=2.5
 
 # Notebooks
 jupyter
+
+# Dashboard
+streamlit>=1.67   # probado con 1.67; versiones antiguas no aceptan width="stretch"
+pydeck>=0.9
