@@ -18,8 +18,11 @@ Pasos:
    `resultados/modelo/ajuste_gradient_boosting.csv`), entrenado con los supermercados de 2024 y con
    predicciones fuera de muestra (5 particiones por bloques de 3 km). Brecha en 1 km calibrada por ciudad.
 5. `prueba`: qué parte de los supermercados nuevos cae en el 5, 10 y 20% de celdas con mayor brecha en
-   2024, contra lo que se esperaría al azar y contra dos reglas simples (más habitantes en 1 km y mayor
-   puntaje del modelo).
+   2024, contra lo que se esperaría al azar y contra otras reglas: el puntaje del modelo (dónde "calza" un
+   supermercado), el mismo puntaje con un modelo sin las variables de comercios de OSM (robustez, porque
+   esas variables son de 2026) y la población en 1 km.
+6. `graficos`: curva de captura (qué % de los nuevos cae en el k% de celdas mejor puntuadas por cada regla)
+   y mapa de los supermercados de 2024 y los nuevos sobre el puntaje de 2024.
 
 Ojo: la fecha de OSM es cuando alguien mapeó el supermercado, no cuando abrió. Un "nuevo" puede ser un
 local antiguo que nadie había mapeado. Por eso el resultado es exploratorio.
@@ -248,9 +251,19 @@ def params_elegidos() -> dict:
             "min_samples_leaf": int(g.min_samples_leaf), "l2_regularization": float(g.l2_regularization)}
 
 
-def brecha_antes(cfg: dict, tabla: pd.DataFrame) -> pd.DataFrame:
+def columnas_comercios(X: pd.DataFrame) -> list[str]:
+    """Variables que salen de los puntos de interés de OSM (comercios, educación, salud y deporte)."""
+    return [c for c in X.columns if (c.startswith("conteo_") and c != "conteo_paraderos")
+            or c.split("_")[0] in ("comercio", "educacion", "salud", "deporte")]
+
+
+def brecha_antes(cfg: dict, tabla: pd.DataFrame, sin_comercios: bool = False) -> pd.DataFrame:
     m = cfg["modelo"]
-    X = mod.matriz_x(tabla, cfg)
+    # n_supermercados_actual (2026) queda fuera: sería usar el futuro para predecir el pasado
+    X = mod.matriz_x(tabla.drop(columns="n_supermercados_actual"), cfg)
+    assert "n_supermercados_actual" not in X.columns
+    if sin_comercios:  # robustez: los puntos de interés son de OSM 2026 y podrían haberse mapeado junto al supermercado
+        X = X.drop(columns=columnas_comercios(X))
     y = tabla["n_supermercados"].to_numpy(dtype=float)
     w = mod.pesos_por_ciudad(tabla) if m["pesos_por_ciudad"] else None
     div = mod.divisiones_espaciales(tabla, m["bloque_validacion_m"], m["n_folds"])
@@ -272,17 +285,20 @@ def _wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     return 100 * (c - m), 100 * (c + m)
 
 
-def prueba(pred: pd.DataFrame, fotos: pd.DataFrame, cfg: dict, tipos=("creado", "recategorizado")) -> pd.DataFrame:
+def reglas(cfg: dict) -> dict[str, str]:
     radio = cfg["decision"]["radio_brecha_m"]
+    return {"Puntaje del modelo": "esperado", "Puntaje sin comercios de OSM": "esperado_sin_comercios",
+            "Brecha en 2024": f"brecha_{radio}m", "Habitantes en 1 km": "pob_1000m"}
+
+
+def prueba(pred: pd.DataFrame, fotos: pd.DataFrame, cfg: dict, tipos=("creado", "recategorizado")) -> pd.DataFrame:
     nuevos = fotos[(fotos.estado == "nuevo") & fotos.tipo_nuevo.isin(tipos)].copy()
     nuevos["id_celda"] = a_celdas(nuevos, cfg)
-    reglas = {"Brecha en 2024 (modelo)": f"brecha_{radio}m", "Puntaje del modelo": "esperado",
-              "Habitantes en 1 km": "pob_1000m"}
     filas = []
     for ciudad in [*cfg["ciudades"], "ambas"]:
         p = pred if ciudad == "ambas" else pred[pred.ciudad == ciudad]
         n_ = nuevos[nuevos.id_celda.isin(p.id_celda)]
-        for nombre, col in reglas.items():
+        for nombre, col in reglas(cfg).items():
             # el top se calcula dentro de cada ciudad, así "ambas" no mezcla escalas
             pct_rank = p.groupby("ciudad")[col].rank(pct=True, method="first")
             rank = dict(zip(p.id_celda, pct_rank))
@@ -297,6 +313,119 @@ def prueba(pred: pd.DataFrame, fotos: pd.DataFrame, cfg: dict, tipos=("creado", 
             fila["percentil_medio"] = float(np.mean(r_nuevos)) if len(n_) else math.nan
             filas.append(fila)
     return pd.DataFrame(filas)
+
+
+def curva_captura(pred: pd.DataFrame, fotos: pd.DataFrame, cfg: dict, hasta_pct: int = 50) -> pd.DataFrame:
+    """% de supermercados nuevos en el k% de celdas mejor ordenadas por cada regla, k = 1..hasta_pct."""
+    nuevos = fotos[(fotos.estado == "nuevo") & fotos.en_area]
+    filas = []
+    for ciudad, p in pred.groupby("ciudad"):
+        n_ = nuevos[nuevos.ciudad == ciudad]
+        for nombre, col in reglas(cfg).items():
+            rank = dict(zip(p.id_celda, p[col].rank(pct=True, method="first")))
+            r = n_.id_celda.map(rank).to_numpy()
+            for k in range(0, hasta_pct + 1):
+                filas.append({"ciudad": ciudad, "regla": nombre, "pct_celdas": k,
+                              "pct_nuevos": 100 * float((r > 1 - k / 100).mean()) if len(r) else math.nan})
+    return pd.DataFrame(filas)
+
+
+COLORES = {"Puntaje del modelo": "#257de0", "Brecha en 2024": "#f47230", "Habitantes en 1 km": "#00b894"}
+NOMBRES_CIUDAD = {"stgo": "Gran Santiago", "ccp": "Gran Concepción"}
+
+
+def graficos(pred: pd.DataFrame, fotos: pd.DataFrame, cfg: dict) -> dict[str, Path]:
+    """Curva de captura y mapa de supermercados de 2024 y nuevos (PNG en resultados/temporal/)."""
+    import matplotlib.pyplot as plt
+    from matplotlib.colors import LinearSegmentedColormap
+
+    plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
+                         "axes.edgecolor": "#999999", "axes.labelcolor": "#191919", "xtick.color": "#666666",
+                         "ytick.color": "#666666"})
+    salida = {}
+    curva = curva_captura(pred, fotos, cfg)
+    nuevos = fotos[(fotos.estado == "nuevo") & fotos.en_area]
+    fig, ejes = plt.subplots(1, 2, figsize=(11, 4.4), sharey=True)
+    for ax, ciudad in zip(ejes, ["stgo", "ccp"]):
+        d = curva[curva.ciudad == ciudad]
+        ax.plot([0, 50], [0, 50], color="#999999", lw=1.2, ls=(0, (4, 3)))
+        ax.text(50, 50, " Azar", color="#666666", va="center", fontsize=9)
+        ax.axvline(10, color="#dddddd", lw=1, zorder=0)
+        finales = {}
+        for nombre, color in COLORES.items():
+            dd = d[d.regla == nombre]
+            ax.plot(dd.pct_celdas, dd.pct_nuevos, color=color, lw=2, solid_capstyle="round")
+            y10 = float(dd.loc[dd.pct_celdas == 10, "pct_nuevos"].iloc[0])
+            ax.plot([10], [y10], "o", ms=6, color=color, mec="white", mew=1.5, zorder=5)
+            ax.annotate(f"{y10:.0f}%", (10, y10), xytext=(-6, 4), textcoords="offset points", ha="right",
+                        fontsize=8.5, color="#191919")
+            finales[nombre] = float(dd.pct_nuevos.iloc[-1])
+        # etiquetas al final de cada línea, separadas al menos 7 puntos para que no se tapen
+        orden = sorted(finales.items(), key=lambda kv: -kv[1])
+        ys = []
+        for i, (nombre, y) in enumerate(orden):
+            ys.append(min(y, ys[-1] - 7) if ys else y)
+        for (nombre, _), y in zip(orden, ys):
+            ax.text(50.5, y, nombre, color="#191919", va="center", fontsize=9)
+        n = int((nuevos.ciudad == ciudad).sum())
+        ax.set_title(f"{NOMBRES_CIUDAD[ciudad]} ({n} supermercados nuevos)", loc="left", fontsize=11, color="#191919")
+        ax.set_xlim(0, 50)
+        ax.set_ylim(0, 102)
+        ax.set_xlabel("% de celdas habitables, de mayor a menor según cada regla")
+        ax.grid(axis="y", color="#eeeeee", lw=0.8)
+    ejes[0].set_ylabel("% de los supermercados nuevos")
+    fig.suptitle("¿Dónde aparecieron los supermercados nuevos (agosto 2024 a octubre 2026)?", x=0.01, ha="left",
+                 fontsize=12, color="#191919")
+    fig.tight_layout(rect=(0, 0, 0.9, 0.95))
+    salida["curva"] = SALIDA / "curva_captura_nuevos.png"
+    fig.savefig(salida["curva"], dpi=150, bbox_inches="tight")
+    plt.close(fig)
+
+    # Mapa: clases del puntaje de 2024 (10% superior, siguiente 15%, resto), supermercados de 2024 y nuevos
+    from matplotlib.colors import ListedColormap
+    from matplotlib.patches import Patch
+    clases = ListedColormap(["#e9e9e9", "#9dc8f7", "#257de0"])
+    marcos = {}
+    for ciudad in ["stgo", "ccp"]:
+        p = pred[pred.ciudad == ciudad]
+        xs, ys = p.x.quantile([0.005, 0.995]), p.y.quantile([0.005, 0.995])
+        marcos[ciudad] = (xs.iloc[0] - 1500, xs.iloc[1] + 1500, ys.iloc[0] - 1500, ys.iloc[1] + 1500)
+    anchos = [(m[1] - m[0]) / (m[3] - m[2]) for m in marcos.values()]
+    fig, ejes = plt.subplots(1, 2, figsize=(4.6 * sum(anchos) + 1, 6.6), gridspec_kw={"width_ratios": anchos})
+    for ax, ciudad in zip(ejes, ["stgo", "ccp"]):
+        p = pred[pred.ciudad == ciudad]
+        crs = cfg["ciudades"][ciudad]["crs_utm"]
+        pct = p["esperado"].rank(pct=True)
+        matriz = np.full((p.iy.max() + 1, p.ix.max() + 1), np.nan)
+        matriz[p.iy, p.ix] = np.select([pct > 0.9, pct > 0.75], [2, 1], 0)
+        x0 = float((p.x - (p.ix + 0.5) * 250).iloc[0])
+        y0 = float((p.y - (p.iy + 0.5) * 250).iloc[0])
+        ax.imshow(matriz, origin="lower", cmap=clases, vmin=0, vmax=2, interpolation="nearest",
+                  extent=(x0, x0 + matriz.shape[1] * 250, y0, y0 + matriz.shape[0] * 250))
+        antes = fotos[(fotos.foto == "antes") & (fotos.ciudad == ciudad) & fotos.en_area]
+        n_ = nuevos[nuevos.ciudad == ciudad]
+        for pts, estilo in [(antes, dict(s=6, c="#444444", lw=0, zorder=3)),
+                            (n_, dict(s=44, c="#f47230", edgecolors="white", linewidths=1.2, zorder=4))]:
+            xy = gpd.GeoSeries(gpd.points_from_xy(pts.lon, pts.lat), crs=4326).to_crs(crs)
+            ax.scatter(xy.x, xy.y, **estilo)
+        m = marcos[ciudad]
+        ax.set_xlim(m[0], m[1]); ax.set_ylim(m[2], m[3]); ax.set_aspect("equal")
+        ax.set_xticks([]); ax.set_yticks([])
+        for lado in ax.spines.values():
+            lado.set_visible(False)
+        ax.set_title(f"{NOMBRES_CIUDAD[ciudad]}: {len(n_)} nuevos", loc="left", fontsize=11, color="#191919")
+    fig.legend(handles=[Patch(color="#257de0", label="10% de celdas con mayor puntaje en 2024"),
+                        Patch(color="#9dc8f7", label="Siguiente 15%"), Patch(color="#e9e9e9", label="Resto de las celdas habitables"),
+                        plt.Line2D([], [], ls="", marker="o", ms=3, color="#444444", label="Supermercado en OSM en 2024"),
+                        plt.Line2D([], [], ls="", marker="o", ms=8, color="#f47230", mec="white",
+                                   label="Supermercado nuevo en OSM (ago. 2024 a oct. 2026)")],
+               loc="lower center", ncol=3, frameon=False, fontsize=9)
+    fig.suptitle("Supermercados nuevos sobre el puntaje del modelo de 2024", x=0.01, ha="left", fontsize=12, color="#191919")
+    fig.tight_layout(rect=(0, 0.08, 1, 0.95))
+    salida["mapa"] = SALIDA / "mapa_supermercados_nuevos.png"
+    fig.savefig(salida["mapa"], dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    return salida
 
 
 # ---------------------------------------------------------------------------
@@ -317,12 +446,15 @@ def ejecutar(cfg: dict) -> dict:
     _log(f"Cambios en OSM (celdas habitables):\n{resumen}")
 
     pred = brecha_antes(cfg, tabla)
+    pred["esperado_sin_comercios"] = brecha_antes(cfg, tabla, sin_comercios=True)["esperado"]
     resultado = prueba(pred, fotos, cfg)
     resultado_creados = prueba(pred, fotos, cfg, tipos=("creado",))
     resultado.round(3).to_csv(SALIDA / "prueba_temporal.csv", index=False)
     resultado_creados.round(3).to_csv(SALIDA / "prueba_temporal_solo_creados.csv", index=False)
     radio = cfg["decision"]["radio_brecha_m"]
-    pred[["id_celda", "ciudad", "x", "y", "n_supermercados", "n_supermercados_actual", "esperado",
+    curva_captura(pred, fotos, cfg).round(2).to_csv(SALIDA / "curva_captura_nuevos.csv", index=False)
+    figuras = graficos(pred, fotos, cfg)
+    pred[["id_celda", "ciudad", "x", "y", "n_supermercados", "n_supermercados_actual", "esperado", "esperado_sin_comercios",
           f"esperado_{radio}m", f"n_super_{radio}m", f"brecha_{radio}m", "pob_1000m"]] \
         .to_parquet(SALIDA / "brecha_2024_250m.parquet", index=False)
     with open(SALIDA / "parametros.json", "w", encoding="utf-8") as f:
@@ -330,7 +462,7 @@ def ejecutar(cfg: dict) -> dict:
         json.dump({"fuente": fuente, "fechas": fechas, "params_gbm": params_elegidos()},
                   f, ensure_ascii=False, indent=2)
     return {"fotos": fotos, "resumen": resumen, "tabla": tabla, "pred": pred, "prueba": resultado,
-            "prueba_creados": resultado_creados}
+            "prueba_creados": resultado_creados, "figuras": figuras}
 
 
 if __name__ == "__main__":

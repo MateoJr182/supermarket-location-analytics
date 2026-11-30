@@ -1,0 +1,1572 @@
+osm_id,nombre,tipo,marca,lon,lat,ciudad,foto,fecha,estado,tipo_nuevo,id_celda,en_area
+node/250446212,Montserrat,supermarket,,-70.5415718,-33.3901184,stgo,antes,2024-07-31,eliminado,,stgo_250_173_397,True
+node/252853202,Coliseo,supermarket,,-70.5719383,-33.4189789,stgo,antes,2024-07-31,eliminado,,stgo_250_162_384,True
+node/252957709,Unimarc,supermarket,Unimarc,-70.5852751,-33.4153061,stgo,antes,2024-07-31,se_mantiene,,stgo_250_157_386,True
+node/252991803,Jumbo,supermarket,Jumbo,-70.5405509,-33.4280275,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_380,True
+node/254252117,Santa Isabel,supermarket,Santa Isabel,-70.5187054,-33.3742141,stgo,antes,2024-07-31,se_mantiene,,stgo_250_181_404,True
+node/256041610,Santa Isabel,supermarket,Santa Isabel,-70.6374908,-33.4431645,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_373,True
+node/267183559,Lider Express,supermarket,Lider,-70.5333497,-33.3850311,stgo,antes,2024-07-31,se_mantiene,,stgo_250_176_399,True
+node/312090416,Mall Chino,supermarket,,-70.5916187,-33.6147884,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_297,True
+node/312090484,Santa Isabel,supermarket,,-70.5790997,-33.601922,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_303,True
+node/312300679,Jumbo,supermarket,,-70.5766163,-33.6116427,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_299,True
+node/336164144,Unimarc,supermarket,Unimarc,-70.5688182,-33.3765609,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_403,True
+node/350553062,Tottus,supermarket,Tottus,-70.5756572,-33.4011978,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_392,True
+node/355352149,Unimarc,supermarket,Unimarc,-70.5810433,-33.5807009,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_312,True
+node/358792465,Lider,supermarket,Lider,-70.5160297,-33.4019861,stgo,antes,2024-07-31,se_mantiene,,stgo_250_183_392,True
+node/445000554,Santa Isabel,supermarket,Santa Isabel,-70.6105089,-33.4219948,stgo,antes,2024-07-31,se_mantiene,,stgo_250_148_383,True
+node/447556358,Jumbo,supermarket,Jumbo,-70.5147311,-33.4021018,stgo,antes,2024-07-31,se_mantiene,,stgo_250_183_392,True
+node/470330659,Lider Express,supermarket,Lider,-70.6446627,-33.4380073,stgo,antes,2024-07-31,eliminado,,stgo_250_135_375,True
+node/482800548,Lider,supermarket,Lider,-70.6674641,-33.5464992,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_327,True
+node/484815460,Los Alpes,supermarket,,-70.6548593,-33.4453371,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_372,True
+node/583469161,Jumbo,supermarket,Jumbo,-70.5461228,-33.3917576,stgo,antes,2024-07-31,se_mantiene,,stgo_250_171_396,True
+node/588163134,Lider,supermarket,Lider,-70.4985883,-33.3903494,stgo,antes,2024-07-31,se_mantiene,,stgo_250_189_397,True
+node/603970791,Ekono,supermarket,,-70.565783,-33.4143025,stgo,antes,2024-07-31,se_mantiene,,stgo_250_164_386,True
+node/612587351,Unimarc,supermarket,Unimarc,-70.6393551,-33.4408914,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_374,True
+node/616745230,Santa Isabel,supermarket,Santa Isabel,-70.5667827,-33.4109455,stgo,antes,2024-07-31,se_mantiene,,stgo_250_164_388,True
+node/671601415,Jumbo,supermarket,Jumbo,-70.5975275,-33.4650977,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_364,True
+node/711014511,Lider Express,supermarket,Lider,-70.5994299,-33.4453169,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_372,True
+node/737158484,Granjero Productos Naturales,supermarket,,-70.616107,-33.4241498,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_382,True
+node/762573806,Lider Express,supermarket,Lider,-70.5907026,-33.595362,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_306,True
+node/823646578,Erbi,supermarket,,-70.5450143,-33.3762426,stgo,antes,2024-07-31,se_mantiene,,stgo_250_172_403,True
+node/830539475,Unimarc,supermarket,Unimarc,-70.4947454,-33.3644866,stgo,antes,2024-07-31,se_mantiene,,stgo_250_190_409,True
+node/842071351,Jumbo,supermarket,Jumbo,-70.5141162,-33.3572201,stgo,antes,2024-07-31,se_mantiene,,stgo_250_183_412,True
+node/885534284,Lider Plaza America,supermarket,Lider,-70.716773,-34.1723241,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_49,False
+node/889745743,Lider,supermarket,Lider,-70.6475955,-33.4371234,stgo,antes,2024-07-31,se_mantiene,,stgo_250_134_376,True
+node/890485105,Lider,supermarket,Lider,-70.5579298,-33.5673119,stgo,antes,2024-07-31,eliminado,,stgo_250_168_318,True
+node/890724897,Lider,supermarket,Lider,-70.6791808,-33.3641739,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_408,True
+node/1012495840,Santa Isabel,supermarket,Santa Isabel,-70.6701523,-33.3472036,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_415,True
+node/1018360266,Santa Isabel,supermarket,Santa Isabel,-70.57093,-33.3904971,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_397,True
+node/1019372609,Punto Rabié,supermarket,,-70.6021417,-33.5516366,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_325,True
+node/1019374161,Lider,supermarket,Lider,-70.5966485,-33.5181629,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_340,True
+node/1019374207,Tottus,supermarket,Tottus,-70.5954147,-33.519794,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_339,True
+node/1038517049,Santa Isabel,supermarket,Santa Isabel,-70.7299147,-33.3828556,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_399,True
+node/1064723013,Lider,supermarket,Lider,-70.5516298,-33.4184171,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_384,True
+node/1100625673,Santa Isabel,supermarket,Santa Isabel,-70.5427099,-33.4408251,stgo,antes,2024-07-31,se_mantiene,,stgo_250_173_375,True
+node/1114558044,Santa Isabel,supermarket,Santa Isabel,-70.5388252,-33.4234585,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_382,True
+node/1117902499,Lider Express,supermarket,Lider,-70.5208434,-33.352205,stgo,antes,2024-07-31,se_mantiene,,stgo_250_180_414,True
+node/1119559405,Jumbo,supermarket,Jumbo,-70.5453356,-33.3431279,stgo,antes,2024-07-31,se_mantiene,,stgo_250_171_418,True
+node/1128666787,Productor,supermarket,,-70.5069066,-33.3562516,stgo,antes,2024-07-31,se_mantiene,,stgo_250_186_412,True
+node/1157169748,O2 deportes,supermarket,,-70.6519719,-33.4398747,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_374,True
+node/1237824799,Lider Express,supermarket,Lider,-70.5494292,-33.4877046,stgo,antes,2024-07-31,se_mantiene,,stgo_250_171_354,True
+node/1242124352,Lider,supermarket,Lider,-70.5758353,-33.5993013,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_304,True
+node/1261419454,Santa Isabel,supermarket,Santa Isabel,-70.7997045,-33.6235224,stgo,antes,2024-07-31,se_mantiene,,stgo_250_79_292,False
+node/1272095967,Jumbo,supermarket,Jumbo,-70.7243258,-34.1849815,stgo,antes,2024-07-31,se_mantiene,,stgo_250_111_43,False
+node/1272134420,Mercado de Rancagua,supermarket,,-70.7513887,-34.1670873,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_51,False
+node/1275802563,Las Brisas de Chicureo,supermarket,,-70.6953615,-33.2386811,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_463,True
+node/1306307921,Supermercado  Acuenta,supermarket,,-70.7377092,-33.8079238,stgo,antes,2024-07-31,eliminado,,stgo_250_103_211,False
+node/1309372868,Lider,supermarket,Lider,-70.7106974,-33.6318147,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_289,True
+node/1319668462,,supermarket,,-70.7623322,-33.455412,stgo,antes,2024-07-31,se_mantiene,,stgo_250_91_367,True
+node/1345751011,Lider,supermarket,Lider,-70.5512557,-33.5598504,stgo,antes,2024-07-31,se_mantiene,,stgo_250_171_322,True
+node/1571247304,Santa Isabel,supermarket,Santa Isabel,-70.7432533,-34.1695845,stgo,antes,2024-07-31,eliminado,,stgo_250_104_50,False
+node/1571443580,Hiper Lider,supermarket,,-70.7314267,-34.1804156,stgo,antes,2024-07-31,eliminado,,stgo_250_108_45,False
+node/1628880587,Santa Isabel,supermarket,,-70.7055292,-34.1615703,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_54,False
+node/1629991090,Los Hornitos,supermarket,,-70.8752373,-33.8720081,stgo,antes,2024-07-31,se_mantiene,,stgo_250_53_181,False
+node/1654480570,Tottus,supermarket,Tottus,-70.7041355,-33.5912914,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_307,True
+node/1675004832,Unimarc,supermarket,,-70.7396933,-33.7329846,stgo,antes,2024-07-31,se_mantiene,,stgo_250_102_244,False
+node/1675007093,Supermercado 10,supermarket,,-70.7398217,-33.7294563,stgo,antes,2024-07-31,se_mantiene,,stgo_250_102_245,False
+node/1706209970,Tottus,supermarket,,-70.6985722,-34.1772021,stgo,antes,2024-07-31,se_mantiene,,stgo_250_120_47,False
+node/1722083139,Santa Isabel,supermarket,Santa Isabel,-70.6566663,-33.4448365,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_372,True
+node/1758053214,Lider Express,supermarket,Lider,-70.749685,-34.1667312,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_51,False
+node/1758053222,Mayorista 10,supermarket,,-70.7502133,-34.1660475,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_52,False
+node/1758053237,Cugat,supermarket,,-70.75041,-34.1686769,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_51,False
+node/1758053242,Unimarc,supermarket,Unimarc,-70.7508813,-34.1665137,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_51,False
+node/1779926218,Jumbo,supermarket,Jumbo,-70.6072834,-33.4180565,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_384,True
+node/1798620297,Super Bodega aCuenta,supermarket,,-70.7141491,-34.1544174,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_57,False
+node/1825701361,Unimarc,supermarket,Unimarc,-70.735121,-34.1715121,stgo,antes,2024-07-31,se_mantiene,,stgo_250_107_49,False
+node/1868198030,Unimarc,supermarket,Unimarc,-70.7041747,-34.1763527,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_47,False
+node/1869399783,Unimarc,supermarket,,-70.7262472,-34.1557042,stgo,antes,2024-07-31,eliminado,,stgo_250_110_56,False
+node/1905012810,Acuenta,supermarket,,-70.6947997,-33.6120284,stgo,antes,2024-07-31,eliminado,,stgo_250_118_298,True
+node/1912389260,Santa Isabel,supermarket,,-70.7386539,-34.1554159,stgo,antes,2024-07-31,se_mantiene,,stgo_250_105_56,False
+node/1930893444,Unimarc El Abrazo de Maipú,supermarket,,-70.7710008,-33.5418409,stgo,antes,2024-07-31,se_mantiene,,stgo_250_89_328,True
+node/1972839234,Unimarc,supermarket,Unimarc,-70.7230417,-34.0680809,stgo,antes,2024-07-31,eliminado,,stgo_250_110_95,False
+node/2026340014,Santa Isabel,supermarket,Santa Isabel,-70.6683298,-33.5007631,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_347,True
+node/2027945287,Ekono,supermarket,,-70.6520112,-33.5774077,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_313,True
+node/2067561689,Comercial China,supermarket,,-70.7069001,-33.4323564,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_377,True
+node/2084126381,Unimarc,supermarket,Unimarc,-70.7796315,-33.5439204,stgo,antes,2024-07-31,se_mantiene,,stgo_250_86_327,True
+node/2158118972,Tottus,supermarket,Tottus,-70.556305,-33.57042,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_317,True
+node/2181876025,Express de Líder,supermarket,,-70.7691575,-33.5448979,stgo,antes,2024-07-31,se_mantiene,,stgo_250_89_327,True
+node/2186763396,Santa Isabel,supermarket,Santa Isabel,-70.65732,-33.4401256,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_374,True
+node/2232185889,Jumbo,supermarket,Jumbo,-70.6075552,-33.5096462,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_344,True
+node/2251075048,Santa Isabel,supermarket,,-70.7418297,-33.8085745,stgo,antes,2024-07-31,eliminado,,stgo_250_102_210,False
+node/2312125612,Unimarc,supermarket,,-70.7752668,-33.7308606,stgo,antes,2024-07-31,se_mantiene,,stgo_250_89_245,False
+node/2312158911,Unimarc,supermarket,,-70.7434602,-33.7628535,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_231,False
+node/2312997196,Mayorista 10,supermarket,,-70.7019899,-33.5941969,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_306,True
+node/2313310841,Alvi,supermarket,,-70.690958,-33.5736857,stgo,antes,2024-07-31,se_mantiene,,stgo_250_119_315,True
+node/2318662596,Monserrat,supermarket,,-70.7049193,-33.4060082,stgo,antes,2024-07-31,eliminado,,stgo_250_112_389,True
+node/2331202986,Monserrat,supermarket,,-70.5709005,-33.6342615,stgo,antes,2024-07-31,eliminado,,stgo_250_164_289,True
+node/2338746517,Tottus,supermarket,Tottus,-70.7408629,-34.1689614,stgo,antes,2024-07-31,se_mantiene,,stgo_250_105_50,False
+node/2390120636,Santa Isabel,supermarket,Santa Isabel,-70.6233585,-33.5576679,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_322,True
+node/2390241614,SuperBodega Acuenta,supermarket,,-70.6059498,-33.5822024,stgo,antes,2024-07-31,se_mantiene,,stgo_250_150_312,True
+node/2401634378,Santa Isabel,supermarket,Santa Isabel,-70.6631295,-33.4196105,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_383,True
+node/2410387944,Jumbo,supermarket,Jumbo,-70.5848348,-33.5711986,stgo,antes,2024-07-31,se_mantiene,,stgo_250_158_317,True
+node/2428449884,Super 81,supermarket,,-70.9798296,-33.6789867,stgo,antes,2024-07-31,se_mantiene,,stgo_250_12_266,False
+node/2437230277,Los Alpes,supermarket,,-70.5986368,-33.4059733,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_390,True
+node/2463431710,Alvi,supermarket,,-70.7569955,-33.5122537,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_342,True
+node/2465537538,Mayorista 10,supermarket,,-70.7917577,-33.5525624,stgo,antes,2024-07-31,se_mantiene,,stgo_250_81_324,True
+node/2528090148,Santa Isabel,supermarket,Santa Isabel,-70.6633132,-33.5388461,stgo,antes,2024-07-31,se_mantiene,,stgo_250_129_330,True
+node/2546265929,Lider Express,supermarket,Lider,-70.6483719,-33.4389001,stgo,antes,2024-07-31,se_mantiene,,stgo_250_134_375,True
+node/2592756526,Santa Isabel,supermarket,Santa Isabel,-70.649842,-33.433708,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_377,True
+node/2868691570,Lider Express,supermarket,Lider,-70.6520296,-33.4361265,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_376,True
+node/2887451142,Felipe - Almacén,supermarket,,-70.6340177,-33.4405369,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_374,True
+node/2970887049,Unimarc,supermarket,Unimarc,-70.6539661,-33.4388305,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_375,True
+node/3053548850,Tottus,supermarket,Tottus,-70.5694845,-33.4527555,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_369,True
+node/3068695379,Los Alpes,supermarket,,-70.6532587,-33.4473615,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_371,True
+node/3086202908,Lider Express,supermarket,Lider,-70.6002902,-33.5022183,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_347,True
+node/3134199065,Unimarc,supermarket,,-70.88108,-33.286606,stgo,antes,2024-07-31,eliminado,,stgo_250_46_441,True
+node/3198433190,Alvi Club Mayorista,supermarket,,-70.7392022,-33.4554016,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_367,True
+node/3299838426,Emporio Verde,supermarket,,-70.6391322,-33.3780817,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_402,True
+node/3362741578,Almacen Ancud,supermarket,,-70.6265035,-33.6284883,stgo,antes,2024-07-31,se_mantiene,,stgo_250_143_291,True
+node/3404105493,Unimarc,supermarket,Unimarc,-70.648977,-33.441994,stgo,antes,2024-07-31,eliminado,,stgo_250_133_373,True
+node/3455702537,Unimarc,supermarket,,-70.6202441,-33.4631868,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_364,True
+node/3472055100,Lider Express,supermarket,,-70.7686727,-34.1793921,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_46,False
+node/3708646052,Mall Chino,supermarket,,-70.7869446,-33.5055248,stgo,antes,2024-07-31,se_mantiene,,stgo_250_83_344,True
+node/3721001495,Santa Isabel,supermarket,Santa Isabel,-70.5403664,-33.4519902,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_370,True
+node/3893561161,Ekono,supermarket,,-70.6929931,-33.4683603,stgo,antes,2024-07-31,se_mantiene,,stgo_250_117_362,True
+node/3898537090,Anita,supermarket,,-70.5266492,-33.4743924,stgo,antes,2024-07-31,se_mantiene,,stgo_250_179_360,True
+node/3937088972,Almacen el Lucho,supermarket,,-70.6741396,-33.507955,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_344,True
+node/4018074573,Santa Isabel,supermarket,Santa Isabel,-70.6839195,-33.6154383,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_296,True
+node/4073647468,El Maulén,supermarket,,-70.5307864,-33.6194375,stgo,antes,2024-07-31,se_mantiene,,stgo_250_179_295,True
+node/4286937752,Monserrat,supermarket,,-70.7042628,-33.2782377,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_446,False
+node/4289752355,R Y J Almacen y botilleria,supermarket,,-70.730412,-33.4471392,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_371,True
+node/4317064591,Super 10,supermarket,,-70.6126477,-33.4839723,stgo,antes,2024-07-31,se_mantiene,,stgo_250_147_355,True
+node/4317064693,Santa Isabel,supermarket,Santa Isabel,-70.7575956,-33.5095665,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_343,True
+node/4317064697,Unimarc,supermarket,,-70.6644453,-33.3869111,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_398,True
+node/4317069394,Lider Express,supermarket,Lider,-70.7580517,-33.5108757,stgo,antes,2024-07-31,se_mantiene,,stgo_250_93_342,True
+node/4317102790,Lider Express,supermarket,Lider,-70.6567675,-33.4438942,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_373,True
+node/4317102791,Super 10,supermarket,,-70.6897203,-33.5072541,stgo,antes,2024-07-31,eliminado,,stgo_250_119_344,True
+node/4317105491,Ekono,supermarket,,-70.6270752,-33.503758,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_346,True
+node/4317109489,Super 10,supermarket,,-70.649981,-33.4339837,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_377,True
+node/4317109591,Ekono,supermarket,Ekono,-70.6762719,-33.4354554,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_376,True
+node/4317109790,Tottus Express,supermarket,Tottus,-70.6205659,-33.3899657,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_397,True
+node/4317256692,Super Bodega,supermarket,,-70.9010313,-33.7516391,stgo,antes,2024-07-31,se_mantiene,,stgo_250_42_235,False
+node/4326635790,Acuenta,supermarket,,-70.7301715,-34.0673221,stgo,antes,2024-07-31,se_mantiene,,stgo_250_108_96,False
+node/4341932589,Mayorista 10,supermarket,,-70.8992515,-33.6075697,stgo,antes,2024-07-31,se_mantiene,,stgo_250_42_298,False
+node/4347800569,OK market,supermarket,,-70.6608711,-33.45356,stgo,antes,2024-07-31,se_mantiene,,stgo_250_129_368,True
+node/4350362391,Tottus,supermarket,Tottus,-70.6826325,-33.4526539,stgo,antes,2024-07-31,se_mantiene,,stgo_250_121_369,True
+node/4355260192,Montserrat,supermarket,,-70.6504596,-33.4635828,stgo,antes,2024-07-31,eliminado,,stgo_250_133_364,True
+node/4362565289,Santa Isabel,supermarket,Santa Isabel,-70.7894112,-33.5475341,stgo,antes,2024-07-31,se_mantiene,,stgo_250_82_326,True
+node/4375393989,Unimarc,supermarket,Unimarc,-70.586186,-33.3990005,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_393,True
+node/4385068089,Lider Express,supermarket,Lider,-70.6211608,-33.4495012,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_370,True
+node/4404587691,Monserrat,supermarket,,-70.7261154,-33.4681353,stgo,antes,2024-07-31,eliminado,,stgo_250_105_361,True
+node/4423986892,Lider Express,supermarket,Lider,-70.6443244,-33.4219797,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_382,True
+node/4423999009,Lider Express,supermarket,Lider,-70.7053616,-33.4566915,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_367,True
+node/4425395707,Lider Express,supermarket,Lider,-70.6085252,-33.4228187,stgo,antes,2024-07-31,se_mantiene,,stgo_250_148_382,True
+node/4433454994,Gastronomia Peruna,supermarket,,-70.67574,-33.205203,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_478,True
+node/4434966629,Unimarc,supermarket,Unimarc,-70.5397745,-33.3570601,stgo,antes,2024-07-31,se_mantiene,,stgo_250_173_412,True
+node/4436524506,Sabores de Sur,supermarket,,-70.5921024,-33.4483931,stgo,antes,2024-07-31,eliminado,,stgo_250_155_371,True
+node/4444772236,Lider Express,supermarket,Lider,-70.6060274,-33.4542477,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_368,True
+node/4444970069,Supermarket Al Toque,supermarket,,-70.6268493,-33.4668714,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_363,True
+node/4448467434,Lider Express,supermarket,,-70.827643,-33.5615596,stgo,antes,2024-07-31,se_mantiene,,stgo_250_68_319,True
+node/4454128736,La Oferta,supermarket,,-70.6875943,-33.4831766,stgo,antes,2024-07-31,se_mantiene,,stgo_250_119_355,True
+node/4454128737,Comercial Siad Taleb,supermarket,,-70.6877208,-33.4835132,stgo,antes,2024-07-31,se_mantiene,,stgo_250_119_355,True
+node/4455686091,El Triunfo,supermarket,,-70.7506225,-33.4265209,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_380,True
+node/4455805402,El Dragón,supermarket,,-70.6715481,-33.4695335,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_361,True
+node/4457208650,Unimarc,supermarket,Unimarc,-70.7569212,-33.4798937,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_356,True
+node/4462579994,Supermercado Chino,supermarket,,-70.6760371,-33.4551763,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_367,True
+node/4463786186,Jumbo,supermarket,Jumbo,-70.7579581,-33.4967064,stgo,antes,2024-07-31,se_mantiene,,stgo_250_93_349,True
+node/4464029035,Santa Isabel,supermarket,,-70.9182666,-33.6598805,stgo,antes,2024-07-31,se_mantiene,,stgo_250_35_275,False
+node/4472218091,Zona de Quesos,supermarket,,-70.6016103,-33.5819987,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_312,True
+node/4473814548,Ekono,supermarket,Ekono,-70.7382285,-33.4929051,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_350,True
+node/4474186488,Ahorra Food Depot,supermarket,,-70.6499932,-33.4535202,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_368,True
+node/4497765227,Sabropan,supermarket,,-70.8058337,-33.5702684,stgo,antes,2024-07-31,se_mantiene,,stgo_250_76_316,True
+node/4499457290,principito,supermarket,,-70.8731027,-33.5991517,stgo,antes,2024-07-31,se_mantiene,,stgo_250_51_302,False
+node/4503166698,Jumbo,supermarket,Jumbo,-70.708999,-33.6336248,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_288,True
+node/4507330506,Unimarc,supermarket,,-70.5555143,-33.53504,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_333,True
+node/4530314390,Nature Market,supermarket,,-70.6513276,-33.4473791,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_371,True
+node/4613283971,Catalina,supermarket,,-70.5712142,-33.5933482,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_307,True
+node/4743727827,Juanita,supermarket,,-70.5583116,-33.4136582,stgo,antes,2024-07-31,se_mantiene,,stgo_250_167_387,True
+node/4828895822,Assi Market,supermarket,,-70.644453,-33.4316969,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_378,True
+node/4981497876,Lotte Mart,supermarket,,-70.644935,-33.4291662,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_379,True
+node/4981497887,China House Market,supermarket,,-70.6443523,-33.4317083,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_378,True
+node/4998764368,Mayorista 10,supermarket,,-70.5722365,-33.5352463,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_333,True
+node/5129510036,Lider Express,supermarket,Lider,-70.7565403,-33.6315691,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_289,False
+node/5180985696,Erbi,supermarket,,-70.7693283,-33.6270603,stgo,antes,2024-07-31,eliminado,,stgo_250_90_291,False
+node/5197618549,Ekono,supermarket,,-70.7990689,-33.5652602,stgo,antes,2024-07-31,se_mantiene,,stgo_250_79_318,True
+node/5262149422,Chinese Mark,supermarket,,-70.6073417,-33.4204771,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_383,True
+node/5295886334,Super Mayorista 10,supermarket,,-70.5989992,-33.5197173,stgo,antes,2024-07-31,eliminado,,stgo_250_153_339,True
+node/5359511621,Tottus,supermarket,Tottus,-70.540047,-33.41581,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_386,True
+node/5472977784,Ekono,supermarket,,-70.9458683,-33.6747486,stgo,antes,2024-07-31,se_mantiene,,stgo_250_25_268,False
+node/5473097676,Ekono,supermarket,,-70.7863904,-33.5362318,stgo,antes,2024-07-31,se_mantiene,,stgo_250_83_331,True
+node/5473133944,Ekono,supermarket,,-70.750728,-33.4701392,stgo,antes,2024-07-31,se_mantiene,,stgo_250_96_360,True
+node/5473287258,Lider Express,supermarket,Lider,-70.6434785,-33.4054857,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_390,True
+node/5473411541,Lider Express,supermarket,Lider,-70.6554122,-33.4237432,stgo,antes,2024-07-31,eliminado,,stgo_250_131_382,True
+node/5473584360,Ekono,supermarket,,-70.7276274,-33.3993893,stgo,antes,2024-07-31,eliminado,,stgo_250_104_392,True
+node/5512677233,Ekono,supermarket,Ekono,-70.5843151,-33.4138581,stgo,antes,2024-07-31,se_mantiene,,stgo_250_157_386,True
+node/5548856525,Santa Isabel,supermarket,Santa Isabel,-70.680086,-33.4516965,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_369,True
+node/5654466921,Los No Hay Ná,supermarket,,-70.6371156,-33.4981851,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_349,True
+node/5656357822,Lider,supermarket,Lider,-70.6444027,-33.4379635,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_375,True
+node/5689198257,Unimarc,supermarket,Unimarc,-70.6161517,-33.4380707,stgo,antes,2024-07-31,se_mantiene,,stgo_250_146_375,True
+node/5735093929,Unimarc,supermarket,,-70.9407686,-33.6696548,stgo,antes,2024-07-31,se_mantiene,,stgo_250_27_271,False
+node/5756949390,Unimarc,supermarket,Unimarc,-70.5444929,-33.4093498,stgo,antes,2024-07-31,eliminado,,stgo_250_172_389,True
+node/5760221108,Reyes Market,supermarket,,-70.6900996,-33.6411749,stgo,antes,2024-07-31,eliminado,,stgo_250_120_285,True
+node/6056127068,Grocery Store,supermarket,,-70.6016185,-33.4295774,stgo,antes,2024-07-31,se_mantiene,,stgo_250_151_379,True
+node/6120249486,,supermarket,,-70.6435461,-33.4311463,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_378,True
+node/6145478888,Santa Isabel,supermarket,Santa Isabel,-70.6495226,-33.4338378,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_377,True
+node/6347499140,Santa Isabel,supermarket,Santa Isabel,-70.5441627,-33.4793759,stgo,antes,2024-07-31,se_mantiene,,stgo_250_173_358,True
+node/6484524874,Supermercados Erbi Núcleo Ochagavía,supermarket,Supermercados Erbi,-70.6675059,-33.4915634,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_351,True
+node/6631486050,Comercial Castro,supermarket,,-70.7640392,-33.6296516,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_290,False
+node/6712195186,La Bakería,supermarket,,-70.7165013,-33.3676876,stgo,antes,2024-07-31,se_mantiene,,stgo_250_108_406,True
+node/6765350509,Lider Express,supermarket,Lider,-70.5775358,-33.4259615,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_381,True
+node/6769432706,Rimoren's,supermarket,,-70.6433975,-33.9573364,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_145,False
+node/6935414695,Minimercado,supermarket,,-70.6370905,-33.4315633,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_378,True
+node/7012698385,Tottus,supermarket,Tottus,-70.6258723,-33.4418444,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_374,True
+node/7049315534,Lider Express,supermarket,Lider,-70.5939899,-33.5352407,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_332,True
+node/7049813579,,supermarket,,-70.3526572,-33.6411413,stgo,antes,2024-07-31,se_mantiene,,stgo_250_245_287,True
+node/7049821550,San José,supermarket,,-70.3519756,-33.6379274,stgo,antes,2024-07-31,se_mantiene,,stgo_250_245_288,True
+node/7590854235,Emporio Market,supermarket,,-70.6915028,-33.4381878,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_375,True
+node/7697437736,Minimarket el porvenir,supermarket,,-70.7768701,-33.6275136,stgo,antes,2024-07-31,se_mantiene,,stgo_250_87_290,False
+node/7827669478,Tottus,supermarket,Tottus,-70.6280805,-33.2787782,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_446,True
+node/8008019999,Tottus,supermarket,,-70.5541188,-33.499266,stgo,antes,2024-07-31,eliminado,,stgo_250_169_349,True
+node/8633701616,Mall chino,supermarket,,-70.569011,-33.5818222,stgo,antes,2024-07-31,eliminado,,stgo_250_164_312,True
+node/8858730117,Jumbo El Llano,supermarket,Jumbo,-70.6516023,-33.4858477,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_354,True
+node/9074371952,Lider Express,supermarket,Lider,-70.7387359,-33.3522495,stgo,antes,2024-07-31,se_mantiene,,stgo_250_99_413,True
+node/9115319377,Almacén y verdulería,supermarket,,-70.5792251,-33.5044543,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_346,True
+node/9115373562,,supermarket,,-70.5847656,-33.5004621,stgo,antes,2024-07-31,se_mantiene,,stgo_250_158_348,True
+node/9115405477,Don Edu,supermarket,,-70.5801055,-33.5018834,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_347,True
+node/9115408805,Almacén Ex- Jacinto,supermarket,,-70.582082,-33.5013691,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_348,True
+node/9130455281,Minimarket Valle De Noviciado,supermarket,,-70.86371,-33.3928042,stgo,antes,2024-07-31,se_mantiene,,stgo_250_53_394,True
+node/9188092275,Jumbo,supermarket,Jumbo,-70.6535122,-33.4243612,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_381,True
+node/9243957427,Minimarket sub,supermarket,,-70.6545194,-33.4366684,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_376,True
+node/9472633786,Supermercado Erbi,supermarket,,-70.6195083,-33.4338554,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_377,True
+node/9649160468,Santa Isabel,supermarket,,-70.6662056,-33.2070344,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_478,True
+node/9886372036,Supermercado Los González,supermarket,,-70.7863591,-34.2292792,stgo,antes,2024-07-31,se_mantiene,,stgo_250_88_23,False
+node/9930037526,Santa Isabel,supermarket,Santa Isabel,-70.746201,-33.3230321,stgo,antes,2024-07-31,se_mantiene,,stgo_250_96_426,True
+node/9930102853,Tottus,supermarket,Tottus,-70.6782764,-33.3537297,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_412,True
+node/10028500675,Santa Isabel,supermarket,Santa Isabel,-70.6297543,-33.455027,stgo,antes,2024-07-31,se_mantiene,,stgo_250_141_368,True
+node/10054909318,Jumbo,supermarket,Jumbo,-70.5176094,-33.3256002,stgo,antes,2024-07-31,se_mantiene,,stgo_250_181_426,True
+node/10132034327,Minimarket Cumbre,supermarket,,-70.563361,-33.4698677,stgo,antes,2024-07-31,se_mantiene,,stgo_250_165_362,True
+node/10774289745,Tottus,supermarket,Tottus,-70.7180017,-33.5174801,stgo,antes,2024-07-31,se_mantiene,,stgo_250_108_340,True
+node/11071528707,Unimarc,supermarket,Unimarc,-70.677015,-34.1699492,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_50,False
+node/11151556497,Santa Isabel,supermarket,Santa Isabel,-70.5105011,-33.3531863,stgo,antes,2024-07-31,se_mantiene,,stgo_250_184_414,True
+node/11231050958,Erbi,supermarket,,-70.5404245,-33.4911738,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_352,True
+node/11373789948,Lider Express,supermarket,Lider,-70.7452562,-33.3229855,stgo,antes,2024-07-31,se_mantiene,,stgo_250_97_426,True
+node/11484157879,wowi,supermarket,,-70.6406494,-33.535395,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_332,True
+node/11515260369,China House Market,supermarket,,-70.6079635,-33.423001,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_382,True
+node/11515426270,King Market,supermarket,,-70.6178309,-33.4517333,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_369,True
+node/11754077410,Ekono,supermarket,Ekono,-70.7464149,-33.436622,stgo,antes,2024-07-31,eliminado,,stgo_250_97_375,True
+node/11765217551,Lider Express,supermarket,Lider,-70.5385981,-33.3238862,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_426,True
+node/11800137631,Supermercado Santa Teresa,supermarket,,-71.0183592,-33.5784152,stgo,antes,2024-07-31,se_mantiene,,stgo_250_-3_311,False
+node/11934191818,Tottus,supermarket,Tottus,-70.5552466,-33.4719982,stgo,antes,2024-07-31,eliminado,,stgo_250_168_361,True
+node/11944774437,Oxxo,supermarket,,-70.5708519,-33.4093169,stgo,antes,2024-07-31,eliminado,,stgo_250_162_388,True
+node/11976918097,Tottus,supermarket,Tottus,-70.7576521,-33.5058786,stgo,antes,2024-07-31,se_mantiene,,stgo_250_93_344,True
+node/12055569017,Mermeñadas Doña Olivia de Olivar,supermarket,,-70.844481,-34.2263656,stgo,antes,2024-07-31,se_mantiene,,stgo_250_67_24,False
+way/23675225,Lider,supermarket,Lider,-70.5778305,-33.4859788,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_354,True
+way/24402037,Lider,supermarket,Lider,-70.5122912,-33.3697462,stgo,antes,2024-07-31,se_mantiene,,stgo_250_184_406,True
+way/28593302,Lider Express,supermarket,Lider,-70.5742831,-33.4284385,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_380,True
+way/30594714,Lider,supermarket,Lider,-70.5679808,-33.3869824,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_398,True
+way/31587008,Lider,supermarket,Lider,-70.5708698,-33.5450034,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_328,True
+way/33102634,Lider,supermarket,Lider,-70.6921196,-33.4527997,stgo,antes,2024-07-31,se_mantiene,,stgo_250_117_368,True
+way/33972819,Lider,supermarket,Lider,-70.6412135,-33.3934664,stgo,antes,2024-07-31,se_mantiene,,stgo_250_136_395,True
+way/34152274,Jumbo,supermarket,Jumbo,-70.5788977,-33.4301724,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_379,True
+way/36821710,Lider,supermarket,Lider,-70.5436732,-33.460459,stgo,antes,2024-07-31,se_mantiene,,stgo_250_173_366,True
+way/37845016,Lider Express,supermarket,Lider,-70.657462,-33.4541422,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_368,True
+way/37854464,Jumbo,supermarket,Jumbo,-70.7517919,-33.4800939,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_356,True
+way/37854487,Lider,supermarket,Lider,-70.7471809,-33.4804729,stgo,antes,2024-07-31,se_mantiene,,stgo_250_97_356,True
+way/37912141,Unimarc,supermarket,Unimarc,-70.5980775,-33.4484075,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_371,True
+way/38622391,Unimarc,supermarket,Unimarc,-70.6599285,-33.4067674,stgo,antes,2024-07-31,se_mantiene,,stgo_250_129_389,True
+way/39533365,Lider,supermarket,Lider,-70.5997749,-33.474445,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_359,True
+way/39619589,Lider,supermarket,Lider,-70.5916299,-33.5115608,stgo,antes,2024-07-31,se_mantiene,,stgo_250_155_343,True
+way/40520280,Lider Express,supermarket,Lider,-70.5966236,-33.4228301,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_382,True
+way/45331840,Lider Express,supermarket,Lider,-70.6197434,-33.4293569,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_379,True
+way/51441804,Lider,supermarket,Lider,-70.7090942,-33.5162071,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_340,True
+way/51961428,Unimarc,supermarket,Unimarc,-70.5560186,-33.4400514,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_375,True
+way/54381478,Lider,supermarket,Lider,-70.6007867,-33.453116,stgo,antes,2024-07-31,se_mantiene,,stgo_250_151_369,True
+way/83638633,Tottus,supermarket,Tottus,-70.6520917,-33.4537316,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_368,True
+way/86328867,Lider,supermarket,Lider,-70.6021552,-33.5194386,stgo,antes,2024-07-31,se_mantiene,,stgo_250_151_339,True
+way/90439830,Lider,supermarket,Lider,-70.7276967,-33.3562299,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_411,True
+way/92997061,Unimarc,supermarket,Unimarc,-70.6073942,-33.5138398,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_342,True
+way/94978188,Santa Isabel,supermarket,Santa Isabel,-70.5723181,-33.5402004,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_330,True
+way/95475010,Lider Express,supermarket,,-70.5589558,-33.5940206,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_307,True
+way/106063853,Tottus,supermarket,Tottus,-70.7346771,-33.7315917,stgo,antes,2024-07-31,se_mantiene,,stgo_250_104_245,False
+way/107912778,Tottus,supermarket,Tottus,-70.9004239,-33.6065242,stgo,antes,2024-07-31,se_mantiene,,stgo_250_41_299,False
+way/111093740,Supermercado Santa Isabel,supermarket,,-70.7123287,-33.981312,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_134,False
+way/112159559,Monserrat,supermarket,,-70.6788895,-33.2063749,stgo,antes,2024-07-31,eliminado,,stgo_250_121_478,True
+way/112519024,Lider,supermarket,Lider,-70.7580523,-33.4719416,stgo,antes,2024-07-31,se_mantiene,,stgo_250_93_360,True
+way/115513302,,supermarket,,-70.7422825,-33.8135447,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_208,False
+way/115567548,Supermercado El Sol,supermarket,,-70.7410145,-33.8214128,stgo,antes,2024-07-31,se_mantiene,,stgo_250_102_205,False
+way/116018070,Lider,supermarket,Lider,-70.5349808,-33.4406609,stgo,antes,2024-07-31,se_mantiene,,stgo_250_176_375,True
+way/123590144,Cugat,supermarket,,-70.7755791,-34.1667761,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_51,False
+way/126821566,Lider,supermarket,Lider,-70.9255554,-33.6620715,stgo,antes,2024-07-31,se_mantiene,,stgo_250_32_274,False
+way/131014311,Maxi Ahorro,supermarket,,-70.5829392,-33.568313,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_318,True
+way/142147003,Tottus,supermarket,Tottus,-70.6764065,-33.2035818,stgo,antes,2024-07-31,se_mantiene,,stgo_250_121_479,True
+way/146212430,Santa Isabel,supermarket,Santa Isabel,-70.642508,-33.4722876,stgo,antes,2024-07-31,se_mantiene,,stgo_250_136_360,True
+way/147709138,Unimarc,supermarket,,-70.683923,-33.7348291,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_243,False
+way/148698468,AliStore,supermarket,,-70.8557117,-33.6068031,stgo,antes,2024-07-31,se_mantiene,,stgo_250_58_299,False
+way/151967309,Lider,supermarket,Lider,-70.6222839,-33.4841837,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_355,True
+way/152906392,Montserrat,supermarket,,-70.5765828,-33.6095319,stgo,antes,2024-07-31,eliminado,,stgo_250_161_300,True
+way/154151046,Ekono,supermarket,,-70.5906835,-33.5218155,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_338,True
+way/154246244,Lider Express,supermarket,Lider,-70.5926769,-33.4255976,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_381,True
+way/155060116,A Cuenta,supermarket,,-70.7394515,-33.7319332,stgo,antes,2024-07-31,se_mantiene,,stgo_250_102_244,False
+way/156425306,Acuenta,supermarket,,-70.6774468,-33.5088351,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_344,True
+way/157974537,Lider Express,supermarket,Lider,-70.6306513,-33.4407505,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_374,True
+way/158130609,Unimarc,supermarket,Unimarc,-70.5831326,-33.4542615,stgo,antes,2024-07-31,se_mantiene,,stgo_250_158_368,True
+way/158307218,Santa Isabel,supermarket,Santa Isabel,-70.5607716,-33.4527729,stgo,antes,2024-07-31,se_mantiene,,stgo_250_166_369,True
+way/158768952,Lider,supermarket,Lider,-70.5754477,-33.4633961,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_364,True
+way/165360654,Jumbo,supermarket,Jumbo,-70.7284607,-34.1734216,stgo,antes,2024-07-31,se_mantiene,,stgo_250_109_49,False
+way/168084777,Unimarc,supermarket,Unimarc,-70.6557061,-33.5037257,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_346,True
+way/168523166,Tottus,supermarket,Tottus,-70.6756177,-33.5535237,stgo,antes,2024-07-31,se_mantiene,,stgo_250_124_324,True
+way/169473875,Santa Isabel,supermarket,Santa Isabel,-70.5672591,-33.5499643,stgo,antes,2024-07-31,se_mantiene,,stgo_250_165_326,True
+way/169473991,Vega Mercado,supermarket,,-70.5661712,-33.5491425,stgo,antes,2024-07-31,se_mantiene,,stgo_250_165_326,True
+way/170292965,Supermercado Alvi,supermarket,,-70.7411271,-33.4745257,stgo,antes,2024-07-31,se_mantiene,,stgo_250_99_358,True
+way/171141118,Lider Express,supermarket,Lider,-70.6502827,-33.4911968,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_352,True
+way/171412821,Lider Express,supermarket,Lider,-70.619858,-33.4453688,stgo,antes,2024-07-31,se_mantiene,,stgo_250_144_372,True
+way/172868715,Tottus,supermarket,Tottus,-70.8175401,-33.5717779,stgo,antes,2024-07-31,se_mantiene,,stgo_250_72_315,True
+way/172869545,Acuenta,supermarket,,-70.7942326,-33.5538274,stgo,antes,2024-07-31,se_mantiene,,stgo_250_80_323,True
+way/173386249,Santa Isabel,supermarket,Santa Isabel,-70.7453417,-33.3591923,stgo,antes,2024-07-31,se_mantiene,,stgo_250_97_410,True
+way/173535066,Alvi,supermarket,,-70.6765791,-33.390244,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_396,True
+way/173535082,Lider,supermarket,Lider,-70.6763579,-33.3908948,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_396,True
+way/175934782,Mall Chino,supermarket,,-70.7870534,-33.5180786,stgo,antes,2024-07-31,se_mantiene,,stgo_250_83_339,True
+way/176241580,Lider,supermarket,Lider,-70.6280184,-33.2767973,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_447,True
+way/177708303,Ekono,supermarket,Ekono,-70.7758927,-33.512253,stgo,antes,2024-07-31,eliminado,,stgo_250_87_342,True
+way/177708304,Ekono,supermarket,,-70.7758809,-33.5122208,stgo,antes,2024-07-31,se_mantiene,,stgo_250_87_342,True
+way/180081156,Unimarc,supermarket,Unimarc,-70.6712281,-33.3507005,stgo,antes,2024-07-31,se_mantiene,,stgo_250_124_414,True
+way/180348760,Unimarc,supermarket,Unimarc,-70.5958559,-33.5269093,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_336,True
+way/180348763,Unimarc,supermarket,Unimarc,-70.5905493,-33.5393596,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_331,True
+way/180396584,Unimarc,supermarket,Unimarc,-70.6065009,-33.4377058,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_376,True
+way/180645354,Supermercado,supermarket,,-70.6517353,-34.1823143,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_45,False
+way/180646077,Supermercado Ramírez,supermarket,,-70.6531542,-34.1803351,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_46,False
+way/180833833,Santa Isabel,supermarket,Santa Isabel,-70.6640522,-33.451757,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_369,True
+way/180978019,Ekono,supermarket,,-70.5870114,-33.5466462,stgo,antes,2024-07-31,eliminado,,stgo_250_157_327,True
+way/184994821,Lider Express,supermarket,Lider,-70.6085738,-33.4399658,stgo,antes,2024-07-31,se_mantiene,,stgo_250_148_375,True
+way/186352957,Santa Isabel,supermarket,,-70.7405784,-33.4772226,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_357,True
+way/186984738,Ekono,supermarket,,-70.5889308,-33.4801054,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_357,True
+way/187888658,Unimarc,supermarket,Unimarc,-70.7229614,-34.0680031,stgo,antes,2024-07-31,se_mantiene,,stgo_250_111_95,False
+way/188151851,Mayorista 10,supermarket,,-70.5796326,-33.5066085,stgo,antes,2024-07-31,se_mantiene,,stgo_250_160_345,True
+way/190593471,Lider,supermarket,Lider,-70.6013437,-33.4366304,stgo,antes,2024-07-31,se_mantiene,,stgo_250_151_376,True
+way/190640949,Lider Express,supermarket,Lider,-70.6292406,-33.446591,stgo,antes,2024-07-31,se_mantiene,,stgo_250_141_372,True
+way/192122674,Lider Express,supermarket,Lider,-70.6694446,-33.3532046,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_413,True
+way/192294470,Santa Isabel,supermarket,Santa Isabel,-70.6296574,-33.5867076,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_309,True
+way/192629928,Lider,supermarket,Lider,-70.7240947,-33.4452392,stgo,antes,2024-07-31,se_mantiene,,stgo_250_105_372,True
+way/193166720,Jumbo,supermarket,Jumbo,-70.5923597,-33.3997792,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_393,True
+way/193166727,Lider Express,supermarket,Lider,-70.5907151,-33.3994146,stgo,antes,2024-07-31,eliminado,,stgo_250_155_393,True
+way/194211363,Alvi,supermarket,,-70.5283001,-33.3792839,stgo,antes,2024-07-31,se_mantiene,,stgo_250_178_402,True
+way/194986832,Unimarc,supermarket,Unimarc,-70.6258572,-33.4555504,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_368,True
+way/194986834,Lider Express,supermarket,Lider,-70.6269532,-33.4558399,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_367,True
+way/195917365,SuperBodega aCuenta,supermarket,,-70.6392683,-33.3791062,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_401,True
+way/201326433,Unimarc,supermarket,Unimarc,-70.7368691,-34.1397711,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_63,False
+way/207040253,Monserrat,supermarket,,-70.5756549,-33.6085192,stgo,antes,2024-07-31,eliminado,,stgo_250_162_300,True
+way/207694851,Tottus,supermarket,Tottus,-70.9316879,-33.6630484,stgo,antes,2024-07-31,se_mantiene,,stgo_250_30_274,False
+way/208636006,Santa Isabel,supermarket,Santa Isabel,-70.7018035,-33.4410682,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_374,True
+way/208769690,Lider,supermarket,Lider,-70.7562538,-33.5022308,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_346,True
+way/215875067,Jumbo,supermarket,Jumbo,-70.5566202,-33.4880209,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_354,True
+way/222403424,La Oferta,supermarket,,-70.6730694,-33.5717348,stgo,antes,2024-07-31,eliminado,,stgo_250_125_316,True
+way/222921239,Acuenta,supermarket,,-70.7120666,-33.4155724,stgo,antes,2024-07-31,se_mantiene,,stgo_250_110_385,True
+way/230453247,Santa Isabel,supermarket,,-70.6187022,-33.550658,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_325,True
+way/236073918,Lider,supermarket,Lider,-70.6345687,-33.5456198,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_328,True
+way/238753393,Monserrat,supermarket,,-70.7764695,-33.5316324,stgo,antes,2024-07-31,se_mantiene,,stgo_250_87_333,True
+way/238753399,Unimarc Silva Carvallo,supermarket,,-70.7747454,-33.5326314,stgo,antes,2024-07-31,se_mantiene,,stgo_250_87_333,True
+way/238794208,Mayorista 10,supermarket,,-70.7914445,-33.5527195,stgo,antes,2024-07-31,eliminado,,stgo_250_81_323,True
+way/243171412,Unimarc,supermarket,Unimarc,-70.563536,-33.4266302,stgo,antes,2024-07-31,se_mantiene,,stgo_250_165_381,True
+way/247973434,Montserrat,supermarket,,-70.7291341,-33.4683437,stgo,antes,2024-07-31,se_mantiene,,stgo_250_104_361,True
+way/251114077,Alvi,supermarket,,-70.7362927,-33.3627286,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_408,True
+way/255819748,Mayorista 10,supermarket,,-70.7499491,-33.4440094,stgo,antes,2024-07-31,se_mantiene,,stgo_250_96_372,True
+way/255819749,Alvi,supermarket,,-70.7528173,-33.4437476,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_372,True
+way/263488146,Ekono,supermarket,,-70.7517534,-33.4604454,stgo,antes,2024-07-31,se_mantiene,,stgo_250_95_365,True
+way/263495031,Ekono,supermarket,,-70.7433324,-33.4615564,stgo,antes,2024-07-31,se_mantiene,,stgo_250_98_364,True
+way/263495032,Ekono,supermarket,,-70.7623574,-33.4414375,stgo,antes,2024-07-31,se_mantiene,,stgo_250_91_373,True
+way/263495033,Ekono,supermarket,,-70.7580837,-33.4313784,stgo,antes,2024-07-31,eliminado,,stgo_250_93_378,True
+way/263495034,Ekono,supermarket,,-70.7711154,-33.4332953,stgo,antes,2024-07-31,se_mantiene,,stgo_250_88_377,True
+way/273274038,Santa Isabel,supermarket,Santa Isabel,-70.5455842,-33.4076124,stgo,antes,2024-07-31,se_mantiene,,stgo_250_172_389,True
+way/274716994,Unimarc,supermarket,Unimarc,-70.5559445,-33.59025,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_308,True
+way/276589870,Tottus Express,supermarket,Tottus,-70.5494938,-33.3837262,stgo,antes,2024-07-31,se_mantiene,,stgo_250_170_400,True
+way/280589912,Santa Isabel,supermarket,Santa Isabel,-70.5537724,-33.4076881,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_389,True
+way/281021167,Lider Express,supermarket,Lider,-70.5694513,-33.5805494,stgo,antes,2024-07-31,se_mantiene,,stgo_250_164_312,True
+way/281398829,Supermercado Mayorista 10,supermarket,,-70.5736496,-33.5776659,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_314,True
+way/282399264,Mayorista 10,supermarket,,-70.7493018,-34.1698213,stgo,antes,2024-07-31,se_mantiene,,stgo_250_102_50,False
+way/282399267,Mayorista 10,supermarket,,-70.7499778,-34.1695434,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_50,False
+way/289661669,Alvi,supermarket,,-70.7501036,-34.1646813,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_52,False
+way/291858670,Mayorista 10,supermarket,,-70.7302571,-33.4448849,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_372,True
+way/300550627,Santa Isabel,supermarket,Santa Isabel,-70.5913308,-33.4357959,stgo,antes,2024-07-31,se_mantiene,,stgo_250_155_377,True
+way/302321629,Lider Express,supermarket,Lider,-70.616366,-33.4266355,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_380,True
+way/304731300,Lider Express,supermarket,Lider,-70.6706081,-34.1676659,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_51,False
+way/309111890,Santa Isabel,supermarket,Santa Isabel,-70.8814884,-33.6105503,stgo,antes,2024-07-31,se_mantiene,,stgo_250_48_297,False
+way/313588830,Superbodega aCuenta,supermarket,,-70.6755126,-33.5832295,stgo,antes,2024-07-31,eliminado,,stgo_250_125_311,True
+way/319554384,Santa Isabel Carlos Valdovinos,supermarket,Santa Isabel,-70.6630028,-33.4793674,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_357,True
+way/319951697,Lider Express,supermarket,Lider,-70.6876136,-33.4978935,stgo,antes,2024-07-31,se_mantiene,,stgo_250_119_348,True
+way/319957295,ERBI,supermarket,,-70.6760216,-33.4798849,stgo,antes,2024-07-31,eliminado,,stgo_250_124_357,True
+way/330405536,Tottus,supermarket,Tottus,-70.5767152,-33.5967007,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_305,True
+way/332758584,Lider,supermarket,Lider,-70.62697,-33.5864347,stgo,antes,2024-07-31,eliminado,,stgo_250_143_310,True
+way/341026345,Lider Express,supermarket,Lider,-70.6704975,-33.4353436,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_376,True
+way/344714930,Unimarc,supermarket,Unimarc,-70.5478302,-33.4836143,stgo,antes,2024-07-31,se_mantiene,,stgo_250_171_356,True
+way/351410662,Acuenta,supermarket,,-70.7625139,-33.5206293,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_338,True
+way/354331325,Supermercado Erbi,supermarket,,-70.807157,-33.2346569,stgo,antes,2024-07-31,se_mantiene,,stgo_250_73_464,True
+way/355511670,Supermercado La Africana,supermarket,,-70.7358805,-33.4443237,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_372,True
+way/363025782,Santa Isabel,supermarket,Santa Isabel,-70.7802204,-33.5043108,stgo,antes,2024-07-31,se_mantiene,,stgo_250_85_345,True
+way/368713220,Unimarc,supermarket,Unimarc,-70.6592391,-33.5170453,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_340,True
+way/368713686,Santa Isabel,supermarket,Santa Isabel,-70.6582766,-33.5181621,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_340,True
+way/371296095,Ekono,supermarket,,-70.7048094,-33.4639552,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_363,True
+way/371547631,Unimarc,supermarket,,-70.7050957,-33.4690538,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_361,True
+way/377787381,Supermercado Acuenta,supermarket,,-70.7378106,-33.4577248,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_366,True
+way/378252765,Super 10,supermarket,,-70.7442663,-33.4564758,stgo,antes,2024-07-31,se_mantiene,,stgo_250_98_366,True
+way/378252796,Supermercado Santa Isabel,supermarket,,-70.7623657,-33.45313,stgo,antes,2024-07-31,se_mantiene,,stgo_250_91_368,True
+way/386199337,Unimarc,supermarket,Unimarc,-70.6378962,-33.5063208,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_345,True
+way/389241368,Santa Isabel,supermarket,,-70.5895645,-33.5466824,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_327,True
+way/389291896,,supermarket,,-70.5708326,-33.6341002,stgo,antes,2024-07-31,se_mantiene,,stgo_250_164_289,True
+way/395875196,Unimarc,supermarket,Unimarc,-70.6703816,-33.4194219,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_383,True
+way/396952125,Alimentos Hitecsa,supermarket,,-70.7073278,-33.3299539,stgo,antes,2024-07-31,se_mantiene,,stgo_250_111_423,True
+way/397696492,Tottus,supermarket,Tottus,-70.9122074,-33.6566577,stgo,antes,2024-07-31,se_mantiene,,stgo_250_37_277,False
+way/397784597,Supermercado Alvi,supermarket,,-70.92949,-33.6672439,stgo,antes,2024-07-31,se_mantiene,,stgo_250_31_272,False
+way/400624097,Jumbo,supermarket,,-70.6460663,-33.3215565,stgo,antes,2024-07-31,se_mantiene,,stgo_250_134_427,True
+way/400778465,Tottus,supermarket,Tottus,-70.6667762,-33.3042635,stgo,antes,2024-07-31,se_mantiene,,stgo_250_126_434,True
+way/401417388,Tottus,supermarket,Tottus,-70.6645284,-33.4188543,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_384,True
+way/401431616,Unimarc,supermarket,Unimarc,-70.7922503,-33.5312167,stgo,antes,2024-07-31,se_mantiene,,stgo_250_81_333,True
+way/406319494,Unimarc,supermarket,Unimarc,-70.5911112,-33.4713289,stgo,antes,2024-07-31,se_mantiene,,stgo_250_155_361,True
+way/422538592,Unimarc,supermarket,Unimarc,-70.568305,-33.40407,stgo,antes,2024-07-31,se_mantiene,,stgo_250_163_391,True
+way/427205127,Minimarket La palmera,supermarket,,-70.7206914,-33.451848,stgo,antes,2024-07-31,se_mantiene,,stgo_250_107_369,True
+way/435204564,La Verbena,supermarket,,-70.5616326,-33.4382242,stgo,antes,2024-07-31,se_mantiene,,stgo_250_166_376,True
+way/439265921,Super10,supermarket,,-70.7546186,-33.3991493,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_392,True
+way/444605981,Lider Express,supermarket,Lider,-70.7570147,-33.4781306,stgo,antes,2024-07-31,se_mantiene,,stgo_250_93_357,True
+way/444908809,Supermercado La Vuelta,supermarket,,-70.7660209,-33.2431768,stgo,antes,2024-07-31,se_mantiene,,stgo_250_88_461,False
+way/444922178,Supermercado Fancy,supermarket,,-70.8135468,-33.2275573,stgo,antes,2024-07-31,se_mantiene,,stgo_250_71_468,True
+way/444922567,El Nuevo Gringo,supermarket,,-70.8068683,-33.2339997,stgo,antes,2024-07-31,se_mantiene,,stgo_250_73_465,True
+way/444933583,Supermercado Mayorista 10,supermarket,,-70.7261886,-33.5078081,stgo,antes,2024-07-31,se_mantiene,,stgo_250_105_344,True
+way/444934398,Unimarc,supermarket,,-70.8076532,-33.2317852,stgo,antes,2024-07-31,se_mantiene,,stgo_250_73_466,True
+way/444953040,Tottus Express,supermarket,Tottus,-70.6455299,-33.4224343,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_382,True
+way/444959497,Mr. Market,supermarket,,-70.7419255,-33.2401122,stgo,antes,2024-07-31,se_mantiene,,stgo_250_97_462,True
+way/444979258,Mayorista 10,supermarket,,-70.6325906,-33.4037168,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_391,True
+way/445112539,Supermercado Dandy,supermarket,,-70.6657782,-33.4122086,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_387,True
+way/445127711,Supermercado Mayorista 10,supermarket,Súper 10,-70.6557829,-33.5106859,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_343,True
+way/445564086,San Lorenzo,supermarket,,-70.6580596,-33.3793193,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_401,True
+way/445725680,Jumbo,supermarket,Jumbo,-70.6997229,-33.2860748,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_442,False
+way/445739848,Santa Isabel,supermarket,Santa Isabel,-70.6822104,-33.3731841,stgo,antes,2024-07-31,se_mantiene,,stgo_250_121_404,True
+way/445964112,Tottus,supermarket,Tottus,-70.6995907,-33.5944246,stgo,antes,2024-07-31,se_mantiene,,stgo_250_116_306,True
+way/445971978,Santa Isabel,supermarket,Santa Isabel,-70.7058155,-33.6083956,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_299,True
+way/445985957,Lider,supermarket,Lider,-70.7466415,-33.358885,stgo,antes,2024-07-31,se_mantiene,,stgo_250_96_410,True
+way/446009485,Supermercado Mayorista 10,supermarket,,-70.6138542,-33.4840217,stgo,antes,2024-07-31,se_mantiene,,stgo_250_147_355,True
+way/446168139,Lider Express,supermarket,Lider,-70.6559695,-33.4173881,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_384,True
+way/446171646,Super10,supermarket,,-70.7351567,-33.3673674,stgo,antes,2024-07-31,se_mantiene,,stgo_250_101_406,True
+way/446171953,Acuenta,supermarket,,-70.7225118,-33.4896851,stgo,antes,2024-07-31,eliminado,,stgo_250_106_352,True
+way/446174894,Lider Express,supermarket,Lider,-70.7392538,-33.4849531,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_354,True
+way/446179472,Santa Isabel,supermarket,Santa Isabel,-70.6694296,-33.3986183,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_393,True
+way/446185966,Naturalist,supermarket,,-70.6966081,-33.4833112,stgo,antes,2024-07-31,se_mantiene,,stgo_250_116_355,True
+way/446188745,Ahorra Food Depot,supermarket,,-70.6568407,-33.4172643,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_384,True
+way/446220129,Rotiserías del Río,supermarket,,-70.7052488,-33.5960011,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_305,True
+way/446222156,Fruna,supermarket,,-70.7045853,-33.5960296,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_305,True
+way/446362100,Distribuidora J&M,supermarket,,-70.5924375,-33.5050416,stgo,antes,2024-07-31,se_mantiene,,stgo_250_155_346,True
+way/446365692,ALVI,supermarket,,-70.5825886,-33.5815942,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_312,True
+way/446455856,Santa Isabel,supermarket,Santa Isabel,-70.6043715,-33.45325,stgo,antes,2024-07-31,se_mantiene,,stgo_250_150_369,True
+way/446611574,Tottus,supermarket,Tottus,-70.6321845,-33.450565,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_370,True
+way/446893323,Mayorista 10,supermarket,,-70.6647699,-33.542129,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_329,True
+way/446899446,Lider Express,supermarket,Lider,-70.663119,-33.5338103,stgo,antes,2024-07-31,se_mantiene,,stgo_250_129_333,True
+way/446913193,Lider,supermarket,Lider,-70.6567434,-33.5125204,stgo,antes,2024-07-31,se_mantiene,,stgo_250_131_342,True
+way/446919866,Acuenta,supermarket,,-70.7029632,-33.402424,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_391,True
+way/446923735,Unimarc,supermarket,Unimarc,-70.7442211,-33.4003397,stgo,antes,2024-07-31,se_mantiene,,stgo_250_98_391,True
+way/447031979,Lider Express,supermarket,Lider,-70.5740241,-33.6087154,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_300,True
+way/447052154,Lider,supermarket,Lider,-70.6995721,-33.5978145,stgo,antes,2024-07-31,se_mantiene,,stgo_250_116_304,True
+way/447081500,Ekono,supermarket,,-70.600137,-33.5884365,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_309,True
+way/447255046,Supermercado Andrade,supermarket,,-70.7031909,-33.5873743,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_309,True
+way/447300741,Santa Isabel,supermarket,Santa Isabel,-70.7011306,-33.4068082,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_389,True
+way/447301749,Alvi,supermarket,,-70.6993794,-33.4065212,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_389,True
+way/447311521,Ekono,supermarket,,-70.6066196,-33.4730171,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_360,True
+way/447548984,Supermercado San José,supermarket,,-70.5950395,-33.5015825,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_347,True
+way/447550579,Acuenta,supermarket,,-70.6619812,-33.4226807,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_382,True
+way/447778740,Santa Isabel,supermarket,Santa Isabel,-70.6513535,-33.4482776,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_371,True
+way/447778742,Lider Express,supermarket,Lider,-70.6513556,-33.447799,stgo,antes,2024-07-31,se_mantiene,,stgo_250_133_371,True
+way/447779281,Santa Isabel,supermarket,Santa Isabel,-70.6687208,-33.4399958,stgo,antes,2024-07-31,se_mantiene,,stgo_250_126_374,True
+way/447779491,Lider Express,supermarket,Lider,-70.6432928,-33.432976,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_378,True
+way/448180877,Lider Express,supermarket,Lider,-70.6533581,-33.4341921,stgo,antes,2024-07-31,se_mantiene,,stgo_250_132_377,True
+way/448196184,Mayorista,supermarket,,-70.722952,-33.4646393,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_363,True
+way/448210836,Super Bodega aCuenta,supermarket,,-70.7428845,-33.4157289,stgo,antes,2024-07-31,eliminado,,stgo_250_98_385,True
+way/448219719,Tottus,supermarket,Tottus,-70.6631205,-33.4389099,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_375,True
+way/448224139,Montserrat,supermarket,,-70.6748431,-33.4377572,stgo,antes,2024-07-31,se_mantiene,,stgo_250_124_375,True
+way/448374131,Lider Express,supermarket,Lider,-70.6390124,-33.448632,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_371,True
+way/448396049,Lider Express,supermarket,Lider,-70.6345573,-33.4500153,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_370,True
+way/448515626,Lider Express,supermarket,Lider,-70.6367969,-33.4456428,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_372,True
+way/448524974,La Caserita,supermarket,,-70.6789628,-33.4470657,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_371,True
+way/448525615,Lider Express,supermarket,Lider,-70.6459241,-33.4455803,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_372,True
+way/448535081,RoyRoy,supermarket,,-70.5879742,-33.4257434,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_381,True
+way/448555890,Monserrat,supermarket,,-70.6929089,-33.4304638,stgo,antes,2024-07-31,se_mantiene,,stgo_250_117_378,True
+way/448567495,Santa Isabel,supermarket,Santa Isabel,-70.7773552,-33.4917651,stgo,antes,2024-07-31,se_mantiene,,stgo_250_86_351,True
+way/448578028,,supermarket,,-70.6714831,-33.4695774,stgo,antes,2024-07-31,se_mantiene,,stgo_250_125_361,True
+way/448594739,Ekono,supermarket,Ekono,-70.6166232,-33.4331686,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_378,True
+way/448692387,Super 10,supermarket,,-70.6489551,-33.4736812,stgo,antes,2024-07-31,se_mantiene,,stgo_250_134_359,True
+way/448710659,Lubba,supermarket,,-70.7622492,-33.5110641,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_342,True
+way/448710662,Mayorista 10,supermarket,,-70.7612122,-33.5111539,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_342,True
+way/448846438,Lider Express,supermarket,Lider,-70.7921534,-33.5245046,stgo,antes,2024-07-31,se_mantiene,,stgo_250_81_336,True
+way/448883441,Costa,supermarket,,-70.9248325,-33.6601225,stgo,antes,2024-07-31,se_mantiene,,stgo_250_33_275,False
+way/449257225,La Oferta,supermarket,,-70.7969456,-33.5066001,stgo,antes,2024-07-31,se_mantiene,,stgo_250_79_344,True
+way/449436451,Ekono,supermarket,,-70.8621146,-33.6066218,stgo,antes,2024-07-31,se_mantiene,,stgo_250_55_299,False
+way/449460550,Principito,supermarket,,-70.8730748,-33.5992211,stgo,antes,2024-07-31,se_mantiene,,stgo_250_51_302,False
+way/449462773,KMayorista,supermarket,,-70.645012,-33.4631574,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_364,True
+way/449580381,Lider Express,supermarket,Lider,-70.6224998,-33.4533249,stgo,antes,2024-07-31,se_mantiene,,stgo_250_143_369,True
+way/449587536,Francy Market,supermarket,,-70.8778777,-33.6059445,stgo,antes,2024-07-31,se_mantiene,,stgo_250_50_299,False
+way/449594377,Acuenta,supermarket,,-70.8974148,-33.6065378,stgo,antes,2024-07-31,se_mantiene,,stgo_250_42_299,False
+way/449751744,SuperMercado Lo Prado,supermarket,,-70.7216365,-33.443851,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_372,True
+way/449763480,Lider,supermarket,Lider,-70.87914,-33.6112664,stgo,antes,2024-07-31,se_mantiene,,stgo_250_49_297,False
+way/449893718,Santa Isabel,supermarket,,-70.7090097,-33.4239263,stgo,antes,2024-07-31,se_mantiene,,stgo_250_111_381,True
+way/449909237,Lider,supermarket,,-70.7477483,-33.5157002,stgo,antes,2024-07-31,se_mantiene,,stgo_250_97_340,True
+way/449912359,Acuenta,supermarket,,-70.7042993,-33.4280462,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_379,True
+way/449919293,Unimarc,supermarket,,-70.697712,-33.418861,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_383,True
+way/449922020,Ekono,supermarket,,-70.7318794,-33.4790754,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_357,True
+way/449928731,Unimarc 2º Transversal,supermarket,,-70.742901,-33.4886329,stgo,antes,2024-07-31,se_mantiene,,stgo_250_99_352,True
+way/449934063,Ekono,supermarket,,-70.728528,-33.4983228,stgo,antes,2024-07-31,se_mantiene,,stgo_250_104_348,True
+way/449940221,Ekono,supermarket,,-70.6942194,-33.4233289,stgo,antes,2024-07-31,se_mantiene,,stgo_250_116_381,True
+way/449940604,Lider,supermarket,Lider,-70.6811201,-33.4322926,stgo,antes,2024-07-31,se_mantiene,,stgo_250_121_378,True
+way/449972334,Santa Isabel,supermarket,Santa Isabel,-70.7121997,-33.4573385,stgo,antes,2024-07-31,se_mantiene,,stgo_250_110_366,True
+way/449984515,Supermercados Pansol,supermarket,,-70.7318015,-33.4748887,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_358,True
+way/450084120,Erbi,supermarket,,-70.6799798,-33.4356322,stgo,antes,2024-07-31,se_mantiene,,stgo_250_122_376,True
+way/450090120,Erbi,supermarket,,-70.7169908,-33.4436756,stgo,antes,2024-07-31,se_mantiene,,stgo_250_108_372,True
+way/450090157,Supermercado Alvi,supermarket,,-70.7126408,-33.4434598,stgo,antes,2024-07-31,se_mantiene,,stgo_250_110_372,True
+way/450373787,Unimarc,supermarket,Unimarc,-70.741135,-33.4443734,stgo,antes,2024-07-31,se_mantiene,,stgo_250_99_372,True
+way/450399541,Ekono,supermarket,,-70.560238,-33.462164,stgo,antes,2024-07-31,se_mantiene,,stgo_250_167_365,True
+way/450616330,Santa Isabel,supermarket,Santa Isabel,-70.5614889,-33.5034376,stgo,antes,2024-07-31,se_mantiene,,stgo_250_166_347,True
+way/450654385,OK Market,supermarket,,-70.5916885,-33.5398352,stgo,antes,2024-07-31,eliminado,,stgo_250_155_330,True
+way/450812208,Ahorra Food Depot,supermarket,,-70.6583394,-33.5132454,stgo,antes,2024-07-31,se_mantiene,,stgo_250_130_342,True
+way/450812656,Alvi,supermarket,,-70.5567992,-33.4726298,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_360,True
+way/450860761,Italla,supermarket,,-70.6189275,-33.5552332,stgo,antes,2024-07-31,se_mantiene,,stgo_250_145_323,True
+way/450867407,Mayorista 10,supermarket,,-70.6024589,-33.5542362,stgo,antes,2024-07-31,se_mantiene,,stgo_250_151_324,True
+way/450880108,Acuenta,supermarket,,-70.6271063,-33.5575833,stgo,antes,2024-07-31,eliminado,,stgo_250_142_322,True
+way/450895941,Supermercado Mayorista 10,supermarket,,-70.7404812,-33.5012726,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_347,True
+way/450896759,Alvi Mayorista,supermarket,,-70.6343271,-33.5462972,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_327,True
+way/451160376,Tottus Express,supermarket,,-70.5581533,-33.5215133,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_339,True
+way/451267330,Don Pepe,supermarket,,-70.6140075,-33.5488059,stgo,antes,2024-07-31,se_mantiene,,stgo_250_147_326,True
+way/451383226,Ekono,supermarket,,-70.5745386,-33.5532561,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_325,True
+way/451390759,Ekono,supermarket,,-70.6646401,-33.5123901,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_342,True
+way/451422053,Alvi,supermarket,,-70.6370603,-33.5111641,stgo,antes,2024-07-31,se_mantiene,,stgo_250_138_343,True
+way/451470161,Mayorista 10,supermarket,,-70.6352032,-33.5260168,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_336,True
+way/451470166,Santa Isabel,supermarket,Santa Isabel,-70.6350812,-33.5281235,stgo,antes,2024-07-31,se_mantiene,,stgo_250_139_335,True
+way/451959132,Ekono,supermarket,,-70.6000001,-33.561788,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_321,True
+way/452582964,Da Carla,supermarket,,-70.5995839,-33.558297,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_322,True
+way/453854081,Ekono,supermarket,,-70.5855933,-33.4847245,stgo,antes,2024-07-31,se_mantiene,,stgo_250_157_355,True
+way/454056043,Lider Express,supermarket,Lider,-70.506152,-33.3599589,stgo,antes,2024-07-31,se_mantiene,,stgo_250_186_411,True
+way/454099327,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.5532597,-33.4698705,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_362,True
+way/454105442,Montserrat,supermarket,,-70.5444406,-33.4770765,stgo,antes,2024-07-31,se_mantiene,,stgo_250_172_359,True
+way/454313926,Ekono,supermarket,,-70.5877012,-33.47236,stgo,antes,2024-07-31,se_mantiene,,stgo_250_156_360,True
+way/455142938,Santa Isabel,supermarket,Santa Isabel,-70.6725293,-33.5498513,stgo,antes,2024-07-31,eliminado,,stgo_250_125_326,True
+way/458736372,,supermarket,,-70.5693967,-33.5914339,stgo,antes,2024-07-31,se_mantiene,,stgo_250_164_308,True
+way/473681645,Supermercado Olivar,supermarket,,-70.808799,-34.209678,stgo,antes,2024-07-31,se_mantiene,,stgo_250_80_32,False
+way/481736490,Lider,supermarket,Lider,-70.7378173,-34.1593147,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_55,False
+way/484760745,Unimarc,supermarket,,-70.7365366,-34.1544356,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_57,False
+way/487087949,San José,supermarket,,-70.3533132,-33.6370853,stgo,antes,2024-07-31,eliminado,,stgo_250_244_289,True
+way/498116800,Tottus,supermarket,Tottus,-70.6653453,-33.539422,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_330,True
+way/500268914,Santa Isabel,supermarket,Santa Isabel,-70.5095711,-33.5972273,stgo,antes,2024-07-31,se_mantiene,,stgo_250_186_305,True
+way/500286907,Lider,supermarket,Lider,-70.7587436,-33.3998082,stgo,antes,2024-07-31,se_mantiene,,stgo_250_92_392,True
+way/537218273,Unimarc,supermarket,Unimarc,-70.8442304,-33.4487079,stgo,antes,2024-07-31,se_mantiene,,stgo_250_61_369,True
+way/543511691,Super Vecino,supermarket,,-70.6778886,-33.4978125,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_349,True
+way/546142495,Mayorista 10,supermarket,,-70.6735917,-33.201866,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_480,True
+way/551509267,Lider Express,supermarket,,-70.6854707,-33.2182533,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_473,True
+way/552004645,aCuenta,supermarket,,-70.7034134,-33.6094746,stgo,antes,2024-07-31,se_mantiene,,stgo_250_114_299,True
+way/555711287,Supermercado ACuenta,supermarket,,-70.7377489,-33.8076669,stgo,antes,2024-07-31,eliminado,,stgo_250_103_211,False
+way/563378833,Rica Carne,supermarket,,-70.7460926,-34.1738566,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_48,False
+way/564464087,Supermercado de China,supermarket,,-70.7426762,-34.1670132,stgo,antes,2024-07-31,se_mantiene,,stgo_250_104_51,False
+way/565576816,Unimarc,supermarket,Unimarc,-70.8680667,-33.293854,stgo,antes,2024-07-31,se_mantiene,,stgo_250_51_438,True
+way/566143607,Supermercado La Estrella,supermarket,,-70.8989761,-33.7550598,stgo,antes,2024-07-31,se_mantiene,,stgo_250_43_233,False
+way/566144193,Supermercado Acuenta,supermarket,,-70.901146,-33.7518307,stgo,antes,2024-07-31,se_mantiene,,stgo_250_42_234,False
+way/568374784,Santa Isabel,supermarket,,-70.7594243,-34.1750775,stgo,antes,2024-07-31,se_mantiene,,stgo_250_98_48,False
+way/578647977,Lider,supermarket,Lider,-70.7502146,-33.734779,stgo,antes,2024-07-31,se_mantiene,,stgo_250_98_243,False
+way/579998051,Ok Market,supermarket,,-70.5647177,-33.4248103,stgo,antes,2024-07-31,se_mantiene,,stgo_250_165_382,True
+way/589899698,Erbi,supermarket,,-70.6888915,-33.367248,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_406,True
+way/595182894,Lider,supermarket,Lider,-70.767944,-33.5410468,stgo,antes,2024-07-31,se_mantiene,,stgo_250_90_329,True
+way/595646948,Santa Isabel,supermarket,Santa Isabel,-70.814885,-33.5695989,stgo,antes,2024-07-31,se_mantiene,,stgo_250_73_316,True
+way/601901771,Unimarc,supermarket,Unimarc,-70.6917264,-33.5745776,stgo,antes,2024-07-31,se_mantiene,,stgo_250_118_314,True
+way/602305147,Supermercado Acuenta,supermarket,,-70.7901223,-33.5046982,stgo,antes,2024-07-31,se_mantiene,,stgo_250_81_345,True
+way/602782244,Minimarket el porvenir,supermarket,,-70.7768623,-33.6275922,stgo,antes,2024-07-31,se_mantiene,,stgo_250_87_290,False
+way/605960218,,supermarket,,-70.6519866,-33.5773639,stgo,antes,2024-07-31,eliminado,,stgo_250_133_313,True
+way/605960309,Vegamercado,supermarket,,-70.6948507,-33.5942184,stgo,antes,2024-07-31,se_mantiene,,stgo_250_117_306,True
+way/607848511,Unimarc,supermarket,Unimarc,-70.6585774,-33.3951316,stgo,antes,2024-07-31,se_mantiene,,stgo_250_129_394,True
+way/608011897,aCuenta,supermarket,,-70.6775612,-33.5088258,stgo,antes,2024-07-31,se_mantiene,,stgo_250_123_344,True
+way/617480279,Erbi,supermarket,,-70.595836,-33.4427005,stgo,antes,2024-07-31,se_mantiene,,stgo_250_153_373,True
+way/618398101,aCuenta,supermarket,,-70.6341228,-33.5313431,stgo,antes,2024-07-31,se_mantiene,,stgo_250_140_334,True
+way/619763130,Tottus,supermarket,Tottus,-70.7301616,-33.3570901,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_411,True
+way/620991175,Alvi,supermarket,,-70.6442675,-33.4123489,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_387,True
+way/621229240,Lider Express,supermarket,Lider,-70.5803579,-33.4486631,stgo,antes,2024-07-31,se_mantiene,,stgo_250_159_371,True
+way/621308772,Santa Isabel,supermarket,Santa Isabel,-70.7868542,-33.5604765,stgo,antes,2024-07-31,se_mantiene,,stgo_250_83_320,True
+way/623234458,Lider Express,supermarket,Lider,-70.7370759,-33.7362753,stgo,antes,2024-07-31,se_mantiene,,stgo_250_103_242,False
+way/629097655,Santa Isabel,supermarket,Santa Isabel,-70.7839228,-33.5590586,stgo,antes,2024-07-31,se_mantiene,,stgo_250_84_321,True
+way/636117971,Ekono,supermarket,,-70.6100889,-33.5259998,stgo,antes,2024-07-31,se_mantiene,,stgo_250_148_336,True
+way/638079450,Tu Hogar,supermarket,,-70.6156132,-33.6178303,stgo,antes,2024-07-31,se_mantiene,,stgo_250_147_296,True
+way/661743137,Abasto Super,supermarket,,-70.3526954,-33.6418265,stgo,antes,2024-07-31,se_mantiene,,stgo_250_245_286,True
+way/675710128,Lider,supermarket,Lider,-70.8550932,-33.6088723,stgo,antes,2024-07-31,se_mantiene,,stgo_250_58_298,False
+way/678949928,Unimarc,supermarket,,-70.9284986,-33.0844029,stgo,antes,2024-07-31,se_mantiene,,stgo_250_27_530,False
+way/718637277,Lider Express,supermarket,Lider,-70.6430983,-33.4459946,stgo,antes,2024-07-31,se_mantiene,,stgo_250_136_372,True
+way/742345375,Lider Express,supermarket,Lider,-70.7191383,-33.3746122,stgo,antes,2024-07-31,se_mantiene,,stgo_250_107_403,True
+way/776124986,Lider Express,supermarket,Lider,-70.8442687,-33.447997,stgo,antes,2024-07-31,se_mantiene,,stgo_250_61_370,True
+way/813410474,Central Mayorista,supermarket,,-70.7539707,-34.163836,stgo,antes,2024-07-31,se_mantiene,,stgo_250_100_53,False
+way/818514990,Super Bodega Acuenta,supermarket,,-70.5975593,-33.6137592,stgo,antes,2024-07-31,se_mantiene,,stgo_250_154_298,True
+way/818932790,Express de Lider,supermarket,,-70.614888,-33.4556733,stgo,antes,2024-07-31,se_mantiene,,stgo_250_146_368,True
+way/827241995,Santa Isabel,supermarket,Santa Isabel,-70.8616589,-33.7409367,stgo,antes,2024-07-31,se_mantiene,,stgo_250_57_240,False
+way/835875015,Alvi,supermarket,,-70.6096137,-33.6159997,stgo,antes,2024-07-31,se_mantiene,,stgo_250_149_297,True
+way/843701429,Central Mayorista,supermarket,,-70.7080567,-33.5166234,stgo,antes,2024-07-31,se_mantiene,,stgo_250_112_340,True
+way/857906801,Tottus,supermarket,Tottus,-70.5653807,-33.38656,stgo,antes,2024-07-31,eliminado,,stgo_250_164_399,True
+way/858342525,Lider,supermarket,Lider,-70.5533101,-33.4243922,stgo,antes,2024-07-31,eliminado,,stgo_250_169_382,True
+way/859698643,Lider Express,supermarket,Lider,-70.5537688,-33.5341222,stgo,antes,2024-07-31,se_mantiene,,stgo_250_169_333,True
+way/860033657,Unimarc,supermarket,Unimarc,-70.7030216,-33.6398665,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_285,True
+way/897353487,Lider Express,supermarket,Lider,-70.6654382,-33.4520033,stgo,antes,2024-07-31,se_mantiene,,stgo_250_127_369,True
+way/911576414,Súper Bodega Acuenta,supermarket,,-70.7103694,-33.9774029,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_136,False
+way/950260048,,supermarket,,-70.496276,-33.5982061,stgo,antes,2024-07-31,se_mantiene,,stgo_250_191_305,True
+way/957369577,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.879654,-33.2841691,stgo,antes,2024-07-31,se_mantiene,,stgo_250_46_442,True
+way/970431002,Lider Express,supermarket,Lider,-70.7213824,-33.3582592,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_410,True
+way/980733781,Santa Isabel,supermarket,Santa Isabel,-70.9648887,-34.2267918,stgo,antes,2024-07-31,se_mantiene,,stgo_250_23_23,False
+way/1015709121,Santa Isabel,supermarket,Santa Isabel,-70.5769168,-33.6378689,stgo,antes,2024-07-31,se_mantiene,,stgo_250_162_287,True
+way/1024625866,Ahorra Food Depot,supermarket,,-70.6486259,-33.4721584,stgo,antes,2024-07-31,se_mantiene,,stgo_250_134_360,True
+way/1046509924,Santa Isabel,supermarket,Santa Isabel,-70.575555,-33.470793,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_361,True
+way/1046959742,Casa Gamovi,supermarket,,-70.7140881,-33.9835002,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_133,False
+way/1046959753,Rimoren's,supermarket,,-70.7141264,-33.9840392,stgo,antes,2024-07-31,se_mantiene,,stgo_250_113_133,False
+way/1062224123,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.714915,-33.3663495,stgo,antes,2024-07-31,se_mantiene,,stgo_250_108_407,True
+way/1078932563,Lider Express,supermarket,Lider,-70.574873,-33.4537251,stgo,antes,2024-07-31,se_mantiene,,stgo_250_161_369,True
+way/1082790814,Lider,supermarket,Lider,-70.7016995,-33.5719563,stgo,antes,2024-07-31,se_mantiene,,stgo_250_115_316,True
+way/1101566896,Tottus,supermarket,Tottus,-70.9795892,-33.6802085,stgo,antes,2024-07-31,se_mantiene,,stgo_250_12_266,False
+way/1106730268,Lider,supermarket,Lider,-70.7778431,-33.5285027,stgo,antes,2024-07-31,se_mantiene,,stgo_250_86_334,True
+way/1124584416,Super Bodega Acuenta,supermarket,,-70.6656301,-33.5732974,stgo,antes,2024-07-31,se_mantiene,,stgo_250_128_315,True
+way/1134392604,Unimarc,supermarket,Unimarc,-70.5543622,-33.3842226,stgo,antes,2024-07-31,se_mantiene,,stgo_250_168_400,True
+way/1154337555,Santa Isabel,supermarket,Santa Isabel,-70.6528432,-34.1782956,stgo,antes,2024-07-31,se_mantiene,,stgo_250_137_47,False
+way/1174866326,Erbi,supermarket,,-70.5997519,-33.4809889,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_356,True
+way/1188129153,Lider Express,supermarket,Lider,-70.5416562,-33.590936,stgo,antes,2024-07-31,se_mantiene,,stgo_250_174_308,True
+way/1191954541,Cugat,supermarket,,-70.7475318,-33.7348412,stgo,antes,2024-07-31,se_mantiene,,stgo_250_99_243,False
+way/1197779676,China House Market,supermarket,,-70.643352,-33.4315596,stgo,antes,2024-07-31,se_mantiene,,stgo_250_135_378,True
+way/1200985911,Central Mayorista,supermarket,,-70.6804428,-33.4021685,stgo,antes,2024-07-31,se_mantiene,,stgo_250_121_391,True
+way/1238763484,Ahorra Food Depot,supermarket,,-70.5999777,-33.5215009,stgo,antes,2024-07-31,se_mantiene,,stgo_250_152_339,True
+way/1238765054,Ahorra Food Depot,supermarket,,-70.6258613,-33.3951913,stgo,antes,2024-07-31,se_mantiene,,stgo_250_142_394,True
+way/1274298422,Ekono,supermarket,Ekono,-70.7545789,-33.4475013,stgo,antes,2024-07-31,se_mantiene,,stgo_250_94_370,True
+way/1301022449,Unimarc,supermarket,Unimarc,-70.5180874,-33.5988149,stgo,antes,2024-07-31,se_mantiene,,stgo_250_183_305,True
+relation/6652683,Vegamercado,supermarket,,-70.7242088,-33.466737,stgo,antes,2024-07-31,se_mantiene,,stgo_250_106_362,True
+node/1002917715,Supermercado del Confite,supermarket,,-73.0525153,-36.8244939,ccp,antes,2024-07-31,eliminado,,ccp_250_180_168,True
+node/1256999640,Jumbo,supermarket,Jumbo,-73.068933,-36.7911948,ccp,antes,2024-07-31,se_mantiene,,ccp_250_175_183,True
+node/1261602460,Santa Isabel,supermarket,Santa Isabel,-73.0477557,-36.8252906,ccp,antes,2024-07-31,se_mantiene,,ccp_250_182_167,True
+node/1271161980,Santa Isabel,supermarket,Santa Isabel,-73.0436832,-36.8258396,ccp,antes,2024-07-31,se_mantiene,,ccp_250_183_167,True
+node/1280964414,Jumbo,supermarket,Jumbo,-73.0520736,-36.846237,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_158,True
+node/1297625692,Supermercado A Cuenta,supermarket,,-73.0358124,-36.7930761,ccp,antes,2024-07-31,eliminado,,ccp_250_186_182,True
+node/1310614059,Unimarc,supermarket,Unimarc,-73.139306,-36.8848805,ccp,antes,2024-07-31,se_mantiene,,ccp_250_149_142,True
+node/1310616375,Santa Isabel,supermarket,,-73.1411612,-36.8844784,ccp,antes,2024-07-31,se_mantiene,,ccp_250_148_142,True
+node/1484593124,Unimarc,supermarket,Unimarc,-73.0335553,-36.899141,ccp,antes,2024-07-31,se_mantiene,,ccp_250_186_135,True
+node/1507046403,Supermercado Unimarc,supermarket,,-73.0517931,-36.8164775,ccp,antes,2024-07-31,eliminado,,ccp_250_181_171,True
+node/1590169174,Lider Express,supermarket,Lider,-73.1194513,-36.8383712,ccp,antes,2024-07-31,se_mantiene,,ccp_250_156_162,True
+node/1611101295,Supermercado Monika,supermarket,,-73.0286494,-36.9144492,ccp,antes,2024-07-31,se_mantiene,,ccp_250_188_128,True
+node/1611101297,Supermercado Mey,supermarket,,-73.0297158,-36.9124473,ccp,antes,2024-07-31,se_mantiene,,ccp_250_188_129,True
+node/1620894980,Supermercado Nueva Costamar,supermarket,,-72.9343601,-36.5470629,ccp,antes,2024-07-31,se_mantiene,,ccp_250_225_290,True
+node/1620894982,Supermercado Beachmarket,supermarket,,-72.9344983,-36.5471967,ccp,antes,2024-07-31,se_mantiene,,ccp_250_225_290,True
+node/1875411206,Tottus,supermarket,Tottus,-73.0634642,-36.8288853,ccp,antes,2024-07-31,se_mantiene,,ccp_250_176_166,True
+node/1908553785,Hiper Lider,supermarket,,-73.1617424,-36.9953019,ccp,antes,2024-07-31,se_mantiene,,ccp_250_140_93,True
+node/2203247493,Santa Isabel,supermarket,Santa Isabel,-73.115011,-36.7129994,ccp,antes,2024-07-31,se_mantiene,,ccp_250_159_218,True
+node/2206823700,Jumbo,supermarket,,-73.0901535,-36.8076976,ccp,antes,2024-07-31,se_mantiene,,ccp_250_167_176,True
+node/2296069641,Supermercado Panadería,supermarket,,-73.0055139,-36.8324101,ccp,antes,2024-07-31,se_mantiene,,ccp_250_197_164,True
+node/2296081666,Señora Teresa,supermarket,,-73.0462017,-36.8520617,ccp,antes,2024-07-31,se_mantiene,,ccp_250_182_156,True
+node/2297682898,Unimarc,supermarket,,-73.0236009,-36.9282934,ccp,antes,2024-07-31,se_mantiene,,ccp_250_190_122,True
+node/2298946968,Unimarc,supermarket,,-73.0939103,-36.853018,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_155,True
+node/2441642977,La Feria,supermarket,,-73.1850504,-37.1675555,ccp,antes,2024-07-31,se_mantiene,,ccp_250_130_16,False
+node/2497764167,Mini Market El Gato Negro,supermarket,,-73.0976661,-36.7816391,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_187,True
+node/2554290055,Mayorista 10,supermarket,,-73.0892202,-36.7878269,ccp,antes,2024-07-31,se_mantiene,,ccp_250_167_184,True
+node/2662073521,La Taquilla,supermarket,,-73.0360928,-36.8200386,ccp,antes,2024-07-31,se_mantiene,,ccp_250_186_170,True
+node/2977598073,La Piramide,supermarket,,-73.1131516,-36.8305447,ccp,antes,2024-07-31,se_mantiene,,ccp_250_159_166,True
+node/3223990432,Mayorista Super Ganga,supermarket,,-73.05843,-36.8119455,ccp,antes,2024-07-31,eliminado,,ccp_250_178_173,True
+node/3667386641,Casino,supermarket,,-73.0572968,-36.7974852,ccp,antes,2024-07-31,se_mantiene,,ccp_250_179_180,True
+node/3695410381,,supermarket,,-73.1128401,-36.7239913,ccp,antes,2024-07-31,se_mantiene,,ccp_250_160_213,True
+node/3891609807,Supermercado Ganga,supermarket,,-73.103264,-36.7375186,ccp,antes,2024-07-31,se_mantiene,,ccp_250_163_207,True
+node/3928744118,Unimarc,supermarket,,-73.1043288,-36.7824061,ccp,antes,2024-07-31,se_mantiene,,ccp_250_162_187,True
+node/3931085495,SuperBodega aCuenta,supermarket,,-73.1587347,-37.0136159,ccp,antes,2024-07-31,eliminado,,ccp_250_141_85,True
+node/4163660289,Supermercado Unihue,supermarket,,-72.9542109,-37.1713451,ccp,antes,2024-07-31,se_mantiene,,ccp_250_212_13,False
+node/4163660290,Supermercado Las Palmeras,supermarket,,-72.9397565,-37.17442,ccp,antes,2024-07-31,se_mantiene,,ccp_250_217_12,False
+node/4223386292,Santa Isabel,supermarket,,-73.1619718,-36.9976049,ccp,antes,2024-07-31,se_mantiene,,ccp_250_140_92,True
+node/4223386293,Unimarc,supermarket,Unimarc,-73.1400471,-37.0277363,ccp,antes,2024-07-31,se_mantiene,,ccp_250_147_78,True
+node/4278545989,Unimarc,supermarket,,-73.1074647,-36.7976348,ccp,antes,2024-07-31,se_mantiene,,ccp_250_161_180,True
+node/4317760791,Minimarket Xiomara,supermarket,,-73.0477687,-36.8123359,ccp,antes,2024-07-31,se_mantiene,,ccp_250_182_173,True
+node/4318284793,Olimpia,supermarket,,-73.0840037,-36.8016557,ccp,antes,2024-07-31,se_mantiene,,ccp_250_169_178,True
+node/4340578508,Supermercado Jessica,supermarket,,-72.9503938,-37.1732633,ccp,antes,2024-07-31,se_mantiene,,ccp_250_213_12,False
+node/4362193690,Minimercado Tatán,supermarket,,-73.0969116,-36.7500043,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_201,True
+node/4606594222,,supermarket,,-72.943936,-37.1744795,ccp,antes,2024-07-31,se_mantiene,,ccp_250_216_12,False
+node/4613233600,Provisiones Eugenio,supermarket,,-72.99669,-36.7407461,ccp,antes,2024-07-31,se_mantiene,,ccp_250_201_205,True
+node/4615465379,Gabito,supermarket,,-72.9935207,-36.7409782,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_204,True
+node/4619511589,San Cristóbal,supermarket,,-72.9922729,-36.7374009,ccp,antes,2024-07-31,se_mantiene,,ccp_250_203_206,True
+node/4619758656,Maro,supermarket,,-72.9895651,-36.7380767,ccp,antes,2024-07-31,se_mantiene,,ccp_250_204_206,True
+node/4626433546,Ok Market,supermarket,,-73.113627,-36.8446093,ccp,antes,2024-07-31,se_mantiene,,ccp_250_158_159,True
+node/4633965726,El Rencuentro,supermarket,,-73.1155869,-36.8391815,ccp,antes,2024-07-31,se_mantiene,,ccp_250_158_162,True
+node/4636409210,Pulpería Alemana,supermarket,,-73.1111715,-36.8413304,ccp,antes,2024-07-31,se_mantiene,,ccp_250_159_161,True
+node/4640771385,Farmacía naturista: rancho doña Graciela,supermarket,,-73.1442154,-37.0302163,ccp,antes,2024-07-31,se_mantiene,,ccp_250_146_77,True
+node/4649835555,Supermercado: Don Yiyi,supermarket,,-73.1622502,-36.9823742,ccp,antes,2024-07-31,se_mantiene,,ccp_250_140_99,True
+node/4650234723,Supermercado: Levíticos,supermarket,,-73.1600771,-36.984851,ccp,antes,2024-07-31,eliminado,,ccp_250_140_97,True
+node/4664528507,La Reina,supermarket,,-72.9926001,-36.8271586,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_166,True
+node/4664532463,Supermercado: Victor Hugo,supermarket,,-73.104001,-36.7933746,ccp,antes,2024-07-31,se_mantiene,,ccp_250_162_182,True
+node/4664555265,Supermercado Central,supermarket,,-72.9930301,-36.8251698,ccp,antes,2024-07-31,se_mantiene,,ccp_250_201_167,True
+node/4664637645,Don Fernando,supermarket,,-72.9913743,-36.8239523,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_168,True
+node/4664650235,San Antonio,supermarket,,-72.993373,-36.8234965,ccp,antes,2024-07-31,se_mantiene,,ccp_250_201_168,True
+node/4666486329,Supermercado: Donde Carlos,supermarket,,-73.1047127,-36.7975377,ccp,antes,2024-07-31,se_mantiene,,ccp_250_162_180,True
+node/4670624616,Supermercado: Notalx,supermarket,,-72.9761403,-36.7121067,ccp,antes,2024-07-31,se_mantiene,,ccp_250_209_217,True
+node/4672107214,Supermercado Watussi,supermarket,,-72.97333,-36.7148846,ccp,antes,2024-07-31,se_mantiene,,ccp_250_210_216,True
+node/4672206774,Santa Carolina,supermarket,,-73.0070801,-36.8300409,ccp,antes,2024-07-31,se_mantiene,,ccp_250_196_165,True
+node/4673094347,Supermerdado: Las tres SSS,supermarket,,-73.0031656,-36.8365087,ccp,antes,2024-07-31,se_mantiene,,ccp_250_198_162,True
+node/4673135613,Supermercado: Chambe,supermarket,,-73.0052581,-36.8335305,ccp,antes,2024-07-31,se_mantiene,,ccp_250_197_163,True
+node/4673741727,"SuperMercado ""Sacarllet""",supermarket,,-73.0950508,-36.7804994,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_188,True
+node/4675051738,Supermercado San Eduardo,supermarket,,-73.1027852,-36.7848288,ccp,antes,2024-07-31,se_mantiene,,ccp_250_163_186,True
+node/4675258792,"Supermercado ""The Family""",supermarket,,-73.1066569,-36.7848873,ccp,antes,2024-07-31,se_mantiene,,ccp_250_161_186,True
+node/4675267891,Supermercado G y G,supermarket,,-73.1029036,-36.7869281,ccp,antes,2024-07-31,se_mantiene,,ccp_250_163_185,True
+node/5018786110,Minimarket Ciervo,supermarket,,-73.1117532,-36.8411746,ccp,antes,2024-07-31,se_mantiene,,ccp_250_159_161,True
+node/5018786365,Super Ganga,supermarket,,-73.1067977,-36.8397482,ccp,antes,2024-07-31,eliminado,,ccp_250_161_161,True
+node/5307711821,pelado,supermarket,,-73.1569446,-37.0000906,ccp,antes,2024-07-31,se_mantiene,,ccp_250_141_91,True
+node/5390544336,Bio Pan,supermarket,,-73.1037918,-36.8325816,ccp,antes,2024-07-31,se_mantiene,,ccp_250_162_165,True
+node/5591184457,Muelle Sur,supermarket,,-73.0393535,-36.815655,ccp,antes,2024-07-31,se_mantiene,,ccp_250_185_172,True
+node/5667876056,Distruibuidora Lorenzo Arenas,supermarket,,-73.0724735,-36.8074787,ccp,antes,2024-07-31,se_mantiene,,ccp_250_173_176,True
+node/6040115377,MultiOfertas,supermarket,,-73.1637457,-37.0166069,ccp,antes,2024-07-31,se_mantiene,,ccp_250_139_83,True
+node/6679884631,Santa Isabel Las Palmas,supermarket,,-73.0273931,-36.9222697,ccp,antes,2024-07-31,se_mantiene,,ccp_250_188_124,True
+node/7236096685,Beach Market,supermarket,,-72.9347457,-36.5469996,ccp,antes,2024-07-31,se_mantiene,,ccp_250_225_290,True
+node/8720272345,Santa Hilda,supermarket,,-73.0192275,-36.949589,ccp,antes,2024-07-31,se_mantiene,,ccp_250_191_112,True
+node/9586706549,Emporio Agrícola,supermarket,,-73.0538758,-36.8331738,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_164,True
+node/9596066462,Emporio Agrícola,supermarket,,-73.0523991,-36.8322252,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_164,True
+node/9655076047,El Mesón,supermarket,,-73.0198638,-36.8188282,ccp,antes,2024-07-31,se_mantiene,,ccp_250_192_170,True
+node/10168989506,Las Vegas,supermarket,,-73.0859407,-36.7596716,ccp,antes,2024-07-31,se_mantiene,,ccp_250_169_197,True
+node/10654036489,,supermarket,,-73.0418155,-36.8217242,ccp,antes,2024-07-31,eliminado,,ccp_250_184_169,True
+node/10763066305,Almacén Lincanray,supermarket,,-72.9338039,-36.9603571,ccp,antes,2024-07-31,se_mantiene,,ccp_250_221_107,False
+node/10829840639,,supermarket,,-73.0848982,-36.7631954,ccp,antes,2024-07-31,se_mantiene,,ccp_250_169_195,True
+node/10829840640,Amarillo,supermarket,,-73.0875723,-36.7598841,ccp,antes,2024-07-31,se_mantiene,,ccp_250_168_197,True
+node/11163865067,Jumbo,supermarket,Jumbo,-73.0445327,-36.8250799,ccp,antes,2024-07-31,se_mantiene,,ccp_250_183_167,True
+node/11199070551,Acuenta,supermarket,,-72.9555575,-36.6199078,ccp,antes,2024-07-31,se_mantiene,,ccp_250_217_258,True
+node/11396781355,El Ahorro,supermarket,,-73.0910826,-36.761105,ccp,antes,2024-07-31,se_mantiene,,ccp_250_167_196,True
+node/11432698524,Lider,supermarket,Lider,-73.1320555,-36.8587516,ccp,antes,2024-07-31,se_mantiene,,ccp_250_152_153,True
+node/11570244559,Súper Ganga - Lomas Coloradas,supermarket,,-73.1403994,-36.8892892,ccp,antes,2024-07-31,se_mantiene,,ccp_250_148_140,True
+node/11931758178,Rincón del Valle - Minimarket,supermarket,,-73.1133825,-36.8445269,ccp,antes,2024-07-31,se_mantiene,,ccp_250_158_159,True
+way/112428579,Lider,supermarket,Lider,-73.0701011,-36.7956258,ccp,antes,2024-07-31,se_mantiene,,ccp_250_174_181,True
+way/112750655,Unimarc,supermarket,Unimarc,-73.0549072,-36.8342754,ccp,antes,2024-07-31,se_mantiene,,ccp_250_179_163,True
+way/113257650,Santa Isabel,supermarket,Santa Isabel,-73.0790999,-36.8083728,ccp,antes,2024-07-31,se_mantiene,,ccp_250_171_175,True
+way/116544533,Lider,supermarket,Lider,-73.0323757,-36.8178165,ccp,antes,2024-07-31,se_mantiene,,ccp_250_187_171,True
+way/116548109,Unimarc,supermarket,,-72.9930112,-36.7365073,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_206,True
+way/116548111,Bigger,supermarket,,-72.9913385,-36.7363296,ccp,antes,2024-07-31,se_mantiene,,ccp_250_203_206,True
+way/116548130,Selecta,supermarket,,-72.9968052,-36.7379119,ccp,antes,2024-07-31,se_mantiene,,ccp_250_201_206,True
+way/122353032,Unimarc,supermarket,Unimarc,-73.0518851,-36.8165733,ccp,antes,2024-07-31,se_mantiene,,ccp_250_181_171,True
+way/124859831,Super Ganga,supermarket,,-73.0340249,-36.8166501,ccp,antes,2024-07-31,se_mantiene,,ccp_250_187_171,True
+way/127188233,Unimarc,supermarket,Unimarc,-73.0522032,-36.8239387,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_168,True
+way/135165130,Acuenta,supermarket,,-73.0175007,-36.945058,ccp,antes,2024-07-31,se_mantiene,,ccp_250_192_114,True
+way/137341916,Casino,supermarket,,-73.0571244,-36.7985077,ccp,antes,2024-07-31,se_mantiene,,ccp_250_179_179,True
+way/138745536,MaxiAhorro,supermarket,,-73.083985,-36.7985748,ccp,antes,2024-07-31,se_mantiene,,ccp_250_169_180,True
+way/175007976,Supermercado Unimarc,supermarket,,-73.135259,-36.8551449,ccp,antes,2024-07-31,se_mantiene,,ccp_250_150_155,True
+way/181147872,Santa Isabel,supermarket,Santa Isabel,-73.0538164,-36.8263153,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_167,True
+way/191613129,Unimarc,supermarket,Unimarc,-73.0917866,-36.7518336,ccp,antes,2024-07-31,se_mantiene,,ccp_250_167_200,True
+way/197710392,Unimarc,supermarket,Unimarc,-72.9371249,-36.9727951,ccp,antes,2024-07-31,se_mantiene,,ccp_250_220_101,False
+way/246548686,Super Ganga,supermarket,,-73.159222,-36.9850345,ccp,antes,2024-07-31,se_mantiene,,ccp_250_141_97,True
+way/267338529,Mayorista Super Ganga,supermarket,,-73.0399783,-36.8150286,ccp,antes,2024-07-31,se_mantiene,,ccp_250_185_172,True
+way/281647614,Unimarc,supermarket,Unimarc,-73.0536891,-36.7873762,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_184,True
+way/282427256,Acuenta,supermarket,,-73.0952977,-36.7452883,ccp,antes,2024-07-31,se_mantiene,,ccp_250_166_203,True
+way/293189719,Unimarc,supermarket,,-73.164368,-36.9820672,ccp,antes,2024-07-31,se_mantiene,,ccp_250_139_99,True
+way/314579268,Santa Isabel,supermarket,,-73.0192707,-36.9414475,ccp,antes,2024-07-31,se_mantiene,,ccp_250_191_116,True
+way/314579270,Unimarc,supermarket,,-73.0221744,-36.9344548,ccp,antes,2024-07-31,se_mantiene,,ccp_250_190_119,True
+way/317581064,Colun,supermarket,,-73.0362836,-36.8217661,ccp,antes,2024-07-31,se_mantiene,,ccp_250_186_169,True
+way/317581272,Kamadi,supermarket,,-73.0346818,-36.8155639,ccp,antes,2024-07-31,se_mantiene,,ccp_250_187_172,True
+way/346321985,Supermercado Ganga,supermarket,,-73.0157856,-36.9491755,ccp,antes,2024-07-31,se_mantiene,,ccp_250_192_112,True
+way/362342430,Unimarc,supermarket,,-73.0426387,-36.7881177,ccp,antes,2024-07-31,se_mantiene,,ccp_250_184_184,True
+way/385887562,Super Ganga,supermarket,,-73.0266429,-36.9233291,ccp,antes,2024-07-31,se_mantiene,,ccp_250_189_124,True
+way/426245970,Express Lider,supermarket,,-73.0474132,-36.8139659,ccp,antes,2024-07-31,se_mantiene,,ccp_250_182_172,True
+way/472243804,Supermercado: ACuenta,supermarket,,-73.1070179,-36.7947081,ccp,antes,2024-07-31,se_mantiene,,ccp_250_161_181,True
+way/472867037,Supermercado: Super Ganga,supermarket,,-72.9747656,-36.7101979,ccp,antes,2024-07-31,se_mantiene,,ccp_250_209_218,True
+way/477276320,Supermercado ALVI,supermarket,,-73.0538376,-36.8233867,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_168,True
+way/477276321,Super GANGA,supermarket,,-73.0554157,-36.8242518,ccp,antes,2024-07-31,se_mantiene,,ccp_250_179_168,True
+way/549346474,SuperGanga,supermarket,,-73.0190729,-36.8192736,ccp,antes,2024-07-31,se_mantiene,,ccp_250_192_170,True
+way/550859426,Santa Isabel,supermarket,Santa Isabel,-73.0240946,-36.8190282,ccp,antes,2024-07-31,se_mantiene,,ccp_250_190_170,True
+way/551716733,Unimarc,supermarket,,-72.9567562,-36.6194209,ccp,antes,2024-07-31,se_mantiene,,ccp_250_216_258,True
+way/562915875,Supermercado Capponi,supermarket,,-73.0533123,-36.824191,ccp,antes,2024-07-31,eliminado,,ccp_250_180_168,True
+way/563110535,Don Chito,supermarket,,-72.9933246,-36.737332,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_206,True
+way/563110542,Gabito,supermarket,,-72.9937011,-36.7409708,ccp,antes,2024-07-31,se_mantiene,,ccp_250_202_204,True
+way/563493994,Unimarc,supermarket,,-72.9930316,-36.7365396,ccp,antes,2024-07-31,eliminado,,ccp_250_202_206,True
+way/563725081,Bodega Acuenta,supermarket,,-73.0851853,-36.7976465,ccp,antes,2024-07-31,se_mantiene,,ccp_250_169_180,True
+way/565563008,Santa Isabel,supermarket,Santa Isabel,-73.0935191,-36.8423095,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_160,True
+way/565884636,Huertos express,supermarket,,-73.1088029,-36.8342899,ccp,antes,2024-07-31,se_mantiene,,ccp_250_160_164,True
+way/565941870,Unimarc,supermarket,Unimarc,-73.110578,-36.8328872,ccp,antes,2024-07-31,se_mantiene,,ccp_250_159_164,True
+way/567610355,Super Gangas,supermarket,,-73.0940901,-36.8392732,ccp,antes,2024-07-31,se_mantiene,,ccp_250_165_162,True
+way/593167080,Unimarc,supermarket,Unimarc,-73.1400748,-37.0274989,ccp,antes,2024-07-31,se_mantiene,,ccp_250_147_78,True
+way/622919697,Todo Barato,supermarket,,-73.1437161,-36.8973228,ccp,antes,2024-07-31,se_mantiene,,ccp_250_147_136,True
+way/665424386,Il Patrone,supermarket,,-73.0224724,-36.8198695,ccp,antes,2024-07-31,se_mantiene,,ccp_250_191_170,True
+way/679953139,Acuenta,supermarket,,-72.988174,-36.7346656,ccp,antes,2024-07-31,se_mantiene,,ccp_250_204_207,True
+way/702567903,Mayorista 10,supermarket,,-73.0530576,-36.8230648,ccp,antes,2024-07-31,se_mantiene,,ccp_250_180_168,True
+way/702567985,Ganga,supermarket,,-73.053539,-36.8245203,ccp,antes,2024-07-31,eliminado,,ccp_250_180_168,True
+way/725865026,Super Bodega Acuenta,supermarket,,-72.9321657,-36.9707634,ccp,antes,2024-07-31,se_mantiene,,ccp_250_222_102,False
+way/727169968,Lider Express,supermarket,Lider,-73.037476,-36.7866231,ccp,antes,2024-07-31,se_mantiene,,ccp_250_186_185,True
+way/772168418,Santa Isabel Lomas,supermarket,,-73.0605833,-36.7907369,ccp,antes,2024-07-31,se_mantiene,,ccp_250_178_183,True
+way/813557942,Lider,supermarket,,-73.0225113,-36.9299051,ccp,antes,2024-07-31,se_mantiene,,ccp_250_190_121,True
+way/1020552771,Líder,supermarket,,-73.0606004,-36.8287883,ccp,antes,2024-07-31,se_mantiene,,ccp_250_177_166,True
+way/1050670754,Lider,supermarket,Lider,-73.108166,-36.7275405,ccp,antes,2024-07-31,eliminado,,ccp_250_161_211,True
+way/1106120253,Santa Isabel,supermarket,Santa Isabel,-73.1482363,-37.0252468,ccp,antes,2024-07-31,se_mantiene,,ccp_250_144_79,True
+way/1106120254,Unimarc,supermarket,Unimarc,-73.1479578,-37.0266687,ccp,antes,2024-07-31,se_mantiene,,ccp_250_144_79,True
+way/1106120255,Unimarc,supermarket,Unimarc,-73.1465935,-37.027447,ccp,antes,2024-07-31,se_mantiene,,ccp_250_145_78,True
+way/1177122065,Acuenta,supermarket,,-73.1324239,-36.843452,ccp,antes,2024-07-31,se_mantiene,,ccp_250_152_160,True
+way/1201792692,Tottus,supermarket,Tottus,-73.0644691,-36.7903663,ccp,antes,2024-07-31,se_mantiene,,ccp_250_176_183,True
+way/1230905780,Unimarc,supermarket,Unimarc,-73.1572681,-37.0915623,ccp,antes,2024-07-31,se_mantiene,,ccp_250_141_50,True
+way/1230905781,Unimarc,supermarket,Unimarc,-73.156793,-37.091996,ccp,antes,2024-07-31,se_mantiene,,ccp_250_141_50,True
+way/1304669837,Supermercado Acuenta,supermarket,,-73.1531397,-37.0939497,ccp,antes,2024-07-31,se_mantiene,,ccp_250_142_49,True
+node/252957709,Unimarc,supermarket,Unimarc,-70.5852751,-33.4153061,stgo,despues,2026-10-02,se_mantiene,,stgo_250_157_386,True
+node/252991803,Jumbo,supermarket,Jumbo,-70.5405509,-33.4280275,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_380,True
+node/254252117,Santa Isabel,supermarket,Santa Isabel,-70.5187054,-33.3742141,stgo,despues,2026-10-02,se_mantiene,,stgo_250_181_404,True
+node/256041610,Santa Isabel,supermarket,Santa Isabel,-70.6374908,-33.4431645,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_373,True
+node/267183559,Lider Express,supermarket,Lider,-70.5333497,-33.3850311,stgo,despues,2026-10-02,se_mantiene,,stgo_250_176_399,True
+node/312090416,Mall Chino,supermarket,,-70.5916187,-33.6147884,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_297,True
+node/312090484,Santa Isabel,supermarket,Santa Isabel,-70.5790997,-33.601922,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_303,True
+node/312300679,Jumbo,supermarket,Jumbo,-70.5766163,-33.6116427,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_299,True
+node/336164144,Unimarc,supermarket,Unimarc,-70.5688182,-33.3765609,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_403,True
+node/350553062,Tottus,supermarket,Tottus,-70.5756572,-33.4011978,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_392,True
+node/355352149,Unimarc,supermarket,Unimarc,-70.5810433,-33.5807009,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_312,True
+node/358792465,Lider,supermarket,Lider,-70.5160297,-33.4019861,stgo,despues,2026-10-02,se_mantiene,,stgo_250_183_392,True
+node/445000554,Santa Isabel,supermarket,Santa Isabel,-70.6105089,-33.4219948,stgo,despues,2026-10-02,se_mantiene,,stgo_250_148_383,True
+node/447556358,Jumbo,supermarket,Jumbo,-70.5147311,-33.4021018,stgo,despues,2026-10-02,se_mantiene,,stgo_250_183_392,True
+node/482800548,Lider,supermarket,Lider,-70.6674641,-33.5464992,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_327,True
+node/484815460,Los Alpes,supermarket,,-70.6548593,-33.4453371,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_372,True
+node/583469161,Jumbo,supermarket,Jumbo,-70.5461228,-33.3917576,stgo,despues,2026-10-02,se_mantiene,,stgo_250_171_396,True
+node/588163134,Lider Express,supermarket,Lider,-70.4985883,-33.3903494,stgo,despues,2026-10-02,se_mantiene,,stgo_250_189_397,True
+node/603970791,Ekono,supermarket,,-70.565783,-33.4143025,stgo,despues,2026-10-02,se_mantiene,,stgo_250_164_386,True
+node/612587351,Unimarc,supermarket,Unimarc,-70.6393551,-33.4408914,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_374,True
+node/616745230,Santa Isabel,supermarket,Santa Isabel,-70.5667827,-33.4109455,stgo,despues,2026-10-02,se_mantiene,,stgo_250_164_388,True
+node/671601415,Jumbo,supermarket,Jumbo,-70.5980172,-33.4649561,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_364,True
+node/711014511,Lider Express,supermarket,Lider,-70.5994299,-33.4453169,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_372,True
+node/737158484,Granjero Productos Naturales,supermarket,,-70.616107,-33.4241498,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_382,True
+node/762573806,Lider Express,supermarket,Lider,-70.5907026,-33.595362,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_306,True
+node/823646578,Mass,supermarket,,-70.5450143,-33.3762426,stgo,despues,2026-10-02,se_mantiene,,stgo_250_172_403,True
+node/830539475,Unimarc,supermarket,Unimarc,-70.4947454,-33.3644866,stgo,despues,2026-10-02,se_mantiene,,stgo_250_190_409,True
+node/842071351,Jumbo,supermarket,Jumbo,-70.5141162,-33.3572201,stgo,despues,2026-10-02,se_mantiene,,stgo_250_183_412,True
+node/885534284,Lider,supermarket,Lider,-70.716773,-34.1723241,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_49,False
+node/889745743,Lider,supermarket,Lider,-70.6475955,-33.4371234,stgo,despues,2026-10-02,se_mantiene,,stgo_250_134_376,True
+node/890724897,Lider,supermarket,Lider,-70.6791808,-33.3641739,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_408,True
+node/1012495840,Santa Isabel,supermarket,Santa Isabel,-70.6701523,-33.3472036,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_415,True
+node/1018360266,Santa Isabel,supermarket,Santa Isabel,-70.57093,-33.3904971,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_397,True
+node/1019372609,Punto Rabié,supermarket,,-70.6021417,-33.5516366,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_325,True
+node/1019374161,Lider,supermarket,Lider,-70.5966485,-33.5181629,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_340,True
+node/1019374207,Tottus,supermarket,Tottus,-70.5954147,-33.519794,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_339,True
+node/1038517049,Santa Isabel,supermarket,Santa Isabel,-70.7299147,-33.3828556,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_399,True
+node/1064723013,Lider,supermarket,Lider,-70.5516298,-33.4184171,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_384,True
+node/1100625673,Santa Isabel,supermarket,Santa Isabel,-70.5427099,-33.4408251,stgo,despues,2026-10-02,se_mantiene,,stgo_250_173_375,True
+node/1114558044,Santa Isabel,supermarket,Santa Isabel,-70.5388252,-33.4234585,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_382,True
+node/1116111213,Manolo,supermarket,,-70.5723671,-33.4190891,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_162_384,True
+node/1117902499,Lider Express,supermarket,Lider,-70.5208434,-33.352205,stgo,despues,2026-10-02,se_mantiene,,stgo_250_180_414,True
+node/1119559405,Jumbo,supermarket,Jumbo,-70.5453356,-33.3431279,stgo,despues,2026-10-02,se_mantiene,,stgo_250_171_418,True
+node/1128666787,Productor,supermarket,,-70.5069066,-33.3562516,stgo,despues,2026-10-02,se_mantiene,,stgo_250_186_412,True
+node/1157169748,O2 deportes,supermarket,,-70.6519719,-33.4398747,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_374,True
+node/1175292949,Santa Isabel,supermarket,Santa Isabel,-70.7623767,-33.4537375,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_91_368,True
+node/1235315676,Don Salva,supermarket,,-70.6362522,-33.4460156,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_138_372,True
+node/1237824799,Lider Express,supermarket,Lider,-70.5494292,-33.4877046,stgo,despues,2026-10-02,se_mantiene,,stgo_250_171_354,True
+node/1242124352,Lider,supermarket,Lider,-70.5758353,-33.5993013,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_304,True
+node/1261419454,Santa Isabel,supermarket,Santa Isabel,-70.7997045,-33.6235224,stgo,despues,2026-10-02,se_mantiene,,stgo_250_79_292,False
+node/1272095967,Jumbo,supermarket,Jumbo,-70.7243258,-34.1849815,stgo,despues,2026-10-02,se_mantiene,,stgo_250_111_43,False
+node/1272134420,Mercado de Rancagua,supermarket,,-70.7513887,-34.1670873,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_51,False
+node/1275802563,Las Brisas de Chicureo,supermarket,,-70.6953615,-33.2386811,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_463,True
+node/1309372868,Lider,supermarket,Lider,-70.7104052,-33.6318439,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_289,True
+node/1319668462,,supermarket,,-70.7623322,-33.455412,stgo,despues,2026-10-02,se_mantiene,,stgo_250_91_367,True
+node/1345751011,Lider,supermarket,Lider,-70.5512557,-33.5598504,stgo,despues,2026-10-02,se_mantiene,,stgo_250_171_322,True
+node/1628880587,Santa Isabel,supermarket,Santa Isabel,-70.7055292,-34.1615703,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_54,False
+node/1629991090,Los Hornitos,supermarket,,-70.8752373,-33.8720081,stgo,despues,2026-10-02,se_mantiene,,stgo_250_53_181,False
+node/1654480570,Tottus,supermarket,Tottus,-70.7041355,-33.5912914,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_307,True
+node/1675004832,Unimarc,supermarket,,-70.7396933,-33.7329846,stgo,despues,2026-10-02,se_mantiene,,stgo_250_102_244,False
+node/1675007093,Supermercado 10,supermarket,,-70.7398217,-33.7294563,stgo,despues,2026-10-02,se_mantiene,,stgo_250_102_245,False
+node/1686100961,Unimarc,supermarket,Unimarc,-70.9014195,-33.7533249,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_42_234,False
+node/1706209970,Tottus,supermarket,Tottus,-70.6985722,-34.1772021,stgo,despues,2026-10-02,se_mantiene,,stgo_250_120_47,False
+node/1722083139,Santa Isabel,supermarket,Santa Isabel,-70.6566663,-33.4448365,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_372,True
+node/1758053214,Lider Express,supermarket,Lider,-70.749685,-34.1667312,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_51,False
+node/1758053222,Mayorista 10,supermarket,,-70.7502133,-34.1660475,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_52,False
+node/1758053237,Cugat,supermarket,,-70.75041,-34.1686769,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_51,False
+node/1758053242,Unimarc,supermarket,Unimarc,-70.7508813,-34.1665137,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_51,False
+node/1779926218,Jumbo,supermarket,Jumbo,-70.6072834,-33.4180565,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_384,True
+node/1798620297,Super Bodega aCuenta,supermarket,,-70.7141491,-34.1544174,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_57,False
+node/1825701361,Unimarc,supermarket,Unimarc,-70.7351445,-34.1715762,stgo,despues,2026-10-02,se_mantiene,,stgo_250_107_49,False
+node/1868198030,Unimarc,supermarket,Unimarc,-70.7041747,-34.1763527,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_47,False
+node/1912389260,Santa Isabel,supermarket,,-70.7386539,-34.1554159,stgo,despues,2026-10-02,se_mantiene,,stgo_250_105_56,False
+node/1930893444,Unimarc El Abrazo de Maipú,supermarket,,-70.7710008,-33.5418409,stgo,despues,2026-10-02,se_mantiene,,stgo_250_89_328,True
+node/2026340014,Santa Isabel,supermarket,Santa Isabel,-70.6683298,-33.5007631,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_347,True
+node/2027945287,Ekono,supermarket,,-70.6520112,-33.5774077,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_313,True
+node/2067561689,Comercial China,supermarket,,-70.7069001,-33.4323564,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_377,True
+node/2084126381,Unimarc,supermarket,Unimarc,-70.7796315,-33.5439204,stgo,despues,2026-10-02,se_mantiene,,stgo_250_86_327,True
+node/2158118972,Tottus,supermarket,Tottus,-70.556305,-33.57042,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_317,True
+node/2181876025,Express de Líder,supermarket,,-70.7691575,-33.5448979,stgo,despues,2026-10-02,se_mantiene,,stgo_250_89_327,True
+node/2186763396,Santa Isabel,supermarket,Santa Isabel,-70.65732,-33.4401256,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_374,True
+node/2232185889,Jumbo,supermarket,Jumbo,-70.6075552,-33.5096462,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_344,True
+node/2312125612,Unimarc,supermarket,,-70.7751407,-33.7307647,stgo,despues,2026-10-02,se_mantiene,,stgo_250_89_245,False
+node/2312158911,Unimarc,supermarket,,-70.7434602,-33.7628535,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_231,False
+node/2312997196,Mayorista 10,supermarket,,-70.7019899,-33.5941969,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_306,True
+node/2313310841,Alvi,supermarket,,-70.6921489,-33.5743041,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_315,True
+node/2338746517,Tottus,supermarket,Tottus,-70.7408629,-34.1689614,stgo,despues,2026-10-02,se_mantiene,,stgo_250_105_50,False
+node/2390120636,Santa Isabel,supermarket,Santa Isabel,-70.6233585,-33.5576679,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_322,True
+node/2390241614,SuperBodega Acuenta,supermarket,,-70.6060544,-33.5819432,stgo,despues,2026-10-02,se_mantiene,,stgo_250_150_312,True
+node/2401634378,Santa Isabel,supermarket,Santa Isabel,-70.6631295,-33.4196105,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_383,True
+node/2410387944,Jumbo,supermarket,Jumbo,-70.5848348,-33.5711986,stgo,despues,2026-10-02,se_mantiene,,stgo_250_158_317,True
+node/2428449884,Super 81,supermarket,,-70.9798296,-33.6789867,stgo,despues,2026-10-02,se_mantiene,,stgo_250_12_266,False
+node/2437230277,Los Alpes,supermarket,,-70.5986368,-33.4059733,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_390,True
+node/2463431710,Alvi,supermarket,,-70.7569955,-33.5122537,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_342,True
+node/2465537538,Mayorista 10,supermarket,,-70.7915837,-33.5526594,stgo,despues,2026-10-02,se_mantiene,,stgo_250_81_324,True
+node/2528090148,Santa Isabel,supermarket,Santa Isabel,-70.6633132,-33.5388461,stgo,despues,2026-10-02,se_mantiene,,stgo_250_129_330,True
+node/2546265929,Lider Express,supermarket,Lider,-70.6483719,-33.4389001,stgo,despues,2026-10-02,se_mantiene,,stgo_250_134_375,True
+node/2592756526,Santa Isabel,supermarket,Santa Isabel,-70.649842,-33.433708,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_377,True
+node/2868691570,Lider Express,supermarket,Lider,-70.6520296,-33.4361265,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_376,True
+node/2887451142,Felipe - Almacén,supermarket,,-70.6340177,-33.4405369,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_374,True
+node/2970887049,Unimarc,supermarket,Unimarc,-70.6539661,-33.4388305,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_375,True
+node/3053548850,Tottus,supermarket,Tottus,-70.5694845,-33.4527555,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_369,True
+node/3068695379,Los Alpes,supermarket,,-70.6532587,-33.4473615,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_371,True
+node/3086202908,Lider Express,supermarket,Lider,-70.6002902,-33.5022183,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_347,True
+node/3198433190,Supermercado Alvi,supermarket,,-70.7392022,-33.4554016,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_367,True
+node/3299838426,Emporio Verde,supermarket,,-70.6391322,-33.3780817,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_402,True
+node/3362741578,Almacen Ancud,supermarket,,-70.6265035,-33.6284883,stgo,despues,2026-10-02,se_mantiene,,stgo_250_143_291,True
+node/3455702537,Unimarc,supermarket,Unimarc,-70.619936,-33.4632391,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_364,True
+node/3472055100,Lider Express,supermarket,Lider,-70.7690156,-34.1792585,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_46,False
+node/3708646052,Mall Chino,supermarket,,-70.7869446,-33.5055248,stgo,despues,2026-10-02,se_mantiene,,stgo_250_83_344,True
+node/3721001495,Santa Isabel,supermarket,Santa Isabel,-70.5403664,-33.4519902,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_370,True
+node/3893561161,Ekono,supermarket,,-70.6929931,-33.4683603,stgo,despues,2026-10-02,se_mantiene,,stgo_250_117_362,True
+node/3898537090,Anita,supermarket,,-70.5266492,-33.4743924,stgo,despues,2026-10-02,se_mantiene,,stgo_250_179_360,True
+node/3937088972,Almacen el Lucho,supermarket,,-70.6741577,-33.5079526,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_344,True
+node/4018074573,Santa Isabel,supermarket,Santa Isabel,-70.6838122,-33.6153513,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_296,True
+node/4073647468,El Maulén,supermarket,,-70.5307864,-33.6194375,stgo,despues,2026-10-02,se_mantiene,,stgo_250_179_295,True
+node/4286937752,Lider Express,supermarket,Lider,-70.7042628,-33.2782377,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_446,False
+node/4289752355,R Y J Almacén y botillería,supermarket,,-70.730412,-33.4471392,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_371,True
+node/4317064591,Super 10,supermarket,,-70.6126477,-33.4839723,stgo,despues,2026-10-02,se_mantiene,,stgo_250_147_355,True
+node/4317064693,Santa Isabel,supermarket,Santa Isabel,-70.7575956,-33.5095665,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_343,True
+node/4317064697,Unimarc,supermarket,Unimarc,-70.6644453,-33.3869111,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_398,True
+node/4317069394,Lider Express,supermarket,Lider,-70.7580517,-33.5108757,stgo,despues,2026-10-02,se_mantiene,,stgo_250_93_342,True
+node/4317102790,Lider Express,supermarket,Lider,-70.6567675,-33.4438942,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_373,True
+node/4317105491,Ekono,supermarket,,-70.6270752,-33.503758,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_346,True
+node/4317109489,Super 10,supermarket,,-70.649981,-33.4339837,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_377,True
+node/4317109591,Ekono,supermarket,Ekono,-70.6762719,-33.4354554,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_376,True
+node/4317109790,Tottus Express,supermarket,Tottus,-70.6205659,-33.3899657,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_397,True
+node/4317256692,Super Bodega,supermarket,,-70.9010313,-33.7516391,stgo,despues,2026-10-02,se_mantiene,,stgo_250_42_235,False
+node/4326635790,Acuenta,supermarket,,-70.7303123,-34.0675015,stgo,despues,2026-10-02,se_mantiene,,stgo_250_108_96,False
+node/4341932589,Mayorista 10,supermarket,,-70.8992515,-33.6075697,stgo,despues,2026-10-02,se_mantiene,,stgo_250_42_298,False
+node/4347800569,OK market,supermarket,,-70.6608711,-33.45356,stgo,despues,2026-10-02,se_mantiene,,stgo_250_129_368,True
+node/4350362391,Tottus,supermarket,Tottus,-70.6826325,-33.4526539,stgo,despues,2026-10-02,se_mantiene,,stgo_250_121_369,True
+node/4362565289,Santa Isabel,supermarket,Santa Isabel,-70.7894112,-33.5475341,stgo,despues,2026-10-02,se_mantiene,,stgo_250_82_326,True
+node/4375393989,Unimarc,supermarket,Unimarc,-70.586186,-33.3990005,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_393,True
+node/4385068089,Lider Express,supermarket,Lider,-70.6211608,-33.4495012,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_370,True
+node/4423986892,Lider Express,supermarket,Lider,-70.6443244,-33.4219797,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_382,True
+node/4423999009,Lider Express,supermarket,Lider,-70.7053616,-33.4566915,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_367,True
+node/4425395707,Lider Express,supermarket,Lider,-70.6085252,-33.4228187,stgo,despues,2026-10-02,se_mantiene,,stgo_250_148_382,True
+node/4433454994,Gastronomia Peruna,supermarket,,-70.67574,-33.205203,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_478,True
+node/4434966629,Unimarc,supermarket,Unimarc,-70.5397745,-33.3570601,stgo,despues,2026-10-02,se_mantiene,,stgo_250_173_412,True
+node/4444772236,Lider Express,supermarket,Lider,-70.6060274,-33.4542477,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_368,True
+node/4444970069,Supermarket Al Toque,supermarket,,-70.6268493,-33.4668714,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_363,True
+node/4448467434,Lider Express,supermarket,Lider,-70.827643,-33.5615596,stgo,despues,2026-10-02,se_mantiene,,stgo_250_68_319,True
+node/4453878939,Supermercado Los Zuluagas,supermarket,Farmacias Ahumada,-70.6584304,-33.4451572,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_130_372,True
+node/4454128736,La Oferta,supermarket,,-70.6875943,-33.4831766,stgo,despues,2026-10-02,se_mantiene,,stgo_250_119_355,True
+node/4454128737,Comercial Siad Taleb,supermarket,,-70.6877208,-33.4835132,stgo,despues,2026-10-02,se_mantiene,,stgo_250_119_355,True
+node/4455686091,El Triunfo,supermarket,,-70.7506225,-33.4265209,stgo,despues,2026-10-02,se_mantiene,,stgo_250_95_380,True
+node/4455805402,El Dragón,supermarket,,-70.6715481,-33.4695335,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_361,True
+node/4457208650,Unimarc,supermarket,Unimarc,-70.7569212,-33.4798937,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_356,True
+node/4462579994,Supermercado Chino,supermarket,,-70.6760371,-33.4551763,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_367,True
+node/4463786186,Jumbo,supermarket,Jumbo,-70.7579581,-33.4967064,stgo,despues,2026-10-02,se_mantiene,,stgo_250_93_349,True
+node/4464029035,Santa Isabel,supermarket,Santa Isabel,-70.9182575,-33.660195,stgo,despues,2026-10-02,se_mantiene,,stgo_250_35_275,False
+node/4472218091,Zona de Quesos,supermarket,,-70.6016143,-33.582135,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_312,True
+node/4473814548,Lider Express,supermarket,Lider,-70.7382285,-33.4929051,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_350,True
+node/4474186488,Ahorra Food Depot,supermarket,,-70.6499932,-33.4535202,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_368,True
+node/4497765227,Sabropan,supermarket,,-70.8058337,-33.5702684,stgo,despues,2026-10-02,se_mantiene,,stgo_250_76_316,True
+node/4499457290,principito,supermarket,,-70.8731027,-33.5991517,stgo,despues,2026-10-02,se_mantiene,,stgo_250_51_302,False
+node/4503166698,Jumbo,supermarket,Jumbo,-70.708999,-33.6336248,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_288,True
+node/4507330506,Unimarc,supermarket,Unimarc,-70.5555143,-33.53504,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_333,True
+node/4530314390,Nature Market,supermarket,,-70.6513276,-33.4473791,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_371,True
+node/4613283971,Catalina,supermarket,,-70.5712142,-33.5933482,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_307,True
+node/4743727827,Juanita,supermarket,,-70.5583116,-33.4136582,stgo,despues,2026-10-02,se_mantiene,,stgo_250_167_387,True
+node/4828895822,AriMarket,supermarket,,-70.6442518,-33.4317137,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_378,True
+node/4981497876,Lotte Mart,supermarket,,-70.644935,-33.4291662,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_379,True
+node/4981497887,China House Market,supermarket,,-70.6441558,-33.4317217,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_378,True
+node/4998764368,Mayorista 10,supermarket,,-70.5722365,-33.5352463,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_333,True
+node/5129510036,Lider Express,supermarket,Lider,-70.7565403,-33.6315691,stgo,despues,2026-10-02,se_mantiene,,stgo_250_95_289,False
+node/5197618549,Ekono,supermarket,,-70.7990689,-33.5652602,stgo,despues,2026-10-02,se_mantiene,,stgo_250_79_318,True
+node/5262149422,Chinese Mark,supermarket,,-70.6073417,-33.4204771,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_383,True
+node/5359511621,Tottus,supermarket,Tottus,-70.540047,-33.41581,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_386,True
+node/5472977784,Ekono,supermarket,,-70.9458683,-33.6747486,stgo,despues,2026-10-02,se_mantiene,,stgo_250_25_268,False
+node/5473097676,Ekono,supermarket,,-70.7863904,-33.5362318,stgo,despues,2026-10-02,se_mantiene,,stgo_250_83_331,True
+node/5473133944,Ekono,supermarket,,-70.750728,-33.4701392,stgo,despues,2026-10-02,se_mantiene,,stgo_250_96_360,True
+node/5473287258,Lider Express,supermarket,Lider,-70.6434785,-33.4054857,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_390,True
+node/5512677233,Lider Express,supermarket,Lider,-70.5841013,-33.413811,stgo,despues,2026-10-02,se_mantiene,,stgo_250_157_386,True
+node/5548856525,Santa Isabel,supermarket,Santa Isabel,-70.680086,-33.4516965,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_369,True
+node/5654466921,Los No Hay Ná,supermarket,,-70.6371156,-33.4981851,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_349,True
+node/5656357822,Lider Express,supermarket,Lider,-70.6444027,-33.4379635,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_375,True
+node/5689198257,Unimarc,supermarket,Unimarc,-70.6161517,-33.4380707,stgo,despues,2026-10-02,se_mantiene,,stgo_250_146_375,True
+node/5735093929,Unimarc,supermarket,Unimarc,-70.9407686,-33.6696548,stgo,despues,2026-10-02,se_mantiene,,stgo_250_27_271,False
+node/6056127068,Grocery Store,supermarket,,-70.6016185,-33.4295774,stgo,despues,2026-10-02,se_mantiene,,stgo_250_151_379,True
+node/6120249486,,supermarket,,-70.6435461,-33.4311463,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_378,True
+node/6145478888,Santa Isabel,supermarket,Santa Isabel,-70.6495226,-33.4338378,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_377,True
+node/6347499140,Santa Isabel,supermarket,Santa Isabel,-70.5441627,-33.4793759,stgo,despues,2026-10-02,se_mantiene,,stgo_250_173_358,True
+node/6484524874,Supermercados Erbi Núcleo Ochagavía,supermarket,Supermercados Erbi,-70.6675059,-33.4915634,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_351,True
+node/6631486050,Comercial Castro,supermarket,,-70.7640392,-33.6296516,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_290,False
+node/6712195186,La Bakería,supermarket,,-70.7165013,-33.3676876,stgo,despues,2026-10-02,se_mantiene,,stgo_250_108_406,True
+node/6765350509,Lider Express,supermarket,Lider,-70.5775358,-33.4259615,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_381,True
+node/6769432706,Rimoren's,supermarket,,-70.6433975,-33.9573364,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_145,False
+node/6935414695,Minimercado,supermarket,,-70.6370905,-33.4315633,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_378,True
+node/7012698385,Tottus,supermarket,Tottus,-70.6258723,-33.4418444,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_374,True
+node/7049315534,Lider Express,supermarket,Lider,-70.5939899,-33.5352407,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_332,True
+node/7049813579,,supermarket,,-70.3526572,-33.6411413,stgo,despues,2026-10-02,se_mantiene,,stgo_250_245_287,True
+node/7049821550,San José,supermarket,,-70.3519756,-33.6379274,stgo,despues,2026-10-02,se_mantiene,,stgo_250_245_288,True
+node/7590854235,Emporio Market,supermarket,,-70.6915028,-33.4381878,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_375,True
+node/7697437736,Minimarket el porvenir,supermarket,,-70.7768701,-33.6275136,stgo,despues,2026-10-02,se_mantiene,,stgo_250_87_290,False
+node/7827669478,Tottus,supermarket,Tottus,-70.6280805,-33.2787782,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_446,True
+node/8858730117,Jumbo,supermarket,Jumbo,-70.6516023,-33.4858477,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_354,True
+node/9074371952,Lider Express,supermarket,Lider,-70.7387359,-33.3522495,stgo,despues,2026-10-02,se_mantiene,,stgo_250_99_413,True
+node/9115319377,Almacén y verdulería,supermarket,,-70.5792251,-33.5044543,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_346,True
+node/9115373562,,supermarket,,-70.5847656,-33.5004621,stgo,despues,2026-10-02,se_mantiene,,stgo_250_158_348,True
+node/9115405477,Don Edu,supermarket,,-70.5801055,-33.5018834,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_347,True
+node/9115408805,Almacén Ex- Jacinto,supermarket,,-70.582082,-33.5013691,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_348,True
+node/9130455281,Minimarket Valle De Noviciado,supermarket,,-70.86371,-33.3928042,stgo,despues,2026-10-02,se_mantiene,,stgo_250_53_394,True
+node/9188092275,Jumbo,supermarket,Jumbo,-70.6535122,-33.4243612,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_381,True
+node/9243957427,Minimarket sub,supermarket,,-70.6545194,-33.4366684,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_376,True
+node/9472633786,Supermercado Erbi,supermarket,,-70.6195083,-33.4338554,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_377,True
+node/9649160468,Santa Isabel,supermarket,,-70.6662056,-33.2070344,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_478,True
+node/9886372036,Supermercado Los González,supermarket,,-70.7863591,-34.2292792,stgo,despues,2026-10-02,se_mantiene,,stgo_250_88_23,False
+node/9930037526,Santa Isabel,supermarket,Santa Isabel,-70.746201,-33.3230321,stgo,despues,2026-10-02,se_mantiene,,stgo_250_96_426,True
+node/9930102853,Tottus,supermarket,Tottus,-70.6782764,-33.3537297,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_412,True
+node/10028500675,Santa Isabel,supermarket,Santa Isabel,-70.6297543,-33.455027,stgo,despues,2026-10-02,se_mantiene,,stgo_250_141_368,True
+node/10054909318,Jumbo,supermarket,Jumbo,-70.5176094,-33.3256002,stgo,despues,2026-10-02,se_mantiene,,stgo_250_181_426,True
+node/10132034327,Minimarket Cumbre,supermarket,,-70.563361,-33.4698677,stgo,despues,2026-10-02,se_mantiene,,stgo_250_165_362,True
+node/10774289745,Tottus,supermarket,Tottus,-70.7180017,-33.5174801,stgo,despues,2026-10-02,se_mantiene,,stgo_250_108_340,True
+node/11071528707,Unimarc,supermarket,Unimarc,-70.677015,-34.1699492,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_50,False
+node/11151556497,Santa Isabel,supermarket,Santa Isabel,-70.5105011,-33.3531863,stgo,despues,2026-10-02,se_mantiene,,stgo_250_184_414,True
+node/11231050958,Mass,supermarket,,-70.5404245,-33.4911738,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_352,True
+node/11373789948,Lider Express,supermarket,Lider,-70.7452562,-33.3229855,stgo,despues,2026-10-02,se_mantiene,,stgo_250_97_426,True
+node/11484157879,wowi,supermarket,,-70.6406494,-33.535395,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_332,True
+node/11515260369,China House Market,supermarket,,-70.6079635,-33.423001,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_382,True
+node/11515426270,King Market,supermarket,,-70.6178309,-33.4517333,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_369,True
+node/11765217551,Lider Express,supermarket,Lider,-70.5385981,-33.3238862,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_426,True
+node/11800137631,Supermercado Santa Teresa,supermarket,,-71.0183592,-33.5784152,stgo,despues,2026-10-02,se_mantiene,,stgo_250_-3_311,False
+node/11976918097,Tottus,supermarket,Tottus,-70.7576521,-33.5058786,stgo,despues,2026-10-02,se_mantiene,,stgo_250_93_344,True
+node/12055569017,Mermeñadas Doña Olivia de Olivar,supermarket,,-70.844481,-34.2263656,stgo,despues,2026-10-02,se_mantiene,,stgo_250_67_24,False
+node/12464151797,Supermercado Coya,supermarket,,-70.5236322,-34.2000096,stgo,despues,2026-10-02,nuevo,creado,stgo_250_185_38,False
+node/12472914853,Santa Isabel,supermarket,Santa Isabel,-70.5995329,-33.5193884,stgo,despues,2026-10-02,nuevo,creado,stgo_250_152_339,True
+node/12513635486,Spid,supermarket,,-70.6080622,-33.4200933,stgo,despues,2026-10-02,nuevo,creado,stgo_250_148_383,True
+node/12542965925,Supermercado Trébol,supermarket,,-70.6647274,-34.1674995,stgo,despues,2026-10-02,nuevo,creado,stgo_250_133_52,False
+node/12549271058,Lider Express,supermarket,Lider,-70.6479126,-33.4757641,stgo,despues,2026-10-02,nuevo,creado,stgo_250_134_359,True
+node/12623321429,Jumbo,supermarket,Jumbo,-70.5730456,-33.4106556,stgo,despues,2026-10-02,nuevo,creado,stgo_250_161_388,True
+node/12851359736,Lider Express,supermarket,Lider,-70.7308407,-33.3678208,stgo,despues,2026-10-02,nuevo,creado,stgo_250_102_406,True
+node/13124056563,Comercial Castro,supermarket,,-70.7111591,-33.6001886,stgo,despues,2026-10-02,nuevo,creado,stgo_250_111_303,True
+node/13259817908,Los Alpes,supermarket,,-70.6552661,-33.4388377,stgo,despues,2026-10-02,nuevo,creado,stgo_250_131_375,True
+node/13259827501,Los Alpes,supermarket,,-70.6545794,-33.4376283,stgo,despues,2026-10-02,nuevo,creado,stgo_250_131_375,True
+node/13416458701,Supercongelados. Sta Isabel,supermarket,,-70.6331402,-33.447548,stgo,despues,2026-10-02,nuevo,creado,stgo_250_139_371,True
+node/13710148303,Súper 10,supermarket,,-70.7046109,-33.4057224,stgo,despues,2026-10-02,nuevo,creado,stgo_250_112_389,True
+node/13805009396,Lider,supermarket,Lider,-70.771924,-33.4908419,stgo,despues,2026-10-02,nuevo,creado,stgo_250_88_351,True
+node/13824216294,Santa Isabel,supermarket,,-70.6518973,-33.4407034,stgo,despues,2026-10-02,nuevo,creado,stgo_250_132_374,True
+node/13932546588,Supermercado Don Salva,supermarket,,-70.6589498,-33.4371898,stgo,despues,2026-10-02,nuevo,creado,stgo_250_130_376,True
+node/13993527152,Unimarc,supermarket,Unimarc,-70.6728554,-33.4282006,stgo,despues,2026-10-02,nuevo,creado,stgo_250_124_379,True
+node/14000945673,Mass,supermarket,,-70.6397183,-33.4237275,stgo,despues,2026-10-02,nuevo,creado,stgo_250_137_382,True
+node/14002898273,Unimarc,supermarket,Unimarc,-70.6397161,-33.4246512,stgo,despues,2026-10-02,nuevo,creado,stgo_250_137_381,True
+node/14165337065,Supermercado Juanito,supermarket,,-70.8902728,-34.1893359,stgo,despues,2026-10-02,nuevo,creado,stgo_250_50_40,False
+way/23675225,Lider,supermarket,Lider,-70.5778305,-33.4859788,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_354,True
+way/24402037,Lider,supermarket,Lider,-70.5122912,-33.3697462,stgo,despues,2026-10-02,se_mantiene,,stgo_250_184_406,True
+way/28593302,Lider Express,supermarket,Lider,-70.5742831,-33.4284385,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_380,True
+way/30594714,Lider,supermarket,Lider,-70.5679808,-33.3869824,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_398,True
+way/30594778,Lider Express,supermarket,Lider,-70.5534442,-33.4248283,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_169_382,True
+way/31587008,Lider,supermarket,Lider,-70.5708698,-33.5450034,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_328,True
+way/33102634,Lider,supermarket,Lider,-70.6921196,-33.4527997,stgo,despues,2026-10-02,se_mantiene,,stgo_250_117_368,True
+way/33972819,Lider,supermarket,Lider,-70.6412431,-33.3934725,stgo,despues,2026-10-02,se_mantiene,,stgo_250_136_395,True
+way/34152274,Jumbo,supermarket,Jumbo,-70.5788977,-33.4301724,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_379,True
+way/36821710,Lider,supermarket,Lider,-70.5436732,-33.460459,stgo,despues,2026-10-02,se_mantiene,,stgo_250_173_366,True
+way/37845016,Lider Express,supermarket,Lider,-70.657462,-33.4541422,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_368,True
+way/37854464,Jumbo,supermarket,Jumbo,-70.7517637,-33.4802582,stgo,despues,2026-10-02,se_mantiene,,stgo_250_95_356,True
+way/37854487,Lider,supermarket,Lider,-70.7471809,-33.4804729,stgo,despues,2026-10-02,se_mantiene,,stgo_250_97_356,True
+way/37912141,Unimarc,supermarket,Unimarc,-70.5980775,-33.4484075,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_371,True
+way/38622391,Unimarc,supermarket,Unimarc,-70.6599285,-33.4067674,stgo,despues,2026-10-02,se_mantiene,,stgo_250_129_389,True
+way/39533365,Lider,supermarket,Lider,-70.5997716,-33.4744464,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_359,True
+way/39619589,Lider,supermarket,Lider,-70.591647,-33.511572,stgo,despues,2026-10-02,se_mantiene,,stgo_250_155_343,True
+way/40520280,Lider Express,supermarket,Lider,-70.5966236,-33.4228301,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_382,True
+way/45331840,Lider Express,supermarket,Lider,-70.6197312,-33.4293542,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_379,True
+way/51441804,Lider,supermarket,Lider,-70.7090942,-33.5162071,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_340,True
+way/51961428,Unimarc,supermarket,Unimarc,-70.5560186,-33.4400514,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_375,True
+way/54381478,Lider,supermarket,Lider,-70.6007867,-33.453116,stgo,despues,2026-10-02,se_mantiene,,stgo_250_151_369,True
+way/83638633,Tottus,supermarket,Tottus,-70.6520917,-33.4537117,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_368,True
+way/86328867,Lider,supermarket,Lider,-70.6021904,-33.5194254,stgo,despues,2026-10-02,se_mantiene,,stgo_250_151_339,True
+way/87609055,Lider,supermarket,Lider,-70.5583285,-33.5672566,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_168_318,True
+way/90439830,Lider,supermarket,Lider,-70.7276967,-33.3562299,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_411,True
+way/92997061,Unimarc,supermarket,Unimarc,-70.6073875,-33.5138398,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_342,True
+way/94978188,Santa Isabel,supermarket,Santa Isabel,-70.5723181,-33.5402004,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_330,True
+way/95475010,Lider Express,supermarket,Lider,-70.5589558,-33.5940206,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_307,True
+way/106063853,Tottus,supermarket,Tottus,-70.7346771,-33.7315917,stgo,despues,2026-10-02,se_mantiene,,stgo_250_104_245,False
+way/107912778,Tottus,supermarket,Tottus,-70.9004239,-33.6065242,stgo,despues,2026-10-02,se_mantiene,,stgo_250_41_299,False
+way/111093740,Santa Isabel,supermarket,Santa Isabel,-70.7123287,-33.981312,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_134,False
+way/111708180,Lider,supermarket,Lider,-70.7321223,-34.1803882,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_108_45,False
+way/111742694,Lider Express,supermarket,Lider,-70.7311584,-34.1370158,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_108_65,False
+way/112075728,Santa Isabel,supermarket,Santa Isabel,-70.5768492,-33.4885708,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_161_353,True
+way/112519024,Lider,supermarket,Lider,-70.7580523,-33.4719416,stgo,despues,2026-10-02,se_mantiene,,stgo_250_93_360,True
+way/115513302,,supermarket,,-70.7422825,-33.8135447,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_208,False
+way/115567548,Supermercado El Sol,supermarket,,-70.7410145,-33.8214128,stgo,despues,2026-10-02,se_mantiene,,stgo_250_102_205,False
+way/116018070,Lider,supermarket,Lider,-70.5349808,-33.4406609,stgo,despues,2026-10-02,se_mantiene,,stgo_250_176_375,True
+way/123590144,Supermercado Cugat,supermarket,,-70.7756039,-34.1667456,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_51,False
+way/126821566,Lider,supermarket,Lider,-70.9255554,-33.6620715,stgo,despues,2026-10-02,se_mantiene,,stgo_250_32_274,False
+way/131014311,Mayorista 10,supermarket,,-70.5829392,-33.568313,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_318,True
+way/142147003,Tottus,supermarket,Tottus,-70.6764065,-33.2035818,stgo,despues,2026-10-02,se_mantiene,,stgo_250_121_479,True
+way/146212430,Santa Isabel,supermarket,Santa Isabel,-70.642508,-33.4722876,stgo,despues,2026-10-02,se_mantiene,,stgo_250_136_360,True
+way/147709138,Unimarc,supermarket,,-70.683923,-33.7348291,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_243,False
+way/148698468,AliStore,supermarket,,-70.8557117,-33.6068031,stgo,despues,2026-10-02,se_mantiene,,stgo_250_58_299,False
+way/151967309,Lider,supermarket,Lider,-70.6223328,-33.4841914,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_355,True
+way/154151046,Ekono,supermarket,,-70.5906371,-33.5218325,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_338,True
+way/154246244,Lider Express,supermarket,Lider,-70.5926769,-33.4255976,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_381,True
+way/155060116,A Cuenta,supermarket,,-70.7394515,-33.7319332,stgo,despues,2026-10-02,se_mantiene,,stgo_250_102_244,False
+way/156425306,Acuenta,supermarket,,-70.6774468,-33.5088351,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_344,True
+way/157974537,Lider Express,supermarket,Lider,-70.6306513,-33.4407505,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_374,True
+way/158130609,Unimarc,supermarket,Unimarc,-70.5831326,-33.4542615,stgo,despues,2026-10-02,se_mantiene,,stgo_250_158_368,True
+way/158307218,Santa Isabel,supermarket,Santa Isabel,-70.5607716,-33.4527729,stgo,despues,2026-10-02,se_mantiene,,stgo_250_166_369,True
+way/158768952,Lider,supermarket,Lider,-70.5754477,-33.4633961,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_364,True
+way/158794288,Mass,supermarket,OK Market,-70.574294,-33.4620014,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_161_365,True
+way/165360654,Jumbo,supermarket,Jumbo,-70.7284607,-34.1734216,stgo,despues,2026-10-02,se_mantiene,,stgo_250_109_49,False
+way/168084777,Unimarc,supermarket,Unimarc,-70.6557061,-33.5037257,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_346,True
+way/168523166,Tottus,supermarket,Tottus,-70.6756177,-33.5535237,stgo,despues,2026-10-02,se_mantiene,,stgo_250_124_324,True
+way/169473875,Santa Isabel,supermarket,Santa Isabel,-70.5672591,-33.5499643,stgo,despues,2026-10-02,se_mantiene,,stgo_250_165_326,True
+way/169473991,Vega Mercado,supermarket,,-70.5661712,-33.5491425,stgo,despues,2026-10-02,se_mantiene,,stgo_250_165_326,True
+way/170292965,Supermercado Alvi,supermarket,,-70.7411271,-33.4745257,stgo,despues,2026-10-02,se_mantiene,,stgo_250_99_358,True
+way/171141118,Lider Express,supermarket,Lider,-70.6502827,-33.4911968,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_352,True
+way/171412821,Lider Express,supermarket,Lider,-70.619858,-33.4453688,stgo,despues,2026-10-02,se_mantiene,,stgo_250_144_372,True
+way/172868715,Tottus,supermarket,Tottus,-70.8174752,-33.5717621,stgo,despues,2026-10-02,se_mantiene,,stgo_250_72_315,True
+way/172869545,Acuenta,supermarket,,-70.7942326,-33.5538274,stgo,despues,2026-10-02,se_mantiene,,stgo_250_80_323,True
+way/173386249,Santa Isabel,supermarket,Santa Isabel,-70.7453417,-33.3591923,stgo,despues,2026-10-02,se_mantiene,,stgo_250_97_410,True
+way/173535066,Alvi,supermarket,,-70.6765791,-33.390244,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_396,True
+way/173535082,Lider,supermarket,Lider,-70.6763579,-33.3908948,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_396,True
+way/175934782,Mall Chino,supermarket,,-70.7870534,-33.5180786,stgo,despues,2026-10-02,se_mantiene,,stgo_250_83_339,True
+way/176241580,Lider Express,supermarket,Lider,-70.6280184,-33.2767973,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_447,True
+way/177708304,Ekono,supermarket,Ekono,-70.7758809,-33.5122208,stgo,despues,2026-10-02,se_mantiene,,stgo_250_87_342,True
+way/180081156,Unimarc,supermarket,Unimarc,-70.6712281,-33.3507005,stgo,despues,2026-10-02,se_mantiene,,stgo_250_124_414,True
+way/180348760,Unimarc,supermarket,Unimarc,-70.5958371,-33.5269105,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_336,True
+way/180348763,Unimarc,supermarket,Unimarc,-70.5905493,-33.5393596,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_331,True
+way/180396584,Unimarc,supermarket,Unimarc,-70.6065009,-33.4377058,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_376,True
+way/180645354,Supermercado,supermarket,,-70.6517353,-34.1823143,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_45,False
+way/180646077,Supermercado Ramírez,supermarket,,-70.6531542,-34.1803351,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_46,False
+way/180833833,Santa Isabel,supermarket,Santa Isabel,-70.6640522,-33.451757,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_369,True
+way/184994821,Lider Express,supermarket,Lider,-70.6085738,-33.4399658,stgo,despues,2026-10-02,se_mantiene,,stgo_250_148_375,True
+way/186352957,Santa Isabel,supermarket,Santa Isabel,-70.7405784,-33.4772226,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_357,True
+way/186984738,Ekono,supermarket,,-70.5888852,-33.4801188,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_357,True
+way/187888658,Unimarc,supermarket,Unimarc,-70.7229614,-34.0680031,stgo,despues,2026-10-02,se_mantiene,,stgo_250_111_95,False
+way/188151851,Mayorista 10,supermarket,,-70.5796326,-33.5066085,stgo,despues,2026-10-02,se_mantiene,,stgo_250_160_345,True
+way/190593471,Lider,supermarket,Lider,-70.6013437,-33.4366304,stgo,despues,2026-10-02,se_mantiene,,stgo_250_151_376,True
+way/190640949,Lider Express,supermarket,Lider,-70.6292406,-33.446591,stgo,despues,2026-10-02,se_mantiene,,stgo_250_141_372,True
+way/192122674,Lider Express,supermarket,Lider,-70.6694446,-33.3532046,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_413,True
+way/192294470,Santa Isabel,supermarket,Santa Isabel,-70.6296574,-33.5867076,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_309,True
+way/192629928,Lider,supermarket,Lider,-70.7240947,-33.4452392,stgo,despues,2026-10-02,se_mantiene,,stgo_250_105_372,True
+way/193166720,Jumbo,supermarket,Jumbo,-70.5923597,-33.3997792,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_393,True
+way/194211363,Alvi,supermarket,,-70.5283001,-33.3792839,stgo,despues,2026-10-02,se_mantiene,,stgo_250_178_402,True
+way/194986832,Unimarc,supermarket,Unimarc,-70.6258572,-33.4555504,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_368,True
+way/194986834,Lider Express,supermarket,Lider,-70.6269532,-33.4558399,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_367,True
+way/195917365,SuperBodega aCuenta,supermarket,,-70.6392683,-33.3791062,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_401,True
+way/201326433,Unimarc,supermarket,Unimarc,-70.7368691,-34.1397711,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_63,False
+way/207694851,Tottus,supermarket,Tottus,-70.9316879,-33.6630484,stgo,despues,2026-10-02,se_mantiene,,stgo_250_30_274,False
+way/208636006,Santa Isabel,supermarket,Santa Isabel,-70.7018531,-33.4410407,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_374,True
+way/208769690,Lider,supermarket,Lider,-70.7562538,-33.5022308,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_346,True
+way/215875067,Jumbo,supermarket,Jumbo,-70.5566396,-33.488019,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_354,True
+way/222921239,Acuenta,supermarket,,-70.7120666,-33.4155724,stgo,despues,2026-10-02,se_mantiene,,stgo_250_110_385,True
+way/230453247,Santa Isabel,supermarket,Santa Isabel,-70.6187022,-33.550658,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_325,True
+way/236073918,Lider,supermarket,Lider,-70.6345687,-33.5456198,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_328,True
+way/237055591,Alvi,supermarket,,-70.5590811,-33.4817977,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_167_356,True
+way/238753393,Súper 10,supermarket,,-70.7765402,-33.5315128,stgo,despues,2026-10-02,se_mantiene,,stgo_250_87_333,True
+way/238753399,Unimarc,supermarket,Unimarc,-70.7747575,-33.532629,stgo,despues,2026-10-02,se_mantiene,,stgo_250_87_333,True
+way/243171412,Unimarc,supermarket,Unimarc,-70.563536,-33.4266302,stgo,despues,2026-10-02,se_mantiene,,stgo_250_165_381,True
+way/247973434,Montserrat,supermarket,,-70.7291341,-33.4683437,stgo,despues,2026-10-02,se_mantiene,,stgo_250_104_361,True
+way/251114077,Alvi,supermarket,,-70.7362927,-33.3627286,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_408,True
+way/255819748,Mayorista 10,supermarket,,-70.7499491,-33.4440094,stgo,despues,2026-10-02,se_mantiene,,stgo_250_96_372,True
+way/255819749,Alvi,supermarket,,-70.7528696,-33.4437812,stgo,despues,2026-10-02,se_mantiene,,stgo_250_95_372,True
+way/263488146,Ekono,supermarket,,-70.7517534,-33.4604454,stgo,despues,2026-10-02,se_mantiene,,stgo_250_95_365,True
+way/263495031,Ekono,supermarket,,-70.7433324,-33.4615564,stgo,despues,2026-10-02,se_mantiene,,stgo_250_98_364,True
+way/263495032,Ekono,supermarket,,-70.7623574,-33.4414375,stgo,despues,2026-10-02,se_mantiene,,stgo_250_91_373,True
+way/263495034,Ekono,supermarket,,-70.7711154,-33.4332953,stgo,despues,2026-10-02,se_mantiene,,stgo_250_88_377,True
+way/266209190,oxxo,supermarket,,-70.6069078,-33.4239903,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_149_382,True
+way/273274038,Santa Isabel,supermarket,Santa Isabel,-70.5455842,-33.4076124,stgo,despues,2026-10-02,se_mantiene,,stgo_250_172_389,True
+way/274716994,Unimarc,supermarket,Unimarc,-70.5559445,-33.59025,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_308,True
+way/276589870,Tottus Express,supermarket,Tottus,-70.5494938,-33.3837262,stgo,despues,2026-10-02,se_mantiene,,stgo_250_170_400,True
+way/280589912,Santa Isabel,supermarket,Santa Isabel,-70.5537724,-33.4076881,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_389,True
+way/281021167,Lider Express,supermarket,Lider,-70.5694553,-33.580568,stgo,despues,2026-10-02,se_mantiene,,stgo_250_164_312,True
+way/281398829,Supermercado Mayorista 10,supermarket,,-70.5736496,-33.5776659,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_314,True
+way/282399264,Mayorista 10,supermarket,,-70.7493018,-34.1698213,stgo,despues,2026-10-02,se_mantiene,,stgo_250_102_50,False
+way/282399267,Mayorista 10,supermarket,,-70.7499778,-34.1695434,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_50,False
+way/289661669,Alvi,supermarket,,-70.7501036,-34.1646813,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_52,False
+way/291858670,Mayorista 10,supermarket,,-70.7302571,-33.4448849,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_372,True
+way/299942737,Supermercado Litz,supermarket,Scotiabank,-70.6063084,-33.4383873,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_149_375,True
+way/300550627,Santa Isabel,supermarket,Santa Isabel,-70.5913308,-33.4357959,stgo,despues,2026-10-02,se_mantiene,,stgo_250_155_377,True
+way/302321629,Lider Express,supermarket,Lider,-70.616366,-33.4266355,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_380,True
+way/304731300,Lider Express,supermarket,Lider,-70.6706081,-34.1676659,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_51,False
+way/306739285,,supermarket,,-70.5590034,-33.5937385,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_168_307,True
+way/306739287,Mayorista 10,supermarket,,-70.5591737,-33.592897,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_168_307,True
+way/309111890,Santa Isabel,supermarket,Santa Isabel,-70.8814884,-33.6105503,stgo,despues,2026-10-02,se_mantiene,,stgo_250_48_297,False
+way/319554384,Santa Isabel,supermarket,Santa Isabel,-70.6630028,-33.4793674,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_357,True
+way/319951697,Lider Express,supermarket,Lider,-70.6875884,-33.4979685,stgo,despues,2026-10-02,se_mantiene,,stgo_250_119_348,True
+way/330405536,Tottus,supermarket,Tottus,-70.5767152,-33.5967007,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_305,True
+way/332758585,Lider,supermarket,Lider,-70.6272625,-33.5862951,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_142_310,True
+way/341026345,Lider Express,supermarket,Lider,-70.6705042,-33.4353531,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_376,True
+way/344714930,Unimarc,supermarket,Unimarc,-70.5478302,-33.4836143,stgo,despues,2026-10-02,se_mantiene,,stgo_250_171_356,True
+way/351410662,Acuenta,supermarket,,-70.7625139,-33.5206293,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_338,True
+way/354331325,Supermercado Erbi,supermarket,,-70.807157,-33.2346569,stgo,despues,2026-10-02,se_mantiene,,stgo_250_73_464,True
+way/355511670,Supermercado La Africana,supermarket,,-70.7358418,-33.4443276,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_372,True
+way/363025782,Santa Isabel,supermarket,Santa Isabel,-70.7801985,-33.5043093,stgo,despues,2026-10-02,se_mantiene,,stgo_250_85_345,True
+way/368713220,Unimarc,supermarket,Unimarc,-70.6592391,-33.5170453,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_340,True
+way/368713686,Santa Isabel,supermarket,Santa Isabel,-70.6582766,-33.5181621,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_340,True
+way/371296095,Ekono,supermarket,,-70.7048094,-33.4639552,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_363,True
+way/371547631,Unimarc,supermarket,Unimarc,-70.7050957,-33.4690538,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_361,True
+way/377787381,Supermercado Acuenta,supermarket,,-70.7378106,-33.4577248,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_366,True
+way/378252765,Super 10,supermarket,,-70.7442663,-33.4564758,stgo,despues,2026-10-02,se_mantiene,,stgo_250_98_366,True
+way/378252796,Santa Isabel,supermarket,Santa Isabel,-70.7623512,-33.4531371,stgo,despues,2026-10-02,se_mantiene,,stgo_250_91_368,True
+way/386199337,Unimarc,supermarket,Unimarc,-70.6378962,-33.5063208,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_345,True
+way/389241368,Santa Isabel,supermarket,Santa Isabel,-70.5895645,-33.5466824,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_327,True
+way/389291896,Unimarc,supermarket,Unimarc,-70.5708326,-33.6341002,stgo,despues,2026-10-02,se_mantiene,,stgo_250_164_289,True
+way/395875196,Unimarc,supermarket,Unimarc,-70.6703816,-33.4194219,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_383,True
+way/396952125,Alimentos Hitecsa,supermarket,,-70.7072425,-33.3300158,stgo,despues,2026-10-02,se_mantiene,,stgo_250_111_423,True
+way/397696492,Tottus,supermarket,Tottus,-70.9122074,-33.6566577,stgo,despues,2026-10-02,se_mantiene,,stgo_250_37_277,False
+way/397784597,Supermercado Alvi,supermarket,,-70.92949,-33.6672439,stgo,despues,2026-10-02,se_mantiene,,stgo_250_31_272,False
+way/400624097,Jumbo,supermarket,Jumbo,-70.6460437,-33.321555,stgo,despues,2026-10-02,se_mantiene,,stgo_250_134_427,True
+way/400778465,Tottus,supermarket,Tottus,-70.6667762,-33.3042635,stgo,despues,2026-10-02,se_mantiene,,stgo_250_126_434,True
+way/401417388,Tottus,supermarket,Tottus,-70.6645284,-33.4188543,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_384,True
+way/401431616,Unimarc,supermarket,Unimarc,-70.7922369,-33.5312403,stgo,despues,2026-10-02,se_mantiene,,stgo_250_81_333,True
+way/406319494,Unimarc,supermarket,Unimarc,-70.5911112,-33.4713289,stgo,despues,2026-10-02,se_mantiene,,stgo_250_155_361,True
+way/422538592,Unimarc,supermarket,Unimarc,-70.568305,-33.40407,stgo,despues,2026-10-02,se_mantiene,,stgo_250_163_391,True
+way/427205127,Minimarket La palmera,supermarket,,-70.7206914,-33.451848,stgo,despues,2026-10-02,se_mantiene,,stgo_250_107_369,True
+way/435204564,La Verbena,supermarket,,-70.5615984,-33.438261,stgo,despues,2026-10-02,se_mantiene,,stgo_250_166_376,True
+way/439265921,Super 10,supermarket,,-70.7546186,-33.3991493,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_392,True
+way/444605981,Lider Express,supermarket,Lider,-70.7570147,-33.4781306,stgo,despues,2026-10-02,se_mantiene,,stgo_250_93_357,True
+way/444908809,Supermercado La Vuelta,supermarket,,-70.7660209,-33.2431768,stgo,despues,2026-10-02,se_mantiene,,stgo_250_88_461,False
+way/444922178,Supermercado Fancy,supermarket,,-70.8135468,-33.2275573,stgo,despues,2026-10-02,se_mantiene,,stgo_250_71_468,True
+way/444922567,El Nuevo Gringo,supermarket,,-70.8068683,-33.2339997,stgo,despues,2026-10-02,se_mantiene,,stgo_250_73_465,True
+way/444933583,Supermercado Mayorista 10,supermarket,,-70.7261886,-33.5078081,stgo,despues,2026-10-02,se_mantiene,,stgo_250_105_344,True
+way/444934398,Unimarc,supermarket,,-70.8076532,-33.2317852,stgo,despues,2026-10-02,se_mantiene,,stgo_250_73_466,True
+way/444953040,Tottus Express,supermarket,Tottus,-70.6455299,-33.4224343,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_382,True
+way/444959497,Mr. Market,supermarket,,-70.7419255,-33.2401122,stgo,despues,2026-10-02,se_mantiene,,stgo_250_97_462,True
+way/444979258,Mayorista 10,supermarket,,-70.6325906,-33.4037168,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_391,True
+way/445112539,Supermercado Dandy,supermarket,,-70.6657782,-33.4122086,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_387,True
+way/445127711,Supermercado Mayorista 10,supermarket,Súper 10,-70.6557689,-33.5106781,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_343,True
+way/445564086,San Lorenzo,supermarket,,-70.6580998,-33.3793059,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_401,True
+way/445725680,Jumbo,supermarket,Jumbo,-70.7002133,-33.2861159,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_442,False
+way/445739848,Santa Isabel,supermarket,Santa Isabel,-70.6822104,-33.3731841,stgo,despues,2026-10-02,se_mantiene,,stgo_250_121_404,True
+way/445964112,Tottus,supermarket,Tottus,-70.6995783,-33.5944219,stgo,despues,2026-10-02,se_mantiene,,stgo_250_116_306,True
+way/445971978,Santa Isabel,supermarket,Santa Isabel,-70.7058155,-33.6083956,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_299,True
+way/445985957,Lider,supermarket,Lider,-70.7466415,-33.358885,stgo,despues,2026-10-02,se_mantiene,,stgo_250_96_410,True
+way/446009485,Supermercado Mayorista 10,supermarket,,-70.6138542,-33.4840217,stgo,despues,2026-10-02,se_mantiene,,stgo_250_147_355,True
+way/446168139,Lider Express,supermarket,Lider,-70.6559695,-33.4173881,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_384,True
+way/446171646,Super10,supermarket,,-70.7351567,-33.3673674,stgo,despues,2026-10-02,se_mantiene,,stgo_250_101_406,True
+way/446174894,Lider Express,supermarket,Lider,-70.7393273,-33.4849708,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_354,True
+way/446179472,Santa Isabel,supermarket,Santa Isabel,-70.6694296,-33.3986183,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_393,True
+way/446185966,Naturalist,supermarket,,-70.6966081,-33.4833112,stgo,despues,2026-10-02,se_mantiene,,stgo_250_116_355,True
+way/446188745,Ahorra Food Depot,supermarket,,-70.6568407,-33.4172643,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_384,True
+way/446220129,Rotiserías del Río,supermarket,,-70.7052488,-33.5960011,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_305,True
+way/446222156,Fruna,supermarket,,-70.7045853,-33.5960296,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_305,True
+way/446362100,Distribuidora J&M,supermarket,,-70.5924375,-33.5050416,stgo,despues,2026-10-02,se_mantiene,,stgo_250_155_346,True
+way/446365692,Supermercado Alvi,supermarket,,-70.5825886,-33.5815942,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_312,True
+way/446455856,Santa Isabel,supermarket,Santa Isabel,-70.6043715,-33.45325,stgo,despues,2026-10-02,se_mantiene,,stgo_250_150_369,True
+way/446611574,Tottus,supermarket,Tottus,-70.6321845,-33.450565,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_370,True
+way/446893323,Mayorista 10,supermarket,,-70.6647699,-33.542129,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_329,True
+way/446899446,Lider Express,supermarket,Lider,-70.6630788,-33.5338138,stgo,despues,2026-10-02,se_mantiene,,stgo_250_129_333,True
+way/446913193,Lider,supermarket,Lider,-70.6567434,-33.5125204,stgo,despues,2026-10-02,se_mantiene,,stgo_250_131_342,True
+way/446919866,Acuenta,supermarket,,-70.7029632,-33.402424,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_391,True
+way/446923735,Unimarc,supermarket,Unimarc,-70.7442211,-33.4003397,stgo,despues,2026-10-02,se_mantiene,,stgo_250_98_391,True
+way/447031979,Lider Express,supermarket,Lider,-70.5740241,-33.6087154,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_300,True
+way/447052154,Lider,supermarket,Lider,-70.6995721,-33.5978145,stgo,despues,2026-10-02,se_mantiene,,stgo_250_116_304,True
+way/447081500,Ekono,supermarket,,-70.600137,-33.5884365,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_309,True
+way/447255046,Supermercado Andrade,supermarket,,-70.7032512,-33.587352,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_309,True
+way/447300741,Santa Isabel,supermarket,Santa Isabel,-70.7011306,-33.4068082,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_389,True
+way/447301749,Alvi,supermarket,,-70.6993794,-33.4065212,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_389,True
+way/447311521,Ekono,supermarket,,-70.6066196,-33.4730171,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_360,True
+way/447548984,Supermercado San José,supermarket,,-70.5950395,-33.5015825,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_347,True
+way/447550579,Acuenta,supermarket,,-70.6619812,-33.4226807,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_382,True
+way/447778740,Santa Isabel,supermarket,Santa Isabel,-70.6513535,-33.4482776,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_371,True
+way/447778742,Lider Express,supermarket,Lider,-70.6513556,-33.447799,stgo,despues,2026-10-02,se_mantiene,,stgo_250_133_371,True
+way/447779281,Santa Isabel,supermarket,Santa Isabel,-70.6687316,-33.4399964,stgo,despues,2026-10-02,se_mantiene,,stgo_250_126_374,True
+way/447779491,Lider Express,supermarket,Lider,-70.6432928,-33.432976,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_378,True
+way/448180877,Lider Express,supermarket,Lider,-70.6533581,-33.4341921,stgo,despues,2026-10-02,se_mantiene,,stgo_250_132_377,True
+way/448196184,Mayorista,supermarket,,-70.722952,-33.4646393,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_363,True
+way/448219719,Tottus,supermarket,Tottus,-70.6631205,-33.4389099,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_375,True
+way/448224139,Montserrat,supermarket,,-70.6748431,-33.4377572,stgo,despues,2026-10-02,se_mantiene,,stgo_250_124_375,True
+way/448374131,Lider Express,supermarket,Lider,-70.6390124,-33.448632,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_371,True
+way/448396049,Lider Express,supermarket,Lider,-70.6345573,-33.4500153,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_370,True
+way/448515626,Lider Express,supermarket,Lider,-70.6367969,-33.4456428,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_372,True
+way/448524974,La Caserita,supermarket,,-70.678936,-33.4470657,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_371,True
+way/448525615,Lider Express,supermarket,Lider,-70.6459241,-33.4455803,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_372,True
+way/448535081,RoyRoy,supermarket,,-70.5879742,-33.4257434,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_381,True
+way/448555890,Alvi,supermarket,,-70.6929089,-33.4304638,stgo,despues,2026-10-02,se_mantiene,,stgo_250_117_378,True
+way/448567495,Santa Isabel,supermarket,Santa Isabel,-70.7773552,-33.4917651,stgo,despues,2026-10-02,se_mantiene,,stgo_250_86_351,True
+way/448578028,,supermarket,,-70.6714831,-33.4695774,stgo,despues,2026-10-02,se_mantiene,,stgo_250_125_361,True
+way/448594739,Lider Express,supermarket,Lider,-70.6166232,-33.4331686,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_378,True
+way/448692387,Super 10,supermarket,,-70.6489551,-33.4736812,stgo,despues,2026-10-02,se_mantiene,,stgo_250_134_359,True
+way/448710659,Lubba,supermarket,,-70.7622492,-33.5110641,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_342,True
+way/448710662,Mayorista 10,supermarket,,-70.7612122,-33.5111539,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_342,True
+way/448846438,Lider Express,supermarket,Lider,-70.7921534,-33.5245046,stgo,despues,2026-10-02,se_mantiene,,stgo_250_81_336,True
+way/448883441,Costa,supermarket,,-70.9248325,-33.6601225,stgo,despues,2026-10-02,se_mantiene,,stgo_250_33_275,False
+way/449257225,La Oferta,supermarket,,-70.7971066,-33.5065869,stgo,despues,2026-10-02,se_mantiene,,stgo_250_79_344,True
+way/449436451,Ekono,supermarket,,-70.8621146,-33.6066218,stgo,despues,2026-10-02,se_mantiene,,stgo_250_55_299,False
+way/449460550,Principito,supermarket,,-70.8730748,-33.5992211,stgo,despues,2026-10-02,se_mantiene,,stgo_250_51_302,False
+way/449462773,KMayorista,supermarket,,-70.645012,-33.4631574,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_364,True
+way/449580381,Lider Express,supermarket,Lider,-70.6224998,-33.4533249,stgo,despues,2026-10-02,se_mantiene,,stgo_250_143_369,True
+way/449587536,Francy Market,supermarket,,-70.8778777,-33.6059445,stgo,despues,2026-10-02,se_mantiene,,stgo_250_50_299,False
+way/449594377,Acuenta,supermarket,,-70.8974148,-33.6065378,stgo,despues,2026-10-02,se_mantiene,,stgo_250_42_299,False
+way/449751744,SuperMercado Lo Prado,supermarket,,-70.7216365,-33.443851,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_372,True
+way/449763480,Lider,supermarket,Lider,-70.87914,-33.6112664,stgo,despues,2026-10-02,se_mantiene,,stgo_250_49_297,False
+way/449893718,Santa Isabel,supermarket,Santa Isabel,-70.7089748,-33.4239174,stgo,despues,2026-10-02,se_mantiene,,stgo_250_111_381,True
+way/449909237,Lider,supermarket,,-70.7477483,-33.5157002,stgo,despues,2026-10-02,se_mantiene,,stgo_250_97_340,True
+way/449912359,Acuenta,supermarket,,-70.7042564,-33.4280406,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_379,True
+way/449919293,Unimarc,supermarket,,-70.6976715,-33.4188843,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_383,True
+way/449922020,Ekono,supermarket,,-70.7318794,-33.4790754,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_357,True
+way/449928731,Unimarc 2º Transversal,supermarket,,-70.742901,-33.4886329,stgo,despues,2026-10-02,se_mantiene,,stgo_250_99_352,True
+way/449934063,Ekono,supermarket,,-70.728528,-33.4983228,stgo,despues,2026-10-02,se_mantiene,,stgo_250_104_348,True
+way/449940221,Express de Lider,supermarket,,-70.6941601,-33.4233467,stgo,despues,2026-10-02,se_mantiene,,stgo_250_116_381,True
+way/449940604,Lider,supermarket,Lider,-70.6811201,-33.4322926,stgo,despues,2026-10-02,se_mantiene,,stgo_250_121_378,True
+way/449972334,Santa Isabel,supermarket,Santa Isabel,-70.7121997,-33.4573385,stgo,despues,2026-10-02,se_mantiene,,stgo_250_110_366,True
+way/449984515,Supermercados Pansol,supermarket,,-70.7318015,-33.4748887,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_358,True
+way/450084120,Erbi,supermarket,,-70.6799597,-33.4356255,stgo,despues,2026-10-02,se_mantiene,,stgo_250_122_376,True
+way/450090120,Erbi,supermarket,,-70.7169727,-33.4436823,stgo,despues,2026-10-02,se_mantiene,,stgo_250_108_372,True
+way/450090157,Supermercado Alvi,supermarket,,-70.7126325,-33.4434196,stgo,despues,2026-10-02,se_mantiene,,stgo_250_110_372,True
+way/450373787,Unimarc,supermarket,Unimarc,-70.741135,-33.4443734,stgo,despues,2026-10-02,se_mantiene,,stgo_250_99_372,True
+way/450399541,Ekono,supermarket,,-70.560238,-33.462164,stgo,despues,2026-10-02,se_mantiene,,stgo_250_167_365,True
+way/450616330,Santa Isabel,supermarket,Santa Isabel,-70.5614889,-33.5034376,stgo,despues,2026-10-02,se_mantiene,,stgo_250_166_347,True
+way/450812208,Ahorra Food Depot,supermarket,,-70.6582944,-33.5132651,stgo,despues,2026-10-02,se_mantiene,,stgo_250_130_342,True
+way/450812656,Alvi,supermarket,,-70.5567992,-33.4726298,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_360,True
+way/450860761,Italla,supermarket,,-70.6189275,-33.5552332,stgo,despues,2026-10-02,se_mantiene,,stgo_250_145_323,True
+way/450867407,Mayorista 10,supermarket,,-70.6024589,-33.5542362,stgo,despues,2026-10-02,se_mantiene,,stgo_250_151_324,True
+way/450895941,Supermercado Mayorista 10,supermarket,,-70.7404812,-33.5012726,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_347,True
+way/450896759,Alvi Mayorista,supermarket,,-70.6343271,-33.5462972,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_327,True
+way/451160376,Tottus Express,supermarket,,-70.5581279,-33.5215482,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_339,True
+way/451267330,Don Pepe,supermarket,,-70.6140075,-33.5488059,stgo,despues,2026-10-02,se_mantiene,,stgo_250_147_326,True
+way/451383226,Ekono,supermarket,,-70.5745386,-33.5532561,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_325,True
+way/451390759,Ekono,supermarket,,-70.6646401,-33.5123901,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_342,True
+way/451422053,Alvi,supermarket,,-70.6370603,-33.5111641,stgo,despues,2026-10-02,se_mantiene,,stgo_250_138_343,True
+way/451470161,Mayorista 10,supermarket,,-70.635163,-33.5260079,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_336,True
+way/451470166,Santa Isabel,supermarket,Santa Isabel,-70.6350812,-33.5281235,stgo,despues,2026-10-02,se_mantiene,,stgo_250_139_335,True
+way/451959132,Ekono,supermarket,,-70.6000001,-33.561788,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_321,True
+way/452582964,Da Carla,supermarket,,-70.5995839,-33.558297,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_322,True
+way/453854081,Ekono,supermarket,,-70.5855933,-33.4847245,stgo,despues,2026-10-02,se_mantiene,,stgo_250_157_355,True
+way/454056043,Lider Express,supermarket,Lider,-70.506152,-33.3599589,stgo,despues,2026-10-02,se_mantiene,,stgo_250_186_411,True
+way/454099327,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.5532597,-33.4698705,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_362,True
+way/454105442,Montserrat,supermarket,,-70.5444406,-33.4770765,stgo,despues,2026-10-02,se_mantiene,,stgo_250_172_359,True
+way/454313926,Ekono,supermarket,,-70.5877012,-33.47236,stgo,despues,2026-10-02,se_mantiene,,stgo_250_156_360,True
+way/458736372,,supermarket,,-70.5693967,-33.5914339,stgo,despues,2026-10-02,se_mantiene,,stgo_250_164_308,True
+way/473681645,Supermercado Olivar,supermarket,,-70.8087616,-34.2096826,stgo,despues,2026-10-02,se_mantiene,,stgo_250_80_32,False
+way/481736490,Lider,supermarket,Lider,-70.7378173,-34.1593147,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_55,False
+way/484760745,Unimarc,supermarket,,-70.7365366,-34.1544356,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_57,False
+way/498116800,Tottus,supermarket,Tottus,-70.6653453,-33.539422,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_330,True
+way/500268914,Santa Isabel,supermarket,Santa Isabel,-70.5095711,-33.5972273,stgo,despues,2026-10-02,se_mantiene,,stgo_250_186_305,True
+way/500286907,Lider,supermarket,Lider,-70.7587436,-33.3998082,stgo,despues,2026-10-02,se_mantiene,,stgo_250_92_392,True
+way/537218273,Unimarc,supermarket,Unimarc,-70.8442304,-33.4487079,stgo,despues,2026-10-02,se_mantiene,,stgo_250_61_369,True
+way/543511691,Super Vecino,supermarket,,-70.6778886,-33.4978125,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_349,True
+way/546142495,Mayorista 10,supermarket,,-70.6735917,-33.201866,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_480,True
+way/550430494,Aldea Nativa,supermarket,,-70.5877191,-33.4294194,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_156_379,True
+way/551509267,Lider Express,supermarket,Lider,-70.6854707,-33.2182533,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_473,True
+way/552004645,aCuenta,supermarket,,-70.7034134,-33.6094746,stgo,despues,2026-10-02,se_mantiene,,stgo_250_114_299,True
+way/555711288,Santa Isabel,supermarket,Santa Isabel,-70.7416258,-33.8087104,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_102_210,False
+way/563378833,Rica Carne,supermarket,,-70.7460926,-34.1738566,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_48,False
+way/564464087,Supermercado de China,supermarket,,-70.7426762,-34.1670132,stgo,despues,2026-10-02,se_mantiene,,stgo_250_104_51,False
+way/565576816,Unimarc,supermarket,Unimarc,-70.8680667,-33.293854,stgo,despues,2026-10-02,se_mantiene,,stgo_250_51_438,True
+way/566143607,Supermercado La Estrella,supermarket,,-70.8989761,-33.7550598,stgo,despues,2026-10-02,se_mantiene,,stgo_250_43_233,False
+way/566144193,Supermercado Acuenta,supermarket,,-70.901146,-33.7518307,stgo,despues,2026-10-02,se_mantiene,,stgo_250_42_234,False
+way/568374784,Santa Isabel,supermarket,,-70.7594243,-34.1750775,stgo,despues,2026-10-02,se_mantiene,,stgo_250_98_48,False
+way/572749063,Super10,supermarket,,-70.6946289,-33.6122232,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_118_298,True
+way/578647977,Lider,supermarket,Lider,-70.7502146,-33.734779,stgo,despues,2026-10-02,se_mantiene,,stgo_250_98_243,False
+way/579998051,Ok Market,supermarket,,-70.5647177,-33.4248103,stgo,despues,2026-10-02,se_mantiene,,stgo_250_165_382,True
+way/589899698,Erbi,supermarket,,-70.6888915,-33.367248,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_406,True
+way/595182894,Lider,supermarket,Lider,-70.767944,-33.5410468,stgo,despues,2026-10-02,se_mantiene,,stgo_250_90_329,True
+way/595646948,Santa Isabel,supermarket,Santa Isabel,-70.814885,-33.5695989,stgo,despues,2026-10-02,se_mantiene,,stgo_250_73_316,True
+way/601901771,Unimarc,supermarket,Unimarc,-70.6917264,-33.5745776,stgo,despues,2026-10-02,se_mantiene,,stgo_250_118_314,True
+way/602305147,Supermercado Acuenta,supermarket,,-70.7901351,-33.5045817,stgo,despues,2026-10-02,se_mantiene,,stgo_250_81_345,True
+way/602782244,Minimarket el porvenir,supermarket,,-70.7769149,-33.6275959,stgo,despues,2026-10-02,se_mantiene,,stgo_250_87_290,False
+way/605960309,Mayorista 10,supermarket,,-70.6948507,-33.5942184,stgo,despues,2026-10-02,se_mantiene,,stgo_250_117_306,True
+way/607830858,SuperBodega aCuenta,supermarket,,-70.6799295,-33.3961104,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_122_394,True
+way/607848511,Unimarc,supermarket,Unimarc,-70.6585774,-33.3951316,stgo,despues,2026-10-02,se_mantiene,,stgo_250_129_394,True
+way/608011897,aCuenta,supermarket,,-70.6775612,-33.5088258,stgo,despues,2026-10-02,se_mantiene,,stgo_250_123_344,True
+way/617480279,Erbi,supermarket,,-70.595836,-33.4427005,stgo,despues,2026-10-02,se_mantiene,,stgo_250_153_373,True
+way/618398101,FADA Mall Chino,supermarket,,-70.6341228,-33.5313431,stgo,despues,2026-10-02,se_mantiene,,stgo_250_140_334,True
+way/619763130,Tottus,supermarket,Tottus,-70.7301616,-33.3570901,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_411,True
+way/620991175,Alvi,supermarket,,-70.6442675,-33.4123489,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_387,True
+way/621229240,Lider Express,supermarket,Lider,-70.5803579,-33.4486631,stgo,despues,2026-10-02,se_mantiene,,stgo_250_159_371,True
+way/621308772,Santa Isabel,supermarket,Santa Isabel,-70.7868542,-33.5604765,stgo,despues,2026-10-02,se_mantiene,,stgo_250_83_320,True
+way/623234458,Lider Express,supermarket,Lider,-70.7370759,-33.7362753,stgo,despues,2026-10-02,se_mantiene,,stgo_250_103_242,False
+way/629097655,Santa Isabel,supermarket,Santa Isabel,-70.7839228,-33.5590586,stgo,despues,2026-10-02,se_mantiene,,stgo_250_84_321,True
+way/636117971,Ekono,supermarket,,-70.6100889,-33.5259998,stgo,despues,2026-10-02,se_mantiene,,stgo_250_148_336,True
+way/638079450,Tu Hogar,supermarket,,-70.6156132,-33.6178303,stgo,despues,2026-10-02,se_mantiene,,stgo_250_147_296,True
+way/661743137,Supermercado Abasto,supermarket,,-70.3526954,-33.6418265,stgo,despues,2026-10-02,se_mantiene,,stgo_250_245_286,True
+way/675710128,Lider,supermarket,Lider,-70.855069,-33.6088723,stgo,despues,2026-10-02,se_mantiene,,stgo_250_58_298,False
+way/678949928,Unimarc,supermarket,,-70.9284986,-33.0844029,stgo,despues,2026-10-02,se_mantiene,,stgo_250_27_530,False
+way/718637277,Lider Express,supermarket,Lider,-70.6430983,-33.4459946,stgo,despues,2026-10-02,se_mantiene,,stgo_250_136_372,True
+way/724737663,Tottus,supermarket,Tottus,-70.5535186,-33.4992508,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_169_349,True
+way/742345375,Lider Express,supermarket,Lider,-70.7191383,-33.3746122,stgo,despues,2026-10-02,se_mantiene,,stgo_250_107_403,True
+way/776124986,Lider Express,supermarket,Lider,-70.8442687,-33.447997,stgo,despues,2026-10-02,se_mantiene,,stgo_250_61_370,True
+way/813410474,Central Mayorista,supermarket,,-70.7539707,-34.163836,stgo,despues,2026-10-02,se_mantiene,,stgo_250_100_53,False
+way/818514990,Super Bodega Acuenta,supermarket,,-70.5975593,-33.6137592,stgo,despues,2026-10-02,se_mantiene,,stgo_250_154_298,True
+way/818932790,Lider Express,supermarket,Lider,-70.614888,-33.4556733,stgo,despues,2026-10-02,se_mantiene,,stgo_250_146_368,True
+way/827241995,Santa Isabel,supermarket,Santa Isabel,-70.8616589,-33.7409367,stgo,despues,2026-10-02,se_mantiene,,stgo_250_57_240,False
+way/835875015,Alvi,supermarket,,-70.6096137,-33.6159997,stgo,despues,2026-10-02,se_mantiene,,stgo_250_149_297,True
+way/843701429,Central Mayorista,supermarket,,-70.7080567,-33.5166234,stgo,despues,2026-10-02,se_mantiene,,stgo_250_112_340,True
+way/859698643,Lider Express,supermarket,Lider,-70.5537688,-33.5341222,stgo,despues,2026-10-02,se_mantiene,,stgo_250_169_333,True
+way/860033657,Unimarc,supermarket,Unimarc,-70.7030216,-33.6398665,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_285,True
+way/897353487,Lider Express,supermarket,Lider,-70.6654382,-33.4520033,stgo,despues,2026-10-02,se_mantiene,,stgo_250_127_369,True
+way/911576414,Súper Bodega Acuenta,supermarket,,-70.7103694,-33.9774029,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_136,False
+way/950260048,,supermarket,,-70.496276,-33.5982061,stgo,despues,2026-10-02,se_mantiene,,stgo_250_191_305,True
+way/957369577,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.879654,-33.2841691,stgo,despues,2026-10-02,se_mantiene,,stgo_250_46_442,True
+way/957369616,Super10,supermarket,,-70.8809383,-33.2867789,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_46_441,True
+way/970431002,Lider Express,supermarket,Lider,-70.7213824,-33.3582592,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_410,True
+way/980733781,Santa Isabel,supermarket,Santa Isabel,-70.9648887,-34.2267918,stgo,despues,2026-10-02,se_mantiene,,stgo_250_23_23,False
+way/1015709121,Santa Isabel,supermarket,Santa Isabel,-70.5769168,-33.6378689,stgo,despues,2026-10-02,se_mantiene,,stgo_250_162_287,True
+way/1024625866,Ahorra Food Depot,supermarket,,-70.6486259,-33.4721584,stgo,despues,2026-10-02,se_mantiene,,stgo_250_134_360,True
+way/1046509924,Santa Isabel,supermarket,Santa Isabel,-70.575555,-33.470793,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_361,True
+way/1046959742,Casa Gamovi,supermarket,,-70.7140881,-33.9835002,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_133,False
+way/1046959753,Rimoren's,supermarket,,-70.7141264,-33.9840392,stgo,despues,2026-10-02,se_mantiene,,stgo_250_113_133,False
+way/1054331636,Alvi Mayorista,supermarket,,-70.6913361,-33.5735198,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_119_315,True
+way/1062224123,SuperBodega aCuenta,supermarket,SuperBodega aCuenta,-70.714915,-33.3663495,stgo,despues,2026-10-02,se_mantiene,,stgo_250_108_407,True
+way/1078932563,Lider Express,supermarket,Lider,-70.574873,-33.4537251,stgo,despues,2026-10-02,se_mantiene,,stgo_250_161_369,True
+way/1082790814,Lider,supermarket,Lider,-70.7016995,-33.5719563,stgo,despues,2026-10-02,se_mantiene,,stgo_250_115_316,True
+way/1101566896,Tottus,supermarket,Tottus,-70.9795892,-33.6802085,stgo,despues,2026-10-02,se_mantiene,,stgo_250_12_266,False
+way/1106730268,Lider,supermarket,Lider,-70.7778431,-33.5285027,stgo,despues,2026-10-02,se_mantiene,,stgo_250_86_334,True
+way/1124584416,Super Bodega Acuenta,supermarket,,-70.6656301,-33.5732974,stgo,despues,2026-10-02,se_mantiene,,stgo_250_128_315,True
+way/1134392604,Unimarc,supermarket,Unimarc,-70.5543622,-33.3842226,stgo,despues,2026-10-02,se_mantiene,,stgo_250_168_400,True
+way/1154337555,Santa Isabel,supermarket,Santa Isabel,-70.6528432,-34.1782956,stgo,despues,2026-10-02,se_mantiene,,stgo_250_137_47,False
+way/1174866326,Erbi,supermarket,,-70.5997519,-33.4809889,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_356,True
+way/1188129153,Lider Express,supermarket,Lider,-70.5416562,-33.590936,stgo,despues,2026-10-02,se_mantiene,,stgo_250_174_308,True
+way/1191954541,Cugat,supermarket,,-70.7475318,-33.7348412,stgo,despues,2026-10-02,se_mantiene,,stgo_250_99_243,False
+way/1197779676,China House Market,supermarket,,-70.643352,-33.4315596,stgo,despues,2026-10-02,se_mantiene,,stgo_250_135_378,True
+way/1200985911,Central Mayorista,supermarket,,-70.6804428,-33.4021685,stgo,despues,2026-10-02,se_mantiene,,stgo_250_121_391,True
+way/1238763484,Ahorra Food Depot,supermarket,,-70.5999379,-33.5215445,stgo,despues,2026-10-02,se_mantiene,,stgo_250_152_338,True
+way/1238765054,Ahorra Food Depot,supermarket,,-70.6258684,-33.395213,stgo,despues,2026-10-02,se_mantiene,,stgo_250_142_394,True
+way/1274298422,Ekono,supermarket,Ekono,-70.7545789,-33.4475013,stgo,despues,2026-10-02,se_mantiene,,stgo_250_94_370,True
+way/1286823826,Santa Isabel,supermarket,Santa Isabel,-70.6439152,-33.4023971,stgo,despues,2026-10-02,nuevo,recategorizado,stgo_250_135_391,True
+way/1301022449,Unimarc,supermarket,Unimarc,-70.5180792,-33.5988329,stgo,despues,2026-10-02,se_mantiene,,stgo_250_183_305,True
+way/1306007781,Supermercado ACuenta,supermarket,,-70.7377666,-33.8077877,stgo,despues,2026-10-02,nuevo,creado,stgo_250_103_211,False
+way/1308693444,Santa Isabel,supermarket,Santa Isabel,-70.6723308,-33.549895,stgo,despues,2026-10-02,nuevo,creado,stgo_250_125_325,True
+way/1312692659,Lider Express,supermarket,Lider,-70.6556205,-33.423557,stgo,despues,2026-10-02,nuevo,creado,stgo_250_131_382,True
+way/1313834523,Unimarc,supermarket,Unimarc,-70.7143905,-33.4016864,stgo,despues,2026-10-02,nuevo,creado,stgo_250_109_391,True
+way/1328444377,Tottus,supermarket,Tottus,-70.5869067,-33.5592254,stgo,despues,2026-10-02,nuevo,creado,stgo_250_157_322,True
+way/1340669117,Supermercado Mayorista 10,supermarket,,-70.7002969,-33.6191466,stgo,despues,2026-10-02,nuevo,creado,stgo_250_116_295,True
+way/1462671629,Lider,supermarket,Lider,-70.6988136,-33.2845069,stgo,despues,2026-10-02,nuevo,creado,stgo_250_114_443,False
+way/1518726437,Lider Express,supermarket,Lider,-70.6737221,-33.4489665,stgo,despues,2026-10-02,nuevo,creado,stgo_250_124_370,True
+way/1554295678,Lider Express,supermarket,Lider,-70.8678927,-33.2931315,stgo,despues,2026-10-02,nuevo,creado,stgo_250_51_438,True
+relation/6652683,Vegamercado,supermarket,,-70.7242088,-33.466737,stgo,despues,2026-10-02,se_mantiene,,stgo_250_106_362,True
+node/1256999640,Jumbo,supermarket,Jumbo,-73.068933,-36.7911948,ccp,despues,2026-10-02,se_mantiene,,ccp_250_175_183,True
+node/1261602460,Santa Isabel,supermarket,Santa Isabel,-73.0477557,-36.8252906,ccp,despues,2026-10-02,se_mantiene,,ccp_250_182_167,True
+node/1271161980,Santa Isabel,supermarket,Santa Isabel,-73.0436832,-36.8258396,ccp,despues,2026-10-02,se_mantiene,,ccp_250_183_167,True
+node/1280964414,Jumbo,supermarket,Jumbo,-73.0520736,-36.846237,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_158,True
+node/1310614059,Unimarc,supermarket,Unimarc,-73.139306,-36.8848805,ccp,despues,2026-10-02,se_mantiene,,ccp_250_149_142,True
+node/1310616375,Santa Isabel,supermarket,,-73.1411612,-36.8844784,ccp,despues,2026-10-02,se_mantiene,,ccp_250_148_142,True
+node/1484593124,Unimarc,supermarket,Unimarc,-73.0335553,-36.899141,ccp,despues,2026-10-02,se_mantiene,,ccp_250_186_135,True
+node/1590169174,Lider Express,supermarket,Lider,-73.1194513,-36.8383712,ccp,despues,2026-10-02,se_mantiene,,ccp_250_156_162,True
+node/1611101295,Supermercado Monika,supermarket,,-73.0286494,-36.9144492,ccp,despues,2026-10-02,se_mantiene,,ccp_250_188_128,True
+node/1611101297,Supermercado Mey,supermarket,,-73.0297158,-36.9124473,ccp,despues,2026-10-02,se_mantiene,,ccp_250_188_129,True
+node/1620894980,Supermercado Nueva Costamar,supermarket,,-72.9343601,-36.5470629,ccp,despues,2026-10-02,se_mantiene,,ccp_250_225_290,True
+node/1620894982,Supermercado Beachmarket,supermarket,,-72.9344983,-36.5471967,ccp,despues,2026-10-02,se_mantiene,,ccp_250_225_290,True
+node/1875411206,Tottus,supermarket,Tottus,-73.0634642,-36.8288853,ccp,despues,2026-10-02,se_mantiene,,ccp_250_176_166,True
+node/1908553785,Hiper Lider,supermarket,,-73.1617424,-36.9953019,ccp,despues,2026-10-02,se_mantiene,,ccp_250_140_93,True
+node/2203247493,Santa Isabel,supermarket,Santa Isabel,-73.115011,-36.7129994,ccp,despues,2026-10-02,se_mantiene,,ccp_250_159_218,True
+node/2206823700,Jumbo,supermarket,,-73.0901535,-36.8076976,ccp,despues,2026-10-02,se_mantiene,,ccp_250_167_176,True
+node/2296069641,Supermercado Panadería,supermarket,,-73.0055139,-36.8324101,ccp,despues,2026-10-02,se_mantiene,,ccp_250_197_164,True
+node/2296081666,Señora Teresa,supermarket,,-73.0462017,-36.8520617,ccp,despues,2026-10-02,se_mantiene,,ccp_250_182_156,True
+node/2297682898,Unimarc,supermarket,,-73.0236009,-36.9282934,ccp,despues,2026-10-02,se_mantiene,,ccp_250_190_122,True
+node/2298946968,Unimarc,supermarket,,-73.0939103,-36.853018,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_155,True
+node/2441642977,La Feria,supermarket,,-73.1850504,-37.1675555,ccp,despues,2026-10-02,se_mantiene,,ccp_250_130_16,False
+node/2497764167,Mini Market El Gato Negro,supermarket,,-73.0976661,-36.7816391,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_187,True
+node/2554290055,Alvi,supermarket,,-73.0892202,-36.7878269,ccp,despues,2026-10-02,se_mantiene,,ccp_250_167_184,True
+node/2662073521,La Taquilla,supermarket,,-73.0360928,-36.8200386,ccp,despues,2026-10-02,se_mantiene,,ccp_250_186_170,True
+node/2977598073,La Piramide,supermarket,,-73.1131516,-36.8305447,ccp,despues,2026-10-02,se_mantiene,,ccp_250_159_166,True
+node/3667386641,Casino,supermarket,,-73.0572968,-36.7974852,ccp,despues,2026-10-02,se_mantiene,,ccp_250_179_180,True
+node/3695410381,,supermarket,,-73.1128401,-36.7239913,ccp,despues,2026-10-02,se_mantiene,,ccp_250_160_213,True
+node/3891609807,Supermercado Ganga,supermarket,,-73.103264,-36.7375186,ccp,despues,2026-10-02,se_mantiene,,ccp_250_163_207,True
+node/3928744118,Unimarc,supermarket,,-73.1043288,-36.7824061,ccp,despues,2026-10-02,se_mantiene,,ccp_250_162_187,True
+node/4163660289,Supermercado Unihue,supermarket,,-72.9542109,-37.1713451,ccp,despues,2026-10-02,se_mantiene,,ccp_250_212_13,False
+node/4163660290,Supermercado Las Palmeras,supermarket,,-72.9397565,-37.17442,ccp,despues,2026-10-02,se_mantiene,,ccp_250_217_12,False
+node/4223386292,Santa Isabel,supermarket,,-73.1618001,-36.9976435,ccp,despues,2026-10-02,se_mantiene,,ccp_250_140_92,True
+node/4223386293,Unimarc,supermarket,Unimarc,-73.1400471,-37.0277363,ccp,despues,2026-10-02,se_mantiene,,ccp_250_147_78,True
+node/4278545989,Unimarc,supermarket,Unimarc,-73.1073199,-36.7980817,ccp,despues,2026-10-02,se_mantiene,,ccp_250_161_180,True
+node/4317760791,Minimarket Xiomara,supermarket,,-73.0477687,-36.8123359,ccp,despues,2026-10-02,se_mantiene,,ccp_250_182_173,True
+node/4318284793,Olimpia,supermarket,,-73.0840037,-36.8016557,ccp,despues,2026-10-02,se_mantiene,,ccp_250_169_178,True
+node/4340578508,Supermercado Jessica,supermarket,,-72.9503938,-37.1732633,ccp,despues,2026-10-02,se_mantiene,,ccp_250_213_12,False
+node/4362193690,Minimercado Tatán,supermarket,,-73.0969116,-36.7500043,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_201,True
+node/4606594222,,supermarket,,-72.943936,-37.1744795,ccp,despues,2026-10-02,se_mantiene,,ccp_250_216_12,False
+node/4613233600,Provisiones Eugenio,supermarket,,-72.99669,-36.7407461,ccp,despues,2026-10-02,se_mantiene,,ccp_250_201_205,True
+node/4615465379,Gabito,supermarket,,-72.9935207,-36.7409782,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_204,True
+node/4619511589,San Cristóbal,supermarket,,-72.9922729,-36.7374009,ccp,despues,2026-10-02,se_mantiene,,ccp_250_203_206,True
+node/4619758656,Maro,supermarket,,-72.9895651,-36.7380767,ccp,despues,2026-10-02,se_mantiene,,ccp_250_204_206,True
+node/4626433546,Ok Market,supermarket,,-73.113627,-36.8446093,ccp,despues,2026-10-02,se_mantiene,,ccp_250_158_159,True
+node/4633965726,El Rencuentro,supermarket,,-73.1155869,-36.8391815,ccp,despues,2026-10-02,se_mantiene,,ccp_250_158_162,True
+node/4636409210,Pulpería Alemana,supermarket,,-73.1111715,-36.8413304,ccp,despues,2026-10-02,se_mantiene,,ccp_250_159_161,True
+node/4640771385,Farmacía naturista: rancho doña Graciela,supermarket,,-73.1442154,-37.0302163,ccp,despues,2026-10-02,se_mantiene,,ccp_250_146_77,True
+node/4649835555,Supermercado: Don Yiyi,supermarket,,-73.1622502,-36.9823742,ccp,despues,2026-10-02,se_mantiene,,ccp_250_140_99,True
+node/4664528507,La Reina,supermarket,,-72.9926001,-36.8271586,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_166,True
+node/4664532463,Supermercado: Victor Hugo,supermarket,,-73.104001,-36.7933746,ccp,despues,2026-10-02,se_mantiene,,ccp_250_162_182,True
+node/4664555265,Supermercado Central,supermarket,,-72.9930301,-36.8251698,ccp,despues,2026-10-02,se_mantiene,,ccp_250_201_167,True
+node/4664637645,Don Fernando,supermarket,,-72.9913743,-36.8239523,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_168,True
+node/4664650235,San Antonio,supermarket,,-72.993373,-36.8234965,ccp,despues,2026-10-02,se_mantiene,,ccp_250_201_168,True
+node/4666486329,Supermercado: Donde Carlos,supermarket,,-73.1047127,-36.7975377,ccp,despues,2026-10-02,se_mantiene,,ccp_250_162_180,True
+node/4670624616,Supermercado: Notalx,supermarket,,-72.9761403,-36.7121067,ccp,despues,2026-10-02,se_mantiene,,ccp_250_209_217,True
+node/4672107214,Supermercado Watussi,supermarket,,-72.97333,-36.7148846,ccp,despues,2026-10-02,se_mantiene,,ccp_250_210_216,True
+node/4672206774,Santa Carolina,supermarket,,-73.0070801,-36.8300409,ccp,despues,2026-10-02,se_mantiene,,ccp_250_196_165,True
+node/4673094347,Supermerdado: Las tres SSS,supermarket,,-73.0031656,-36.8365087,ccp,despues,2026-10-02,se_mantiene,,ccp_250_198_162,True
+node/4673135613,Supermercado: Chambe,supermarket,,-73.0052581,-36.8335305,ccp,despues,2026-10-02,se_mantiene,,ccp_250_197_163,True
+node/4673741727,"SuperMercado ""Sacarllet""",supermarket,,-73.0950508,-36.7804994,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_188,True
+node/4675051738,Supermercado San Eduardo,supermarket,,-73.1027852,-36.7848288,ccp,despues,2026-10-02,se_mantiene,,ccp_250_163_186,True
+node/4675258792,"Supermercado ""The Family""",supermarket,,-73.1066569,-36.7848873,ccp,despues,2026-10-02,se_mantiene,,ccp_250_161_186,True
+node/4675267891,Supermercado G y G,supermarket,,-73.1029036,-36.7869281,ccp,despues,2026-10-02,se_mantiene,,ccp_250_163_185,True
+node/5018786110,Minimarket Ciervo,supermarket,,-73.1117532,-36.8411746,ccp,despues,2026-10-02,se_mantiene,,ccp_250_159_161,True
+node/5307711821,pelado,supermarket,,-73.1569446,-37.0000906,ccp,despues,2026-10-02,se_mantiene,,ccp_250_141_91,True
+node/5390544336,Bio Pan,supermarket,,-73.1037918,-36.8325816,ccp,despues,2026-10-02,se_mantiene,,ccp_250_162_165,True
+node/5591184457,Muelle Sur,supermarket,,-73.0393535,-36.815655,ccp,despues,2026-10-02,se_mantiene,,ccp_250_185_172,True
+node/5667876056,Distruibuidora Lorenzo Arenas,supermarket,,-73.0724735,-36.8074787,ccp,despues,2026-10-02,se_mantiene,,ccp_250_173_176,True
+node/6040115377,MultiOfertas,supermarket,,-73.1637457,-37.0166069,ccp,despues,2026-10-02,se_mantiene,,ccp_250_139_83,True
+node/6679884631,Santa Isabel,supermarket,Santa Isabel,-73.0273931,-36.9222697,ccp,despues,2026-10-02,se_mantiene,,ccp_250_188_124,True
+node/7236096685,Beach Market,supermarket,,-72.9347457,-36.5469996,ccp,despues,2026-10-02,se_mantiene,,ccp_250_225_290,True
+node/8720272345,Santa Hilda,supermarket,,-73.0192275,-36.949589,ccp,despues,2026-10-02,se_mantiene,,ccp_250_191_112,True
+node/9586706549,Emporio Agrícola,supermarket,,-73.0538758,-36.8331738,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_164,True
+node/9596066462,Emporio Agrícola,supermarket,,-73.0523991,-36.8322252,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_164,True
+node/9655076047,El Mesón,supermarket,,-73.0198638,-36.8188282,ccp,despues,2026-10-02,se_mantiene,,ccp_250_192_170,True
+node/10168989506,Las Vegas,supermarket,,-73.0859761,-36.7596716,ccp,despues,2026-10-02,se_mantiene,,ccp_250_169_197,True
+node/10763066305,Almacén Lincanray,supermarket,,-72.9338039,-36.9603571,ccp,despues,2026-10-02,se_mantiene,,ccp_250_221_107,False
+node/10829840639,,supermarket,,-73.0848982,-36.7631954,ccp,despues,2026-10-02,se_mantiene,,ccp_250_169_195,True
+node/10829840640,Amarillo,supermarket,,-73.0875723,-36.7598841,ccp,despues,2026-10-02,se_mantiene,,ccp_250_168_197,True
+node/11163865067,Jumbo,supermarket,Jumbo,-73.0445327,-36.8250799,ccp,despues,2026-10-02,se_mantiene,,ccp_250_183_167,True
+node/11199070551,Acuenta,supermarket,,-72.9555575,-36.6199078,ccp,despues,2026-10-02,se_mantiene,,ccp_250_217_258,True
+node/11396781355,El Ahorro,supermarket,,-73.0910826,-36.761105,ccp,despues,2026-10-02,se_mantiene,,ccp_250_167_196,True
+node/11432698524,Lider,supermarket,Lider,-73.1320555,-36.8587516,ccp,despues,2026-10-02,se_mantiene,,ccp_250_152_153,True
+node/11570244559,Súper Ganga - Lomas Coloradas,supermarket,,-73.1403994,-36.8892892,ccp,despues,2026-10-02,se_mantiene,,ccp_250_148_140,True
+node/11931758178,Rincón del Valle - Minimarket,supermarket,,-73.1133825,-36.8445269,ccp,despues,2026-10-02,se_mantiene,,ccp_250_158_159,True
+node/11964942726,Alimentos del Pedregal,supermarket,,-73.0552541,-36.8284322,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_179_166,True
+node/12726127368,Andretta,supermarket,,-73.0429803,-36.8169593,ccp,despues,2026-10-02,nuevo,creado,ccp_250_184_171,True
+node/12803501726,Almacén La Palmera,supermarket,,-72.7271003,-37.1328981,ccp,despues,2026-10-02,nuevo,creado,ccp_250_293_28,False
+node/13189380463,Lider,supermarket,Lider,-73.1083224,-36.7276609,ccp,despues,2026-10-02,nuevo,creado,ccp_250_161_211,True
+node/13578211601,Alimentos del Pedregal,supermarket,,-73.0439331,-36.8252643,ccp,despues,2026-10-02,nuevo,creado,ccp_250_183_167,True
+node/14116763301,Alimentos del Pedregal,supermarket,,-73.0515559,-36.8243119,ccp,despues,2026-10-02,nuevo,creado,ccp_250_181_168,True
+node/14203913342,Check Mate,supermarket,,-73.0855029,-36.7596116,ccp,despues,2026-10-02,nuevo,creado,ccp_250_169_197,True
+way/112428579,Lider,supermarket,Lider,-73.0701011,-36.7956258,ccp,despues,2026-10-02,se_mantiene,,ccp_250_174_181,True
+way/112750655,Unimarc,supermarket,Unimarc,-73.0549072,-36.8342754,ccp,despues,2026-10-02,se_mantiene,,ccp_250_179_163,True
+way/113257650,Santa Isabel,supermarket,Santa Isabel,-73.0790641,-36.808392,ccp,despues,2026-10-02,se_mantiene,,ccp_250_171_175,True
+way/116544533,Lider,supermarket,Lider,-73.0323757,-36.8178165,ccp,despues,2026-10-02,se_mantiene,,ccp_250_187_171,True
+way/116548109,Unimarc,supermarket,Unimarc,-72.9930112,-36.7365073,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_206,True
+way/116548111,Bigger,supermarket,,-72.9913385,-36.7363296,ccp,despues,2026-10-02,se_mantiene,,ccp_250_203_206,True
+way/116548130,Selecta,supermarket,,-72.9968052,-36.7379119,ccp,despues,2026-10-02,se_mantiene,,ccp_250_201_206,True
+way/122353032,Unimarc,supermarket,Unimarc,-73.0518851,-36.8165733,ccp,despues,2026-10-02,se_mantiene,,ccp_250_181_171,True
+way/124859831,Super Ganga,supermarket,,-73.0340249,-36.8166501,ccp,despues,2026-10-02,se_mantiene,,ccp_250_187_171,True
+way/127188233,Super Ganga,supermarket,Unimarc,-73.0522287,-36.8239318,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_168,True
+way/135165130,Acuenta,supermarket,,-73.0175007,-36.945058,ccp,despues,2026-10-02,se_mantiene,,ccp_250_192_114,True
+way/137341916,Casino,supermarket,,-73.0571244,-36.7985077,ccp,despues,2026-10-02,se_mantiene,,ccp_250_179_179,True
+way/138745536,Alvi,supermarket,,-73.083985,-36.7985748,ccp,despues,2026-10-02,se_mantiene,,ccp_250_169_180,True
+way/149456369,Mayorista 10,supermarket,,-72.9566911,-36.6198048,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_216_258,True
+way/175007976,Supermercado Unimarc,supermarket,,-73.1352428,-36.8551475,ccp,despues,2026-10-02,se_mantiene,,ccp_250_150_155,True
+way/181147872,Santa Isabel,supermarket,Santa Isabel,-73.0538499,-36.8263271,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_167,True
+way/191613129,Unimarc,supermarket,Unimarc,-73.0917866,-36.7518336,ccp,despues,2026-10-02,se_mantiene,,ccp_250_167_200,True
+way/197710392,Unimarc,supermarket,Unimarc,-72.9371249,-36.9727951,ccp,despues,2026-10-02,se_mantiene,,ccp_250_220_101,False
+way/212592933,Super Ganga,supermarket,,-73.0564628,-36.8346272,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_179_163,True
+way/246548686,Super Ganga,supermarket,,-73.159222,-36.9850345,ccp,despues,2026-10-02,se_mantiene,,ccp_250_141_97,True
+way/267338529,Mayorista Super Ganga,supermarket,,-73.0399783,-36.8150286,ccp,despues,2026-10-02,se_mantiene,,ccp_250_185_172,True
+way/281647614,Unimarc,supermarket,Unimarc,-73.0536832,-36.7873764,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_184,True
+way/282427256,Acuenta,supermarket,,-73.0952977,-36.7452883,ccp,despues,2026-10-02,se_mantiene,,ccp_250_166_203,True
+way/293189719,Unimarc,supermarket,Unimarc,-73.164421,-36.9820672,ccp,despues,2026-10-02,se_mantiene,,ccp_250_139_99,True
+way/314579268,Santa Isabel,supermarket,,-73.0192707,-36.9414475,ccp,despues,2026-10-02,se_mantiene,,ccp_250_191_116,True
+way/314579270,Unimarc,supermarket,,-73.0221744,-36.9344548,ccp,despues,2026-10-02,se_mantiene,,ccp_250_190_119,True
+way/316290042,Super Ganga,supermarket,,-73.0583926,-36.8119373,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_178_173,True
+way/317581064,Colun,supermarket,,-73.0362836,-36.8217661,ccp,despues,2026-10-02,se_mantiene,,ccp_250_186_169,True
+way/317581272,Kamadi,supermarket,,-73.0346818,-36.8155639,ccp,despues,2026-10-02,se_mantiene,,ccp_250_187_172,True
+way/322993771,Supermercado Versluys,supermarket,,-73.0489472,-36.8288425,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_181_166,True
+way/346321985,Supermercado Ganga,supermarket,,-73.0157856,-36.9491755,ccp,despues,2026-10-02,se_mantiene,,ccp_250_192_112,True
+way/362342430,Unimarc,supermarket,,-73.0426387,-36.7881177,ccp,despues,2026-10-02,se_mantiene,,ccp_250_184_184,True
+way/385887562,Super Ganga,supermarket,,-73.0266429,-36.9233291,ccp,despues,2026-10-02,se_mantiene,,ccp_250_189_124,True
+way/426245970,Lider Express,supermarket,Lider,-73.0474132,-36.8139659,ccp,despues,2026-10-02,se_mantiene,,ccp_250_182_172,True
+way/426636641,Supermercado Unihue del Valle,supermarket,,-73.0575613,-36.803021,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_179_177,True
+way/472243804,Supermercado: ACuenta,supermarket,,-73.1070179,-36.7947081,ccp,despues,2026-10-02,se_mantiene,,ccp_250_161_181,True
+way/472867037,Supermercado: Super Ganga,supermarket,,-72.9747656,-36.7101979,ccp,despues,2026-10-02,se_mantiene,,ccp_250_209_218,True
+way/477276320,Alvi,supermarket,,-73.0538376,-36.8233867,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_168,True
+way/477276321,Super Ganga,supermarket,,-73.0554157,-36.8242518,ccp,despues,2026-10-02,se_mantiene,,ccp_250_179_168,True
+way/508290664,Supermercado Super Ganga,supermarket,,-73.1067691,-36.8397991,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_161_161,True
+way/549346474,Super Ganga,supermarket,,-73.0190729,-36.8192736,ccp,despues,2026-10-02,se_mantiene,,ccp_250_192_170,True
+way/550859426,Santa Isabel,supermarket,Santa Isabel,-73.0240946,-36.8190282,ccp,despues,2026-10-02,se_mantiene,,ccp_250_190_170,True
+way/551716733,Unimarc,supermarket,Unimarc,-72.9567562,-36.6194209,ccp,despues,2026-10-02,se_mantiene,,ccp_250_216_258,True
+way/554106906,SuperBodega aCuenta,supermarket,,-73.1591438,-37.0136024,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_141_85,True
+way/563110535,Don Chito,supermarket,,-72.9933246,-36.737332,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_206,True
+way/563110542,Gabito,supermarket,,-72.9937011,-36.7409708,ccp,despues,2026-10-02,se_mantiene,,ccp_250_202_204,True
+way/563725081,Bodega Acuenta,supermarket,,-73.0851853,-36.7976465,ccp,despues,2026-10-02,se_mantiene,,ccp_250_169_180,True
+way/565563008,Santa Isabel,supermarket,Santa Isabel,-73.0935191,-36.8423095,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_160,True
+way/565884636,Huertos express,supermarket,,-73.1088029,-36.8342899,ccp,despues,2026-10-02,se_mantiene,,ccp_250_160_164,True
+way/565941870,Unimarc,supermarket,Unimarc,-73.110578,-36.8328872,ccp,despues,2026-10-02,se_mantiene,,ccp_250_159_164,True
+way/567603274,Verluys,supermarket,,-73.0966363,-36.8392864,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_164_162,True
+way/567610355,Super Gangas,supermarket,,-73.0940901,-36.8392732,ccp,despues,2026-10-02,se_mantiene,,ccp_250_165_162,True
+way/593167080,Unimarc,supermarket,Unimarc,-73.1400748,-37.0274989,ccp,despues,2026-10-02,se_mantiene,,ccp_250_147_78,True
+way/622919697,Todo Barato,supermarket,,-73.1437161,-36.8973228,ccp,despues,2026-10-02,se_mantiene,,ccp_250_147_136,True
+way/665424386,Il Patrone,supermarket,,-73.0224724,-36.8198695,ccp,despues,2026-10-02,se_mantiene,,ccp_250_191_170,True
+way/679953139,Acuenta,supermarket,,-72.988174,-36.7346656,ccp,despues,2026-10-02,se_mantiene,,ccp_250_204_207,True
+way/702567903,Mayorista 10,supermarket,,-73.0530381,-36.8230857,ccp,despues,2026-10-02,se_mantiene,,ccp_250_180_168,True
+way/725865026,Super Bodega Acuenta,supermarket,,-72.9321657,-36.9707634,ccp,despues,2026-10-02,se_mantiene,,ccp_250_222_102,False
+way/727169968,Lider Express,supermarket,Lider,-73.037476,-36.7866231,ccp,despues,2026-10-02,se_mantiene,,ccp_250_186_185,True
+way/772168418,Santa Isabel,supermarket,Santa Isabel,-73.0605833,-36.7907369,ccp,despues,2026-10-02,se_mantiene,,ccp_250_178_183,True
+way/813557942,Lider,supermarket,,-73.0225113,-36.9299051,ccp,despues,2026-10-02,se_mantiene,,ccp_250_190_121,True
+way/1011855789,Unimarc,supermarket,Unimarc,-73.1164088,-36.7243343,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_158_213,True
+way/1020552771,Lider,supermarket,Lider,-73.0606004,-36.8287883,ccp,despues,2026-10-02,se_mantiene,,ccp_250_177_166,True
+way/1106120253,Santa Isabel,supermarket,Santa Isabel,-73.1482363,-37.0252468,ccp,despues,2026-10-02,se_mantiene,,ccp_250_144_79,True
+way/1106120254,Unimarc,supermarket,Unimarc,-73.1479578,-37.0266687,ccp,despues,2026-10-02,se_mantiene,,ccp_250_144_79,True
+way/1106120255,Unimarc,supermarket,Unimarc,-73.1465935,-37.027447,ccp,despues,2026-10-02,se_mantiene,,ccp_250_145_78,True
+way/1177122065,Acuenta,supermarket,,-73.1324239,-36.843452,ccp,despues,2026-10-02,se_mantiene,,ccp_250_152_160,True
+way/1188771436,SuperBodega aCuenta,supermarket,,-73.0356041,-36.7932404,ccp,despues,2026-10-02,nuevo,recategorizado,ccp_250_187_182,True
+way/1201792692,Tottus,supermarket,Tottus,-73.0644691,-36.7903663,ccp,despues,2026-10-02,se_mantiene,,ccp_250_176_183,True
+way/1230905780,Unimarc,supermarket,Unimarc,-73.1572681,-37.0915623,ccp,despues,2026-10-02,se_mantiene,,ccp_250_141_50,True
+way/1230905781,Unimarc,supermarket,Unimarc,-73.1567929,-37.091996,ccp,despues,2026-10-02,se_mantiene,,ccp_250_141_50,True
+way/1304669837,Supermercado aCuenta,supermarket,,-73.1532506,-37.0939931,ccp,despues,2026-10-02,se_mantiene,,ccp_250_142_49,True
+way/1317474409,Central Mayorista,supermarket,,-73.1321934,-36.8597573,ccp,despues,2026-10-02,nuevo,creado,ccp_250_152_153,True
+way/1381265097,Alvi,supermarket,,-73.155525,-36.9536546,ccp,despues,2026-10-02,nuevo,creado,ccp_250_142_111,True
+way/1424467185,Supermercado Los Huertos,supermarket,,-73.1642133,-36.9930065,ccp,despues,2026-10-02,nuevo,creado,ccp_250_139_94,True
+way/1425712148,Supermercado Unihue,supermarket,,-73.0613819,-36.8147126,ccp,despues,2026-10-02,nuevo,creado,ccp_250_177_172,True
+way/1456110521,Supermercado del Confite,supermarket,,-73.0522368,-36.8243016,ccp,despues,2026-10-02,nuevo,creado,ccp_250_180_168,True

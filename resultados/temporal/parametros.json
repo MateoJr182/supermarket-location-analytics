@@ -1,0 +1,14 @@
+{
+  "fuente": "overpass",
+  "fechas": {
+    "antes": "2024-07-31",
+    "despues": "2026-10-02"
+  },
+  "params_gbm": {
+    "learning_rate": 0.05,
+    "max_iter": 150,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0
+  }
+}
