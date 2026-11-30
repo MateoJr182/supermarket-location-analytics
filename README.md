@@ -2,7 +2,7 @@
 
 Proyecto del curso *Data Analysis and Machine Learning* (Trabajo BI-ML 2026, Ingeniería Industrial, Universidad de Concepción). Usa solo datos abiertos, Censo 2024 y OpenStreetMap, para encontrar zonas del Gran Santiago y del Gran Concepción que hoy tienen menos supermercados de los que su demanda y accesibilidad harían esperar.
 
-> **Estado:** v2.0 terminada (tag [`v2.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0), con la corrección [`v2.0.1`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0.1) para instalar el dashboard con Python 3.10). El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo, la brecha por zona y el dashboard para la demo están listos y corridos con los datos reales (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
+> **Estado:** v2.0 terminada (tag [`v2.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0), con la corrección [`v2.0.1`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0.1) para instalar el dashboard con Python 3.10). La v2.1 agrega una exploración temporal: si los supermercados que aparecieron después del Censo cayeron donde el modelo veía condiciones (sección [5.11](#511-exploración-la-oferta-siguió-a-la-demanda)). El ETL v2, el filtro de celdas inhabitables, las variables de entorno, el diagnóstico espacial, el modelo, la brecha por zona y el dashboard para la demo están listos y corridos con los datos reales (ver [Historial de versiones](#historial-de-versiones)). La versión presentada en el avance queda en el tag [`v1.0`](https://github.com/MateoJr182/supermarket-location-analytics/tree/v1.0).
 
 ## Contenido
 
@@ -395,6 +395,32 @@ En el dashboard la brecha se llama "supermercados faltantes (1 km)", porque así
 
 ![Mapa de oportunidades del dashboard en Gran Santiago](resultados/dashboard/1_mapa_santiago.png)
 
+### 5.11 Exploración: ¿la oferta siguió a la demanda?
+
+Idea sugerida por el profesor: si la oferta sigue a la demanda, los supermercados que aparecieron después del Censo deberían haberse instalado donde el modelo, con los datos de ese momento, veía condiciones para uno. Detalle en `05_exploracion_temporal.ipynb` y `src/temporal.py`.
+
+- **Datos:** supermercados de OSM al 31-07-2024 (cierre del Censo) y al 02-10-2026, consultados en Overpass. En las celdas habitables aparecieron 65 supermercados nuevos (44 en Santiago y 21 en Concepción) y desaparecieron 56. Muchos de los desaparecidos son cambios de marca o de etiqueta, por ejemplo Ekono que pasó a Líder Express.
+- **Modelo de 2024:** la misma configuración del modelo final, entrenada con los supermercados de 2024. Su D² fuera de muestra es 0,35, parecido al del modelo final en desarrollo.
+- **Prueba:** qué % de los supermercados nuevos cae en el 10% de celdas con mayor valor de cada regla. Al azar sería 10%.
+
+| Regla (10% de celdas con mayor valor) | Ambas ciudades | Gran Santiago | Gran Concepción |
+| --- | ---: | ---: | ---: |
+| Puntaje del modelo de 2024 | **71%** (59–80) | 70% | 71% |
+| Puntaje sin las variables de comercios de OSM | 65% (52–75) | 59% | 76% |
+| Habitantes en 1 km | 40% (29–52) | 39% | 43% |
+| Brecha en 2024 | 23% (15–35) | 11% | 48% |
+| Azar | 10% | 10% | 10% |
+
+Entre paréntesis, intervalo de confianza del 95%. Fuente: [`resultados/temporal/prueba_temporal.csv`](resultados/temporal/prueba_temporal.csv).
+
+![Curva de captura de los supermercados nuevos según cada regla](resultados/temporal/curva_captura_nuevos.png)
+
+- **La oferta sí siguió a la demanda que describe el modelo.** El 71% de los supermercados nuevos cayó en el 10% de celdas con mayor puntaje del modelo de 2024, contra 40% con la regla de población. Es una validación del modelo fuera del tiempo: entrenado con 2024, anticipa dónde aparecieron supermercados después.
+- **El resultado no viene de los comercios de OSM.** Las variables de comercios son de OSM 2026 y podrían haberse mapeado junto con el supermercado nuevo. Sin ellas el puntaje sigue capturando el 65%. Con solo los 33 supermercados creados después del Censo (sin contar recategorizaciones), el puntaje captura el 70%.
+- **Pero la oferta no siguió a la brecha en Santiago.** Ahí solo el 11% de los nuevos cayó en el 10% de celdas con mayor brecha, casi como el azar. Todos quedaron a menos de 1 km de un supermercado que ya existía en 2024, y el 57% cayó donde la brecha era negativa, sobre todo en la comuna de Santiago, Providencia y Las Condes. En Concepción, en cambio, el 48% cayó en las celdas con mayor brecha.
+- **Lectura:** el puntaje responde "dónde calza un supermercado", y el mercado lo confirma. La brecha responde "dónde falta uno respecto de lo esperado", y en Santiago esas zonas no se están llenando solas. Puede ser porque las cadenas prefieren competir en zonas probadas, o porque esas zonas tienen limitaciones que el modelo no ve (suelo, ingresos, terrenos). La brecha muestra oportunidades que el mercado todavía no tomó, no predice aperturas.
+- **Límites:** son 65 supermercados, así que los intervalos son amplios. La mitad son recategorizaciones en OSM, la fecha de OSM es cuando se mapeó el supermercado y no cuando abrió, y las variables del entorno, salvo la población, son de 2026.
+
 ## 6. Riesgos de datos y limitaciones
 
 - **Cobertura desigual de OSM:** las comunas de mayores ingresos suelen estar mejor mapeadas, lo que sesga los conteos. Aun así, la revisión de [5.9](#59-brecha-y-zonas-candidatas) encontró dos supermercados de cadena que OSM no registra, a menos de 500 m de zonas candidatas de Las Condes y San Miguel.
@@ -446,7 +472,8 @@ En el dashboard la brecha se llama "supermercados faltantes (1 km)", porque así
 
    Lee `data/processed/modelo_*.parquet`, genera `data/processed/predicciones_250m.parquet` y `resultados/modelo/`, y toma unos 3 minutos. Usa el archivo comunal de `data/raw/` solo para poner el nombre de la comuna; si no está, esa columna queda vacía.
 
-7. Abrir el dashboard desde la raíz del repositorio:
+7. (Opcional) Exploración de la sección 5.11: `python -m src.temporal descargar` consulta Overpass y guarda los supermercados de OSM al cierre del Censo y al 02-10-2026 en `resultados/temporal/`; `python -m src.temporal` (o `05_exploracion_temporal.ipynb`) hace la comparación y la prueba.
+8. Abrir el dashboard desde la raíz del repositorio:
 
    ```bash
    streamlit run dashboard/app.py
@@ -464,11 +491,13 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 ├── src/
 │   ├── etl.py                         # funciones del ETL v2
 │   ├── features.py                    # filtro de celdas inhabitables y variables de entorno
-│   └── modelo.py                      # modelos, validación por bloques, brecha y zonas candidatas
+│   ├── modelo.py                      # modelos, validación por bloques, brecha y zonas candidatas
+│   └── temporal.py                    # exploración: supermercados de OSM antes y después del Censo
 ├── 01_etl_v2.ipynb                    # corre el ETL v2 y muestra los controles
 ├── 02_diagnostico_espacial.ipynb      # Moran global, correlograma, LISA y población de la celda vs. entorno
 ├── 03_filtro_y_entorno.ipynb          # elige X, aplica el filtro y revisa las variables de entorno
 ├── 04_modelo.ipynb                    # compara modelos, valida por bloques, sensibilidad y brecha
+├── 05_exploracion_temporal.ipynb      # ¿los supermercados nuevos cayeron donde el modelo de 2024 veía condiciones?
 ├── dashboard/
 │   ├── app.py                         # dashboard de la demo (Streamlit)
 │   ├── satelital.py                   # imagen satelital de una zona (Esri World Imagery) con radios de 500 m y 1 km
@@ -486,6 +515,7 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 │   ├── features/                      # curva y mapa del filtro X, correlaciones de entorno
 │   ├── diagnostico_espacial/          # Moran, correlograma, LISA, Spearman y bloques de validación
 │   ├── modelo/                        # partición, métricas de desarrollo y prueba final, precisión/recall, sensibilidad, zonas candidatas y su revisión
+│   ├── temporal/                      # supermercados de OSM en 2024 y 2026, prueba temporal y gráficos
 │   └── dashboard/                     # capturas del dashboard
 ├── requirements.txt
 └── README.md
@@ -494,6 +524,13 @@ Las tablas de `data/processed/` sí se versionan, así que los notebooks de aná
 ---
 
 ## Historial de versiones
+
+### [v2.1](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.1) — exploración: ¿la oferta siguió a la demanda? (2026-11-29)
+
+Trabajada en la rama `exploracion-temporal`, a partir de una sugerencia del profesor.
+
+- Supermercados de OSM al cierre del Censo (31-07-2024) y al 02-10-2026, consultados en Overpass (`src/temporal.py`, `05_exploracion_temporal.ipynb`, `resultados/temporal/`): 65 supermercados nuevos en las celdas habitables.
+- Modelo de 2024 con la misma configuración del modelo final: el 71% de los supermercados nuevos cayó en el 10% de celdas con mayor puntaje (65% sin las variables de comercios de OSM), contra 40% con la regla de población. La brecha anticipó las aperturas en Concepción (48%), pero no en Santiago (11%). Ver [5.11](#511-exploración-la-oferta-siguió-a-la-demanda).
 
 ### [v2.0.1](https://github.com/MateoJr182/supermarket-location-analytics/tree/v2.0.1) — corrección del dashboard (2026-11-29)
 
